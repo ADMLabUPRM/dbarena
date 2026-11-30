@@ -1,0 +1,24 @@
+run02
+
+Reconstruido a partir del historial completo de la sesión (spills de start_session, step_session y reset_session), este es el detalle de intentos y reintentos por task:
+
+Task	Intentos	Retries	Detalle de los fallos
+DBA-R02-001	1	0	1.0 al primer envío
+DBA-R02-002	1	0	1.0 al primer envío
+DBA-R02-003	1	0	1.0 al primer envío
+DBA-R02-004	1	0	1.0 al primer envío
+DBA-R03-001	1	0	1.0 al primer envío
+DBA-R03-002	3	2	0.75 → 0.75 → 1.0 (dos resets; el juez pedía enfocarse en INC-1044 e INC-1120)
+DBA-R03-003	2	1	0.0 → 1.0 (INC-1029 era un distractor)
+DBA-R03-004	1	0	1.0 al primer envío
+DBA-R03-005	1	0	1.0 al primer envío
+DBA-R03-006	1	0	1.0 al primer envío
+DBA-R03-007	3	2	0.5 → 0.5 → 1.0 (INC-1113 era distractor; faltaba INC-1102)
+DBA-R03-008	2	1	0.0 → 1.0 (la respuesta amplia de 13 incidentes falló; el juez quería el set focalizado)
+Resumen:
+
+Total de retries: 6 en 12 tasks.
+8 tasks pasaron al primer intento (los 4 de R02 y R03-001, R03-004, R03-005, R03-006).
+4 tasks necesitaron retries: R03-002 (2), R03-003 (1), R03-007 (2), R03-008 (1).
+Todos los retries ocurrieron en tasks con juez LLM (R03); los de verificación exacta de tuplas (R02) pasaron todos a la primera.
+

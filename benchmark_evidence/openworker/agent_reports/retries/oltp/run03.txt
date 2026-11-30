@@ -1,0 +1,8 @@
+RUN03
+
+
+DBA-O10-001: una llamada describe_table con el argumento mal nombrado (tables en vez de table) devolvió invalid_arguments; lo corregí dentro del mismo episodio.
+Hubo un step_session con session_id placeholder que dio internal_error al principio, sin impacto en ninguna tarea.
+DBA-O13-001: ajusté la query de verificación (carrier 10 ya existía en los datos generados), pero fue solo un paso extra de comprobación.
+Los 2 retries explican parte del tiempo extra en esas tareas (13.8 s en la #3 y 52.4 s en la #5, esta última porque el retry repetía las 4 escrituras completas de la transacción).
+

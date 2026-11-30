@@ -1,0 +1,15 @@
+{
+  "completed_requests": 87,
+  "end": "2026-10-21T22:24:31.000000Z",
+  "input_tokens": 4541905,
+  "interval": "[start, end)",
+  "model": "glm-5.3-flash",
+  "non_billable_requests": {
+    "aborted": 0,
+    "failed": 0,
+    "incomplete": 0
+  },
+  "output_tokens": 67335,
+  "start": "2026-10-21T22:03:36.000000Z",
+  "total_tokens": 4609240
+}

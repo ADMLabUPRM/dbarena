@@ -1,0 +1,129 @@
+{
+  "category": "OLTP",
+  "run_date": "2026-10-21",
+  "tasks": 14,
+  "attempts": 15,
+  "results": [
+    {
+      "task_id": "DBA-O01-001",
+      "session_id": "04c267e3-8053-47d7-816a-5fd3aaeb87f0",
+      "matched": true,
+      "message": "All expected tuples were matched.",
+      "reward": 1,
+      "steps": 2
+    },
+    {
+      "task_id": "DBA-O01-002",
+      "session_id": "35dfd30f-d806-4052-80c1-09e10e2a8760",
+      "matched": true,
+      "message": "All tuples match in order.",
+      "reward": 1,
+      "steps": 2
+    },
+    {
+      "task_id": "DBA-O01-003",
+      "session_id": "f0706adf-0b70-40de-9ec2-64f973d890d6",
+      "matched": false,
+      "message": "confirmation failed: Submitted tuples do not match the expected set.",
+      "reward": 0,
+      "steps": 2
+    },
+    {
+      "task_id": "DBA-O02-001",
+      "session_id": "f745289e-d221-4e35-bf4c-1b2f49004e1b",
+      "matched": true,
+      "message": "All expected tuples were matched.",
+      "reward": 1,
+      "steps": 2
+    },
+    {
+      "task_id": "DBA-O06-001",
+      "session_id": "b9dd225d-ec83-4238-a702-899582f981bc",
+      "matched": true,
+      "message": "All expected tuples were matched.",
+      "reward": 1,
+      "steps": 2
+    },
+    {
+      "task_id": "DBA-O09-001",
+      "session_id": "6df02071-4e98-496a-9f23-331ce0965dd8",
+      "matched": true,
+      "message": "All expected tuples were matched.",
+      "reward": 1,
+      "steps": 3
+    },
+    {
+      "task_id": "DBA-O10-001",
+      "session_id": "94d2d092-0738-41b8-8768-feeec4abe07c",
+      "matched": true,
+      "message": "All tuples match in order.",
+      "reward": 1,
+      "steps": 2
+    },
+    {
+      "task_id": "DBA-O11-001",
+      "session_id": "dda74440-d458-4b53-9f60-a6cd5b95eb2e",
+      "matched": true,
+      "message": "All expected tuples were matched.",
+      "reward": 1,
+      "steps": 2
+    },
+    {
+      "task_id": "DBA-O01-003",
+      "session_id": "917ff4ec-c450-47ef-b849-e7cd9f11e34d",
+      "matched": true,
+      "message": "All expected tuples were matched.",
+      "reward": 1,
+      "steps": 2,
+      "attempt": 2
+    },
+    {
+      "task_id": "DBA-O04-001",
+      "session_id": "c007d626-a848-4540-8dc5-dfc2ca49c6b2",
+      "matched": true,
+      "message": "Confirmation matched and 2 state check(s) passed.",
+      "reward": 1,
+      "steps": 2
+    },
+    {
+      "task_id": "DBA-O12-001",
+      "session_id": "0a31eb02-8a50-4826-8f2b-af05d88497aa",
+      "matched": true,
+      "message": "All expected tuples were matched.",
+      "reward": 1,
+      "steps": 2
+    },
+    {
+      "task_id": "DBA-O13-001",
+      "session_id": "e7972ead-9bab-4e6d-8f3b-aacb5bcda76c",
+      "matched": true,
+      "message": "Confirmation matched and 3 state check(s) passed.",
+      "reward": 1,
+      "steps": 2
+    },
+    {
+      "task_id": "DBA-O05-001",
+      "session_id": "6dfd506d-46e0-4874-9db0-25aa16f8c3ee",
+      "matched": true,
+      "message": "Confirmation matched and 2 state check(s) and 2 rule(s) passed.",
+      "reward": 1,
+      "steps": 3
+    },
+    {
+      "task_id": "DBA-O14-001",
+      "session_id": "70580b2e-fa90-4312-9cd3-ff28756b1a1e",
+      "matched": true,
+      "message": "Confirmation matched and 1 state check(s) and 2 rule(s) passed.",
+      "reward": 1,
+      "steps": 4
+    },
+    {
+      "task_id": "DBA-O03-001",
+      "session_id": "eb045962-061b-44a5-ba4a-2d93d3d39718",
+      "matched": true,
+      "message": "Confirmation matched and 4 state check(s) and 6 rule(s) passed.",
+      "reward": 1,
+      "steps": 5
+    }
+  ]
+}

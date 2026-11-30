@@ -1,0 +1,13 @@
+RUN01
+
+3 retries in total, out of 14 tasks — so 11 passed on the first attempt and 3 needed one retry each (no task took more than 2 tries):
+
+Task	Why the retry was needed
+DBA-O01-002	Submitted item names; expected item ids (ol_i_id)
+DBA-O01-003	Picked "most recent order" by o_entry_d; expected highest o_id
+DBA-O03-001	Order insert was correct but missed the new_order row, so the order didn't count as "placed"
+Those 3 second-attempt episodes are also why the total batch time (3 min 18 s) is a bit longer than 14 first-try runs would have been.
+
+
+
+

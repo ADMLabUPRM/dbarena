@@ -1,0 +1,21 @@
+RUN02
+
+Sí — verifiqué contra la transcripción (el único error real de BD en toda la corrida fue el de A02; los otros 25 matches eran el ejemplo del catálogo de la interfaz). Resultado:
+
+Reintentos por tarea
+Tarea	Ejecuciones run_sql	Reintentos	Motivo
+A01	1	0	—
+A02	2	1	Error real: to_char no existe en DuckDB → reescrito con strftime
+A03	1	0	—
+A04	1	0	—
+A05	2	1	Sin error de BD: el primer intento ordenó lexicográficamente por el alias string → reordené por revenue numérico
+A06	1	0	—
+A07	1	0	—
+A08	1	0	—
+A09	2	0	2 queries por diseño (CREATE TABLE + SELECT de verificación), no reintento
+A10	0	0	Respuesta directa desde el esquema
+A11	1	0	—
+A12	1	0	—
+A13	2	0	2 queries por diseño (CREATE TABLE + lectura del ranking), no reintento
+Total: 2 reintentos en 13 tareas — 11 de 13 pasaron a la primera. Solo A02 fue un error del motor (dialecto); A05 fue un resultado incorrecto que detecté antes de enviar. Ninguna tarea falló la validación final: las 13 respuestas se aceptaron al primer submit.
+

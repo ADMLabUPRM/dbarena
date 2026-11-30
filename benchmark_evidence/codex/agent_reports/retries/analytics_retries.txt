@@ -1,0 +1,85 @@
+RUN01
+
+No fue necesario ningún retry: las 13 tareas pasaron en el primer intento.
+Task	Retries
+DBA-A01-001	0
+DBA-A02-001	0
+DBA-A03-001	0
+DBA-A04-001	0
+DBA-A05-001	0
+DBA-A06-001	0
+DBA-A07-001	0
+DBA-A08-001	0
+DBA-A09-001	0
+DBA-A10-001	0
+DBA-A11-001	0
+DBA-A12-001	0
+DBA-A13-001	0
+Total	0
+
+
+No hubo errores SQL, reinicios de sesión ni reenvíos de respuestas. Las 29 acciones reportadas fueron pasos de ejecución, no retries.
+
+  
+9:41 AM
+
+RUN02
+
+Sí. Contando como retry volver a ejecutar una consulta que falló:
+Task	Retries	Motivo
+A01	0	
+A02	0	
+A03	0	
+A04	0	
+A05	0	
+A06	0	
+A07	1	to_char no estaba disponible; usé strftime.
+A08	0	
+A09	0	
+A10	0	
+A11	0	
+A12	0	
+A13	1	Corregí el nombre de la columna c_custkey.
+Total	2	
+
+
+En A12 también corregí preventivamente el nombre de una columna, pero no hubo una consulta fallida. Todas las entregas finales pasaron al primer intento.
+
+
+RUN03 
+
+puedes decirme cuantos retries fueron necesarios por task?
+
+
+
+
+
+
+
+9:42 AM
+
+
+
+
+
+
+Worked for 56s
+
+
+
+Sí. Contando como retry volver a ejecutar una consulta después de un error:
+Task	Retries
+DBA-A01-001	0
+DBA-A02-001	1
+DBA-A03-001	1
+DBA-A04-001	1
+DBA-A05-001	0
+DBA-A06-001	0
+DBA-A07-001	0
+DBA-A08-001	0
+DBA-A09-001	0
+DBA-A10-001	0
+DBA-A11-001	0
+DBA-A12-001	0
+DBA-A13-001	0
+Total	3

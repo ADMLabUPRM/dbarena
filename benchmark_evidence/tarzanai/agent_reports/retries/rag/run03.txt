@@ -1,0 +1,27 @@
+run03
+
+Sí — reconstruí el historial completo a partir de los resultados paso a paso guardados (_spill/step_session-*) y conté los submit_final_answer fallidos por tarea. Este es el desglose:
+
+Reintentos por tarea
+Tarea	Intentos de envío	Envíos fallidos	Reintentos	Rewards de los fallos
+DBA-R02-001	1	0	0	—
+DBA-R02-002	1	0	0	—
+DBA-R02-003	1	0	0	—
+DBA-R02-004	1	0	0	—
+DBA-R03-001	1	0	0	—
+DBA-R03-002	10	9	9	0.5 ×1, 0.75 ×8
+DBA-R03-003	2	1	1	0.0
+DBA-R03-004	2	1	1	0.0
+DBA-R03-005	1	0	0	—
+DBA-R03-006	1	0	0	—
+DBA-R03-007	1	0	0	—
+DBA-R03-008	7	6	6	0.0 ×6
+Totales: 27 envíos en total, 17 fallidos, 12 exitosos (uno por tarea).
+
+Puntos destacables:
+
+DBA-R03-002 fue en realidad la más difícil en intentos (10 envíos, 9 reintentos), aunque a diferencia de R03-008 el juez daba feedback parcial: un 0.5 y ocho 0.75. El problema recurrente era que el juez consideraba que faltaba un elemento de la rúbrica; recién al explicitar que INC-1120 sigue open (mientras INC-1044 está resuelto) pasó a 1.0.
+DBA-R03-008 fue la más dura en severidad: 6 fallos todos con 0.0 (sin feedback parcial). Falló por incluir conjuntos demasiado amplios (8–10 incidentes), por enfocarse en el incidente equivocado (INC-1103, luego INC-1105 solo, luego INC-1061), hasta que el escaneo de títulos reveló el trío correcto: INC-1049, INC-1105, INC-1118.
+DBA-R03-003 y DBA-R03-004 necesitaron 1 reintento cada una: en ambos casos el primer intento incluyó un incidente de más (INC-1029 y la omisión de INC-1108, respectivamente).
+Las 4 tareas de tuplas (R02) y R03-001, R03-005, R03-006, R03-007 pasaron al primer intento.
+Una aclaración de método: lo conté a partir de los resultados de cada paso conservados como spills (la fuente primaria), no solo del resumen compactado, que estaba incompleto — por eso el total (17 fallos) es mayor de lo que el resumen sugería.

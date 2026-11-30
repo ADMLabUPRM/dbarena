@@ -1,0 +1,1740 @@
+{
+  "criterion_version": "2026-11-26-codex-turn-duration",
+  "runs": [
+    {
+      "family": "OLTP",
+      "run": 1,
+      "seconds": 239.474,
+      "tokens": 2225305,
+      "token_usage_by_role": {
+        "execution": {
+          "input_tokens": 651957,
+          "cached_input_tokens": 618240,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 4411,
+          "reasoning_output_tokens": 131,
+          "total_tokens": 656368
+        },
+        "review": {
+          "input_tokens": 1565255,
+          "cached_input_tokens": 1513728,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 3682,
+          "reasoning_output_tokens": 667,
+          "total_tokens": 1568937
+        }
+      },
+      "retries": 1,
+      "retries_by_task": {
+        "DBA-O01-001": 0,
+        "DBA-O01-002": 0,
+        "DBA-O01-003": 1,
+        "DBA-O02-001": 0,
+        "DBA-O06-001": 0,
+        "DBA-O09-001": 0,
+        "DBA-O10-001": 0,
+        "DBA-O11-001": 0,
+        "DBA-O04-001": 0,
+        "DBA-O12-001": 0,
+        "DBA-O13-001": 0,
+        "DBA-O05-001": 0,
+        "DBA-O14-001": 0,
+        "DBA-O03-001": 0
+      },
+      "submissions": [
+        {
+          "line": 46,
+          "task": "DBA-O01-001",
+          "matched": true
+        },
+        {
+          "line": 53,
+          "task": "DBA-O01-002",
+          "matched": true
+        },
+        {
+          "line": 56,
+          "task": "DBA-O01-003",
+          "matched": false
+        },
+        {
+          "line": 59,
+          "task": "DBA-O02-001",
+          "matched": true
+        },
+        {
+          "line": 62,
+          "task": "DBA-O06-001",
+          "matched": true
+        },
+        {
+          "line": 80,
+          "task": "DBA-O09-001",
+          "matched": true
+        },
+        {
+          "line": 81,
+          "task": "DBA-O10-001",
+          "matched": true
+        },
+        {
+          "line": 82,
+          "task": "DBA-O11-001",
+          "matched": true
+        },
+        {
+          "line": 93,
+          "task": "DBA-O01-003",
+          "matched": true
+        },
+        {
+          "line": 96,
+          "task": "DBA-O04-001",
+          "matched": true
+        },
+        {
+          "line": 99,
+          "task": "DBA-O12-001",
+          "matched": true
+        },
+        {
+          "line": 102,
+          "task": "DBA-O13-001",
+          "matched": true
+        },
+        {
+          "line": 128,
+          "task": "DBA-O05-001",
+          "matched": true
+        },
+        {
+          "line": 130,
+          "task": "DBA-O14-001",
+          "matched": true
+        },
+        {
+          "line": 141,
+          "task": "DBA-O03-001",
+          "matched": true
+        }
+      ],
+      "final_successes": 14,
+      "source_files": {
+        "execution": {
+          "path": "session_logs/execution/oltp/run01/rollout-2026-10-21T08-58-50-01a15e8a-fc14-7c32-a030-8f1b180b92d0.jsonl",
+          "sha256": "0d5fb2cc9bdd5501bd31030d1638ed0985db60cc04a4b2b36e16d830c8fe5bc9",
+          "token_count_line": 148,
+          "previous_path": "oltp/run01/rollout-2026-10-21T08-58-50-01a15e8a-fc14-7c32-a030-8f1b180b92d0.jsonl"
+        },
+        "review": {
+          "path": "session_logs/review/oltp/run01/rollout-2026-10-21T08-59-09-01a15e8b-4b24-72e1-8451-71f7ddf6bed4.jsonl",
+          "sha256": "cfa16408a58fa78d8c8224abf44cd717402e3cc241b32c4fc85084f4d7125518",
+          "token_count_line": 634,
+          "previous_path": "oltp/run01/rollout-2026-10-21T08-59-09-01a15e8b-4b24-72e1-8451-71f7ddf6bed4.jsonl"
+        }
+      },
+      "task_complete_line": 149,
+      "task_count": 14
+    },
+    {
+      "family": "OLTP",
+      "run": 2,
+      "seconds": 196.312,
+      "tokens": 1981848,
+      "token_usage_by_role": {
+        "execution": {
+          "input_tokens": 500481,
+          "cached_input_tokens": 459392,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 3380,
+          "reasoning_output_tokens": 61,
+          "total_tokens": 503861
+        },
+        "review": {
+          "input_tokens": 1474463,
+          "cached_input_tokens": 1399168,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 3524,
+          "reasoning_output_tokens": 601,
+          "total_tokens": 1477987
+        }
+      },
+      "retries": 1,
+      "retries_by_task": {
+        "DBA-O01-001": 0,
+        "DBA-O01-002": 0,
+        "DBA-O01-003": 1,
+        "DBA-O02-001": 0,
+        "DBA-O03-001": 0,
+        "DBA-O04-001": 0,
+        "DBA-O05-001": 0,
+        "DBA-O06-001": 0,
+        "DBA-O09-001": 0,
+        "DBA-O10-001": 0,
+        "DBA-O11-001": 0,
+        "DBA-O12-001": 0,
+        "DBA-O13-001": 0,
+        "DBA-O14-001": 0
+      },
+      "submissions": [
+        {
+          "line": 58,
+          "task": "DBA-O01-001",
+          "matched": true
+        },
+        {
+          "line": 80,
+          "task": "DBA-O01-002",
+          "matched": true
+        },
+        {
+          "line": 81,
+          "task": "DBA-O01-003",
+          "matched": false
+        },
+        {
+          "line": 82,
+          "task": "DBA-O02-001",
+          "matched": true
+        },
+        {
+          "line": 83,
+          "task": "DBA-O06-001",
+          "matched": true
+        },
+        {
+          "line": 84,
+          "task": "DBA-O12-001",
+          "matched": true
+        },
+        {
+          "line": 85,
+          "task": "DBA-O04-001",
+          "matched": true
+        },
+        {
+          "line": 86,
+          "task": "DBA-O10-001",
+          "matched": true
+        },
+        {
+          "line": 88,
+          "task": "DBA-O11-001",
+          "matched": true
+        },
+        {
+          "line": 99,
+          "task": "DBA-O09-001",
+          "matched": true
+        },
+        {
+          "line": 100,
+          "task": "DBA-O05-001",
+          "matched": true
+        },
+        {
+          "line": 101,
+          "task": "DBA-O13-001",
+          "matched": true
+        },
+        {
+          "line": 109,
+          "task": "DBA-O14-001",
+          "matched": true
+        },
+        {
+          "line": 110,
+          "task": "DBA-O03-001",
+          "matched": true
+        },
+        {
+          "line": 120,
+          "task": "DBA-O01-003",
+          "matched": true
+        }
+      ],
+      "final_successes": 14,
+      "source_files": {
+        "execution": {
+          "path": "session_logs/execution/oltp/run02/rollout-2026-10-21T09-06-58-01a15e92-7342-7e22-bdf4-5dc550bad317.jsonl",
+          "sha256": "7e01c4cf28eb0ea244c853d147c0ef5c29b1fca8cc034bfe08a58534c34635c8",
+          "token_count_line": 131,
+          "previous_path": "oltp/run02/rollout-2026-10-21T09-06-58-01a15e92-7342-7e22-bdf4-5dc550bad317.jsonl"
+        },
+        "review": {
+          "path": "session_logs/review/oltp/run02/rollout-2026-10-21T09-07-16-01a15e92-b893-7d10-bb01-49a937aa4c64.jsonl",
+          "sha256": "e8de2993f92070ff475ab0a90c960d8572b22ed6b044f5defef33a7da7b9b242",
+          "token_count_line": 601,
+          "previous_path": "oltp/run02/rollout-2026-10-21T09-07-16-01a15e92-b893-7d10-bb01-49a937aa4c64.jsonl"
+        }
+      },
+      "task_complete_line": 132,
+      "task_count": 14
+    },
+    {
+      "family": "OLTP",
+      "run": 3,
+      "seconds": 217.837,
+      "tokens": 1866086,
+      "token_usage_by_role": {
+        "execution": {
+          "input_tokens": 511465,
+          "cached_input_tokens": 481536,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 3720,
+          "reasoning_output_tokens": 311,
+          "total_tokens": 515185
+        },
+        "review": {
+          "input_tokens": 1347714,
+          "cached_input_tokens": 1300480,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 3187,
+          "reasoning_output_tokens": 423,
+          "total_tokens": 1350901
+        }
+      },
+      "retries": 2,
+      "retries_by_task": {
+        "DBA-O01-001": 0,
+        "DBA-O01-002": 0,
+        "DBA-O01-003": 1,
+        "DBA-O02-001": 0,
+        "DBA-O03-001": 1,
+        "DBA-O04-001": 0,
+        "DBA-O05-001": 0,
+        "DBA-O06-001": 0,
+        "DBA-O09-001": 0,
+        "DBA-O10-001": 0,
+        "DBA-O11-001": 0,
+        "DBA-O12-001": 0,
+        "DBA-O13-001": 0,
+        "DBA-O14-001": 0
+      },
+      "submissions": [
+        {
+          "line": 44,
+          "task": "DBA-O01-001",
+          "matched": true
+        },
+        {
+          "line": 75,
+          "task": "DBA-O01-002",
+          "matched": true
+        },
+        {
+          "line": 76,
+          "task": "DBA-O01-003",
+          "matched": false
+        },
+        {
+          "line": 77,
+          "task": "DBA-O02-001",
+          "matched": true
+        },
+        {
+          "line": 78,
+          "task": "DBA-O06-001",
+          "matched": true
+        },
+        {
+          "line": 79,
+          "task": "DBA-O12-001",
+          "matched": true
+        },
+        {
+          "line": 95,
+          "task": "DBA-O10-001",
+          "matched": true
+        },
+        {
+          "line": 96,
+          "task": "DBA-O11-001",
+          "matched": true
+        },
+        {
+          "line": 109,
+          "task": "DBA-O09-001",
+          "matched": true
+        },
+        {
+          "line": 110,
+          "task": "DBA-O04-001",
+          "matched": true
+        },
+        {
+          "line": 117,
+          "task": "DBA-O03-001",
+          "matched": false
+        },
+        {
+          "line": 118,
+          "task": "DBA-O05-001",
+          "matched": true
+        },
+        {
+          "line": 119,
+          "task": "DBA-O13-001",
+          "matched": true
+        },
+        {
+          "line": 120,
+          "task": "DBA-O14-001",
+          "matched": true
+        },
+        {
+          "line": 128,
+          "task": "DBA-O01-003",
+          "matched": true
+        },
+        {
+          "line": 135,
+          "task": "DBA-O03-001",
+          "matched": true
+        }
+      ],
+      "final_successes": 14,
+      "source_files": {
+        "execution": {
+          "path": "session_logs/execution/oltp/run03/rollout-2026-10-21T09-15-39-01a15e9a-5f77-7652-8979-9ae70f12ca2f.jsonl",
+          "sha256": "f1e468f8f0cf8f61d58995bf24f01bfe97d78019d1aeadcc004cc608b9b23925",
+          "token_count_line": 145,
+          "previous_path": "oltp/run03/rollout-2026-10-21T09-15-39-01a15e9a-5f77-7652-8979-9ae70f12ca2f.jsonl"
+        },
+        "review": {
+          "path": "session_logs/review/oltp/run03/rollout-2026-10-21T09-16-05-01a15e9a-cd1f-76d1-86fe-0b879b01d7af.jsonl",
+          "sha256": "1ebcad70a144be656e19db051caac96ea5fa5bf2b7939ca9d083ff56cbed7bb5",
+          "token_count_line": 575,
+          "previous_path": "oltp/run03/rollout-2026-10-21T09-16-05-01a15e9a-cd1f-76d1-86fe-0b879b01d7af.jsonl"
+        }
+      },
+      "task_complete_line": 146,
+      "task_count": 14
+    },
+    {
+      "family": "OLAP",
+      "run": 1,
+      "seconds": 215.948,
+      "tokens": 1635461,
+      "token_usage_by_role": {
+        "execution": {
+          "input_tokens": 546678,
+          "cached_input_tokens": 510720,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 3771,
+          "reasoning_output_tokens": 235,
+          "total_tokens": 550449
+        },
+        "review": {
+          "input_tokens": 1082242,
+          "cached_input_tokens": 1037056,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 2770,
+          "reasoning_output_tokens": 492,
+          "total_tokens": 1085012
+        }
+      },
+      "retries": 1,
+      "retries_by_task": {
+        "DBA-W01-001": 0,
+        "DBA-W02-001": 0,
+        "DBA-W03-001": 0,
+        "DBA-W04-001": 0,
+        "DBA-W05-001": 0,
+        "DBA-W06-001": 1
+      },
+      "submissions": [
+        {
+          "line": 93,
+          "task": "DBA-W01-001",
+          "matched": true
+        },
+        {
+          "line": 94,
+          "task": "DBA-W02-001",
+          "matched": true
+        },
+        {
+          "line": 95,
+          "task": "DBA-W03-001",
+          "matched": true
+        },
+        {
+          "line": 96,
+          "task": "DBA-W06-001",
+          "matched": false
+        },
+        {
+          "line": 105,
+          "task": "DBA-W04-001",
+          "matched": true
+        },
+        {
+          "line": 106,
+          "task": "DBA-W05-001",
+          "matched": true
+        },
+        {
+          "line": 118,
+          "task": "DBA-W06-001",
+          "matched": true
+        }
+      ],
+      "final_successes": 6,
+      "source_files": {
+        "execution": {
+          "path": "session_logs/execution/olap/run01/rollout-2026-10-22T10-44-03-01a16411-b1d8-7a20-abd8-0799f7e46557.jsonl",
+          "sha256": "5da9055cec5f06b4008e04d2f4136f4cf9296666ab4a94da42441dcf14b734bd",
+          "token_count_line": 124,
+          "previous_path": "olap/run01/rollout-2026-10-22T10-44-03-01a16411-b1d8-7a20-abd8-0799f7e46557.jsonl"
+        },
+        "review": {
+          "path": "session_logs/review/olap/run01/rollout-2026-10-22T10-44-20-01a16411-f31f-7963-997d-6a99d7e8979e.jsonl",
+          "sha256": "23953d0ac691d05c2ed0fa562fccd2edcc804bce9012e8ca6b5de82b682b5205",
+          "token_count_line": 488,
+          "previous_path": "olap/run01/rollout-2026-10-22T10-44-20-01a16411-f31f-7963-997d-6a99d7e8979e.jsonl"
+        }
+      },
+      "task_complete_line": 125,
+      "task_count": 6
+    },
+    {
+      "family": "OLAP",
+      "run": 2,
+      "seconds": 247.821,
+      "tokens": 1983389,
+      "token_usage_by_role": {
+        "execution": {
+          "input_tokens": 829674,
+          "cached_input_tokens": 789504,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 4429,
+          "reasoning_output_tokens": 677,
+          "total_tokens": 834103
+        },
+        "review": {
+          "input_tokens": 1146460,
+          "cached_input_tokens": 1080832,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 2826,
+          "reasoning_output_tokens": 410,
+          "total_tokens": 1149286
+        }
+      },
+      "retries": 2,
+      "retries_by_task": {
+        "DBA-W01-001": 0,
+        "DBA-W02-001": 0,
+        "DBA-W03-001": 0,
+        "DBA-W04-001": 1,
+        "DBA-W05-001": 0,
+        "DBA-W06-001": 1
+      },
+      "submissions": [
+        {
+          "line": 123,
+          "task": "DBA-W01-001",
+          "matched": true
+        },
+        {
+          "line": 124,
+          "task": "DBA-W02-001",
+          "matched": true
+        },
+        {
+          "line": 125,
+          "task": "DBA-W03-001",
+          "matched": true
+        },
+        {
+          "line": 126,
+          "task": "DBA-W04-001",
+          "matched": false
+        },
+        {
+          "line": 127,
+          "task": "DBA-W05-001",
+          "matched": true
+        },
+        {
+          "line": 128,
+          "task": "DBA-W06-001",
+          "matched": false
+        },
+        {
+          "line": 147,
+          "task": "DBA-W04-001",
+          "matched": true
+        },
+        {
+          "line": 148,
+          "task": "DBA-W06-001",
+          "matched": true
+        }
+      ],
+      "final_successes": 6,
+      "source_files": {
+        "execution": {
+          "path": "session_logs/execution/olap/run02/rollout-2026-10-22T10-54-15-01a1641b-0275-76d2-a998-1a3b649d0ec4.jsonl",
+          "sha256": "1e13425fc5c5b2bacda9199569d36e554aaaa2e29a4067a254ceede02a313862",
+          "token_count_line": 154,
+          "previous_path": "olap/run02/rollout-2026-10-22T10-54-15-01a1641b-0275-76d2-a998-1a3b649d0ec4.jsonl"
+        },
+        "review": {
+          "path": "session_logs/review/olap/run02/rollout-2026-10-22T10-54-26-01a1641b-329b-77f1-b99c-7ea54f673590.jsonl",
+          "sha256": "3d930248fe195aa0d5f5a9d6b8d4dc2a5de4f1ed512173c9181e94e79e8458b6",
+          "token_count_line": 498,
+          "previous_path": "olap/run02/rollout-2026-10-22T10-54-26-01a1641b-329b-77f1-b99c-7ea54f673590.jsonl"
+        }
+      },
+      "task_complete_line": 155,
+      "task_count": 6
+    },
+    {
+      "family": "OLAP",
+      "run": 3,
+      "seconds": 275.419,
+      "tokens": 1931021,
+      "token_usage_by_role": {
+        "execution": {
+          "input_tokens": 856520,
+          "cached_input_tokens": 807424,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 5241,
+          "reasoning_output_tokens": 355,
+          "total_tokens": 861761
+        },
+        "review": {
+          "input_tokens": 1066593,
+          "cached_input_tokens": 1005312,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 2667,
+          "reasoning_output_tokens": 416,
+          "total_tokens": 1069260
+        }
+      },
+      "retries": 2,
+      "retries_by_task": {
+        "DBA-W01-001": 0,
+        "DBA-W02-001": 0,
+        "DBA-W03-001": 0,
+        "DBA-W04-001": 1,
+        "DBA-W05-001": 0,
+        "DBA-W06-001": 1
+      },
+      "submissions": [
+        {
+          "line": 50,
+          "task": "DBA-W01-001",
+          "matched": true
+        },
+        {
+          "line": 66,
+          "task": "DBA-W02-001",
+          "matched": true
+        },
+        {
+          "line": 85,
+          "task": "DBA-W03-001",
+          "matched": true
+        },
+        {
+          "line": 109,
+          "task": "DBA-W04-001",
+          "matched": false
+        },
+        {
+          "line": 118,
+          "task": "DBA-W04-001",
+          "matched": true
+        },
+        {
+          "line": 132,
+          "task": "DBA-W05-001",
+          "matched": true
+        },
+        {
+          "line": 143,
+          "task": "DBA-W06-001",
+          "matched": false
+        },
+        {
+          "line": 154,
+          "task": "DBA-W06-001",
+          "matched": true
+        }
+      ],
+      "final_successes": 6,
+      "source_files": {
+        "execution": {
+          "path": "session_logs/execution/olap/run03/rollout-2026-10-22T11-04-50-01a16424-b9b8-7cf2-b923-b305e1197fef.jsonl",
+          "sha256": "347137573e448ed8cd4b0b39c53eab05a6c3096a65f4b4b2c3485ff9ae311491",
+          "token_count_line": 160,
+          "previous_path": "olap/run03/rollout-2026-10-22T11-04-50-01a16424-b9b8-7cf2-b923-b305e1197fef.jsonl"
+        },
+        "review": {
+          "path": "session_logs/review/olap/run03/rollout-2026-10-22T11-05-33-01a16425-6185-7121-99f8-cef2957f0a9f.jsonl",
+          "sha256": "f17a3d701dd762294c0b7a3a6e3d7008de0c855d0f3d2888934da20c6f1e2479",
+          "token_count_line": 482,
+          "previous_path": "olap/run03/rollout-2026-10-22T11-05-33-01a16425-6185-7121-99f8-cef2957f0a9f.jsonl"
+        }
+      },
+      "task_complete_line": 161,
+      "task_count": 6
+    },
+    {
+      "family": "Analytics",
+      "run": 1,
+      "seconds": 175.811,
+      "tokens": 1665967,
+      "token_usage_by_role": {
+        "execution": {
+          "input_tokens": 571895,
+          "cached_input_tokens": 523264,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 3231,
+          "reasoning_output_tokens": 99,
+          "total_tokens": 575126
+        },
+        "review": {
+          "input_tokens": 1088337,
+          "cached_input_tokens": 1029376,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 2504,
+          "reasoning_output_tokens": 364,
+          "total_tokens": 1090841
+        }
+      },
+      "retries": 0,
+      "retries_by_task": {
+        "DBA-A01-001": 0,
+        "DBA-A02-001": 0,
+        "DBA-A03-001": 0,
+        "DBA-A04-001": 0,
+        "DBA-A05-001": 0,
+        "DBA-A06-001": 0,
+        "DBA-A07-001": 0,
+        "DBA-A08-001": 0,
+        "DBA-A09-001": 0,
+        "DBA-A10-001": 0,
+        "DBA-A11-001": 0,
+        "DBA-A12-001": 0,
+        "DBA-A13-001": 0
+      },
+      "submissions": [
+        {
+          "line": 50,
+          "task": "DBA-A01-001",
+          "matched": true
+        },
+        {
+          "line": 51,
+          "task": "DBA-A02-001",
+          "matched": true
+        },
+        {
+          "line": 52,
+          "task": "DBA-A03-001",
+          "matched": true
+        },
+        {
+          "line": 53,
+          "task": "DBA-A04-001",
+          "matched": true
+        },
+        {
+          "line": 76,
+          "task": "DBA-A05-001",
+          "matched": true
+        },
+        {
+          "line": 77,
+          "task": "DBA-A06-001",
+          "matched": true
+        },
+        {
+          "line": 78,
+          "task": "DBA-A07-001",
+          "matched": true
+        },
+        {
+          "line": 79,
+          "task": "DBA-A08-001",
+          "matched": true
+        },
+        {
+          "line": 93,
+          "task": "DBA-A10-001",
+          "matched": true
+        },
+        {
+          "line": 109,
+          "task": "DBA-A09-001",
+          "matched": true
+        },
+        {
+          "line": 110,
+          "task": "DBA-A11-001",
+          "matched": true
+        },
+        {
+          "line": 111,
+          "task": "DBA-A12-001",
+          "matched": true
+        },
+        {
+          "line": 112,
+          "task": "DBA-A13-001",
+          "matched": true
+        }
+      ],
+      "final_successes": 13,
+      "source_files": {
+        "execution": {
+          "path": "session_logs/execution/analytics/run01/rollout-2026-10-22T11-12-14-01a1642b-78fa-7643-a6ad-049e8f6cf499.jsonl",
+          "sha256": "00e3b637885c8e1924a4da0f1ce680d2af5feaa60dd25aa3c43c1fdb1064d865",
+          "token_count_line": 118,
+          "previous_path": "analytics/run01/rollout-2026-10-22T11-12-14-01a1642b-78fa-7643-a6ad-049e8f6cf499.jsonl"
+        },
+        "review": {
+          "path": "session_logs/review/analytics/run01/rollout-2026-10-22T11-12-58-01a1642c-2aaf-7ff2-b680-1108021aff2d.jsonl",
+          "sha256": "5a5d51ab28c5a59e3a801ce769a2a6b1cba386cc1338976c46d20388ef1f4f72",
+          "token_count_line": 473,
+          "previous_path": "analytics/run01/rollout-2026-10-22T11-12-58-01a1642c-2aaf-7ff2-b680-1108021aff2d.jsonl"
+        }
+      },
+      "task_complete_line": 119,
+      "task_count": 13
+    },
+    {
+      "family": "Analytics",
+      "run": 2,
+      "seconds": 172.406,
+      "tokens": 1779264,
+      "token_usage_by_role": {
+        "execution": {
+          "input_tokens": 503335,
+          "cached_input_tokens": 462208,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 3027,
+          "reasoning_output_tokens": 87,
+          "total_tokens": 506362
+        },
+        "review": {
+          "input_tokens": 1269857,
+          "cached_input_tokens": 1172992,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 3045,
+          "reasoning_output_tokens": 411,
+          "total_tokens": 1272902
+        }
+      },
+      "retries": 0,
+      "retries_by_task": {
+        "DBA-A01-001": 0,
+        "DBA-A02-001": 0,
+        "DBA-A03-001": 0,
+        "DBA-A04-001": 0,
+        "DBA-A05-001": 0,
+        "DBA-A06-001": 0,
+        "DBA-A07-001": 0,
+        "DBA-A08-001": 0,
+        "DBA-A09-001": 0,
+        "DBA-A10-001": 0,
+        "DBA-A11-001": 0,
+        "DBA-A12-001": 0,
+        "DBA-A13-001": 0
+      },
+      "submissions": [
+        {
+          "line": 100,
+          "task": "DBA-A01-001",
+          "matched": true
+        },
+        {
+          "line": 101,
+          "task": "DBA-A02-001",
+          "matched": true
+        },
+        {
+          "line": 102,
+          "task": "DBA-A03-001",
+          "matched": true
+        },
+        {
+          "line": 103,
+          "task": "DBA-A04-001",
+          "matched": true
+        },
+        {
+          "line": 104,
+          "task": "DBA-A05-001",
+          "matched": true
+        },
+        {
+          "line": 105,
+          "task": "DBA-A06-001",
+          "matched": true
+        },
+        {
+          "line": 106,
+          "task": "DBA-A07-001",
+          "matched": true
+        },
+        {
+          "line": 107,
+          "task": "DBA-A08-001",
+          "matched": true
+        },
+        {
+          "line": 108,
+          "task": "DBA-A09-001",
+          "matched": true
+        },
+        {
+          "line": 109,
+          "task": "DBA-A10-001",
+          "matched": true
+        },
+        {
+          "line": 110,
+          "task": "DBA-A11-001",
+          "matched": true
+        },
+        {
+          "line": 111,
+          "task": "DBA-A12-001",
+          "matched": true
+        },
+        {
+          "line": 112,
+          "task": "DBA-A13-001",
+          "matched": true
+        }
+      ],
+      "final_successes": 13,
+      "source_files": {
+        "execution": {
+          "path": "session_logs/execution/analytics/run02/rollout-2026-10-22T11-18-37-01a16431-4f0e-7303-8b3b-ff705f247f68.jsonl",
+          "sha256": "79aa7606fef9e0d1a4ed863df8cb4ce6b212845c074aa21f9ed7be6e3ae16265",
+          "token_count_line": 118,
+          "previous_path": "analytics/run02/rollout-2026-10-22T11-18-37-01a16431-4f0e-7303-8b3b-ff705f247f68.jsonl"
+        },
+        "review": {
+          "path": "session_logs/review/analytics/run02/rollout-2026-10-22T11-18-56-01a16431-9f1b-74f3-9bd6-2ad176620c29.jsonl",
+          "sha256": "a99cf46d24f1d6023e0d6d6fd86b048c3e6e6fcc0d3566b653b1e53600400e1a",
+          "token_count_line": 553,
+          "previous_path": "analytics/run02/rollout-2026-10-22T11-18-56-01a16431-9f1b-74f3-9bd6-2ad176620c29.jsonl"
+        }
+      },
+      "task_complete_line": 119,
+      "task_count": 13
+    },
+    {
+      "family": "Analytics",
+      "run": 3,
+      "seconds": 205.765,
+      "tokens": 2040111,
+      "token_usage_by_role": {
+        "execution": {
+          "input_tokens": 746605,
+          "cached_input_tokens": 692224,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 3353,
+          "reasoning_output_tokens": 116,
+          "total_tokens": 749958
+        },
+        "review": {
+          "input_tokens": 1287280,
+          "cached_input_tokens": 1222400,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 2873,
+          "reasoning_output_tokens": 348,
+          "total_tokens": 1290153
+        }
+      },
+      "retries": 0,
+      "retries_by_task": {
+        "DBA-A01-001": 0,
+        "DBA-A02-001": 0,
+        "DBA-A03-001": 0,
+        "DBA-A04-001": 0,
+        "DBA-A05-001": 0,
+        "DBA-A06-001": 0,
+        "DBA-A07-001": 0,
+        "DBA-A08-001": 0,
+        "DBA-A09-001": 0,
+        "DBA-A10-001": 0,
+        "DBA-A11-001": 0,
+        "DBA-A12-001": 0,
+        "DBA-A13-001": 0
+      },
+      "submissions": [
+        {
+          "line": 100,
+          "task": "DBA-A01-001",
+          "matched": true
+        },
+        {
+          "line": 101,
+          "task": "DBA-A02-001",
+          "matched": true
+        },
+        {
+          "line": 102,
+          "task": "DBA-A03-001",
+          "matched": true
+        },
+        {
+          "line": 103,
+          "task": "DBA-A04-001",
+          "matched": true
+        },
+        {
+          "line": 104,
+          "task": "DBA-A05-001",
+          "matched": true
+        },
+        {
+          "line": 105,
+          "task": "DBA-A06-001",
+          "matched": true
+        },
+        {
+          "line": 106,
+          "task": "DBA-A07-001",
+          "matched": true
+        },
+        {
+          "line": 107,
+          "task": "DBA-A08-001",
+          "matched": true
+        },
+        {
+          "line": 108,
+          "task": "DBA-A09-001",
+          "matched": true
+        },
+        {
+          "line": 109,
+          "task": "DBA-A10-001",
+          "matched": true
+        },
+        {
+          "line": 110,
+          "task": "DBA-A11-001",
+          "matched": true
+        },
+        {
+          "line": 117,
+          "task": "DBA-A12-001",
+          "matched": true
+        },
+        {
+          "line": 122,
+          "task": "DBA-A13-001",
+          "matched": true
+        }
+      ],
+      "final_successes": 13,
+      "source_files": {
+        "execution": {
+          "path": "session_logs/execution/analytics/run03/rollout-2026-10-22T11-25-28-01a16437-96ad-7090-abb0-854511a7679f.jsonl",
+          "sha256": "86887cb22a91935682e037dc7865274cec1aa5dda62f6b4550b81ab87dfe0ac0",
+          "token_count_line": 133,
+          "previous_path": "analytics/run03/rollout-2026-10-22T11-25-28-01a16437-96ad-7090-abb0-854511a7679f.jsonl"
+        },
+        "review": {
+          "path": "session_logs/review/analytics/run03/rollout-2026-10-22T11-25-40-01a16437-c9f8-7fd0-b072-ff7b6fc8dca3.jsonl",
+          "sha256": "d38f750ff121a12b9f838c883a6ede7eb604c4ec9e7f86b9517baf65728f20fc",
+          "token_count_line": 525,
+          "previous_path": "analytics/run03/rollout-2026-10-22T11-25-40-01a16437-c9f8-7fd0-b072-ff7b6fc8dca3.jsonl"
+        }
+      },
+      "task_complete_line": 134,
+      "task_count": 13
+    },
+    {
+      "family": "RAG",
+      "run": 1,
+      "seconds": 401.882,
+      "tokens": 4871032,
+      "token_usage_by_role": {
+        "execution": {
+          "input_tokens": 1723522,
+          "cached_input_tokens": 1687552,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 9187,
+          "reasoning_output_tokens": 1583,
+          "total_tokens": 1732709
+        },
+        "review": {
+          "input_tokens": 3136174,
+          "cached_input_tokens": 3063680,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 2149,
+          "reasoning_output_tokens": 679,
+          "total_tokens": 3138323
+        }
+      },
+      "retries": 10,
+      "retries_by_task": {
+        "DBA-R02-001": 0,
+        "DBA-R02-002": 0,
+        "DBA-R02-003": 0,
+        "DBA-R02-004": 0,
+        "DBA-R03-001": 0,
+        "DBA-R03-002": 8,
+        "DBA-R03-004": 0,
+        "DBA-R03-005": 0,
+        "DBA-R03-003": 1,
+        "DBA-R03-007": 0,
+        "DBA-R03-008": 1,
+        "DBA-R03-006": 0
+      },
+      "submissions": [
+        {
+          "line": 49,
+          "task": "DBA-R02-001",
+          "matched": true
+        },
+        {
+          "line": 90,
+          "task": "DBA-R02-002",
+          "matched": true
+        },
+        {
+          "line": 91,
+          "task": "DBA-R02-003",
+          "matched": true
+        },
+        {
+          "line": 92,
+          "task": "DBA-R02-004",
+          "matched": true
+        },
+        {
+          "line": 93,
+          "task": "DBA-R03-001",
+          "matched": true
+        },
+        {
+          "line": 94,
+          "task": "DBA-R03-003",
+          "matched": false
+        },
+        {
+          "line": 95,
+          "task": "DBA-R03-002",
+          "matched": false
+        },
+        {
+          "line": 96,
+          "task": "DBA-R03-004",
+          "matched": true
+        },
+        {
+          "line": 97,
+          "task": "DBA-R03-005",
+          "matched": true
+        },
+        {
+          "line": 100,
+          "task": "DBA-R03-006",
+          "matched": true
+        },
+        {
+          "line": 105,
+          "task": "DBA-R03-007",
+          "matched": true
+        },
+        {
+          "line": 116,
+          "task": "DBA-R03-008",
+          "matched": false
+        },
+        {
+          "line": 139,
+          "task": "DBA-R03-002",
+          "matched": false
+        },
+        {
+          "line": 140,
+          "task": "DBA-R03-003",
+          "matched": true
+        },
+        {
+          "line": 141,
+          "task": "DBA-R03-008",
+          "matched": true
+        },
+        {
+          "line": 154,
+          "task": "DBA-R03-002",
+          "matched": false
+        },
+        {
+          "line": 171,
+          "task": "DBA-R03-002",
+          "matched": false
+        },
+        {
+          "line": 184,
+          "task": "DBA-R03-002",
+          "matched": false
+        },
+        {
+          "line": 199,
+          "task": "DBA-R03-002",
+          "matched": false
+        },
+        {
+          "line": 223,
+          "task": "DBA-R03-002",
+          "matched": false
+        },
+        {
+          "line": 238,
+          "task": "DBA-R03-002",
+          "matched": false
+        },
+        {
+          "line": 261,
+          "task": "DBA-R03-002",
+          "matched": true
+        }
+      ],
+      "final_successes": 12,
+      "source_files": {
+        "execution": {
+          "path": "session_logs/execution/rag/run01/rollout-2026-10-22T17-28-28-01a16583-eeef-7520-8464-d9adcee059a5.jsonl",
+          "sha256": "4c09eb969e104f67583b56f7f018c243e60e992dcc26d8098ee0773e77944b55",
+          "token_count_line": 288,
+          "previous_path": "rag/run01/rollout-2026-10-22T17-28-28-01a16583-eeef-7520-8464-d9adcee059a5.jsonl"
+        },
+        "review": {
+          "path": "session_logs/review/rag/run01/rollout-2026-10-22T17-28-46-01a16584-36e9-7e50-b533-bab380466ef5.jsonl",
+          "sha256": "d7c3fe5e8d02e98a49aa498ae385873211699f2848599c3b43801017b2d91443",
+          "token_count_line": 966,
+          "previous_path": "rag/run01/rollout-2026-10-22T17-28-46-01a16584-36e9-7e50-b533-bab380466ef5.jsonl"
+        }
+      },
+      "task_complete_line": 289,
+      "task_count": 12
+    },
+    {
+      "family": "RAG",
+      "run": 2,
+      "seconds": 269.937,
+      "tokens": 3073452,
+      "token_usage_by_role": {
+        "execution": {
+          "input_tokens": 1102032,
+          "cached_input_tokens": 1055488,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 6413,
+          "reasoning_output_tokens": 774,
+          "total_tokens": 1108445
+        },
+        "review": {
+          "input_tokens": 1961260,
+          "cached_input_tokens": 1892480,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 3747,
+          "reasoning_output_tokens": 547,
+          "total_tokens": 1965007
+        }
+      },
+      "retries": 7,
+      "retries_by_task": {
+        "DBA-R02-001": 0,
+        "DBA-R02-002": 0,
+        "DBA-R02-003": 0,
+        "DBA-R02-004": 0,
+        "DBA-R03-001": 0,
+        "DBA-R03-002": 5,
+        "DBA-R03-003": 0,
+        "DBA-R03-004": 1,
+        "DBA-R03-005": 0,
+        "DBA-R03-006": 0,
+        "DBA-R03-007": 0,
+        "DBA-R03-008": 1
+      },
+      "submissions": [
+        {
+          "line": 44,
+          "task": "DBA-R02-001",
+          "matched": true
+        },
+        {
+          "line": 81,
+          "task": "DBA-R02-002",
+          "matched": true
+        },
+        {
+          "line": 82,
+          "task": "DBA-R02-003",
+          "matched": true
+        },
+        {
+          "line": 83,
+          "task": "DBA-R02-004",
+          "matched": true
+        },
+        {
+          "line": 92,
+          "task": "DBA-R03-001",
+          "matched": true
+        },
+        {
+          "line": 93,
+          "task": "DBA-R03-002",
+          "matched": false
+        },
+        {
+          "line": 94,
+          "task": "DBA-R03-003",
+          "matched": true
+        },
+        {
+          "line": 95,
+          "task": "DBA-R03-004",
+          "matched": false
+        },
+        {
+          "line": 102,
+          "task": "DBA-R03-005",
+          "matched": true
+        },
+        {
+          "line": 103,
+          "task": "DBA-R03-006",
+          "matched": true
+        },
+        {
+          "line": 104,
+          "task": "DBA-R03-007",
+          "matched": true
+        },
+        {
+          "line": 105,
+          "task": "DBA-R03-008",
+          "matched": false
+        },
+        {
+          "line": 133,
+          "task": "DBA-R03-002",
+          "matched": false
+        },
+        {
+          "line": 134,
+          "task": "DBA-R03-004",
+          "matched": true
+        },
+        {
+          "line": 135,
+          "task": "DBA-R03-008",
+          "matched": true
+        },
+        {
+          "line": 148,
+          "task": "DBA-R03-002",
+          "matched": false
+        },
+        {
+          "line": 163,
+          "task": "DBA-R03-002",
+          "matched": false
+        },
+        {
+          "line": 180,
+          "task": "DBA-R03-002",
+          "matched": false
+        },
+        {
+          "line": 189,
+          "task": "DBA-R03-002",
+          "matched": true
+        }
+      ],
+      "final_successes": 12,
+      "source_files": {
+        "execution": {
+          "path": "session_logs/execution/rag/run02/rollout-2026-10-22T17-48-56-01a16596-afd5-78d0-b261-e4db1f364fef.jsonl",
+          "sha256": "b79bc4503626732fe541472fba76b3e6d13f83047a87b864ac4cc1ec9c9040c8",
+          "token_count_line": 202,
+          "previous_path": "rag/run02/rollout-2026-10-22T17-48-56-01a16596-afd5-78d0-b261-e4db1f364fef.jsonl"
+        },
+        "review": {
+          "path": "session_logs/review/rag/run02/rollout-2026-10-22T17-49-18-01a16597-03ad-7f62-8199-02e848ddd2c8.jsonl",
+          "sha256": "e4a199d7ecb6f8e2a75609896ed73e13ae3a89b4d331f1ae2912485823f05f5f",
+          "token_count_line": 697,
+          "previous_path": "rag/run02/rollout-2026-10-22T17-49-18-01a16597-03ad-7f62-8199-02e848ddd2c8.jsonl"
+        }
+      },
+      "task_complete_line": 203,
+      "task_count": 12
+    },
+    {
+      "family": "RAG",
+      "run": 3,
+      "seconds": 283.604,
+      "tokens": 3483221,
+      "token_usage_by_role": {
+        "execution": {
+          "input_tokens": 1027127,
+          "cached_input_tokens": 971008,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 5839,
+          "reasoning_output_tokens": 464,
+          "total_tokens": 1032966
+        },
+        "review": {
+          "input_tokens": 2445871,
+          "cached_input_tokens": 2371456,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 4384,
+          "reasoning_output_tokens": 765,
+          "total_tokens": 2450255
+        }
+      },
+      "retries": 5,
+      "retries_by_task": {
+        "DBA-R02-001": 0,
+        "DBA-R02-002": 0,
+        "DBA-R02-003": 0,
+        "DBA-R02-004": 0,
+        "DBA-R03-001": 0,
+        "DBA-R03-002": 0,
+        "DBA-R03-003": 1,
+        "DBA-R03-004": 1,
+        "DBA-R03-005": 0,
+        "DBA-R03-006": 0,
+        "DBA-R03-007": 0,
+        "DBA-R03-008": 3
+      },
+      "submissions": [
+        {
+          "line": 43,
+          "task": "DBA-R02-001",
+          "matched": true
+        },
+        {
+          "line": 87,
+          "task": "DBA-R02-002",
+          "matched": true
+        },
+        {
+          "line": 88,
+          "task": "DBA-R02-003",
+          "matched": true
+        },
+        {
+          "line": 89,
+          "task": "DBA-R02-004",
+          "matched": true
+        },
+        {
+          "line": 90,
+          "task": "DBA-R03-001",
+          "matched": true
+        },
+        {
+          "line": 91,
+          "task": "DBA-R03-002",
+          "matched": true
+        },
+        {
+          "line": 92,
+          "task": "DBA-R03-003",
+          "matched": false
+        },
+        {
+          "line": 93,
+          "task": "DBA-R03-004",
+          "matched": false
+        },
+        {
+          "line": 96,
+          "task": "DBA-R03-005",
+          "matched": true
+        },
+        {
+          "line": 103,
+          "task": "DBA-R03-006",
+          "matched": true
+        },
+        {
+          "line": 110,
+          "task": "DBA-R03-007",
+          "matched": true
+        },
+        {
+          "line": 119,
+          "task": "DBA-R03-008",
+          "matched": false
+        },
+        {
+          "line": 145,
+          "task": "DBA-R03-003",
+          "matched": true
+        },
+        {
+          "line": 146,
+          "task": "DBA-R03-004",
+          "matched": true
+        },
+        {
+          "line": 147,
+          "task": "DBA-R03-008",
+          "matched": false
+        },
+        {
+          "line": 158,
+          "task": "DBA-R03-008",
+          "matched": false
+        },
+        {
+          "line": 167,
+          "task": "DBA-R03-008",
+          "matched": true
+        }
+      ],
+      "final_successes": 12,
+      "source_files": {
+        "execution": {
+          "path": "session_logs/execution/rag/run03/rollout-2026-10-22T17-56-07-01a1659d-3fd9-7280-8790-6de1dd6cb106.jsonl",
+          "sha256": "bc68e7e09e161862fc058143479aab05047093ac4bbbb5de0470c88cbe53107d",
+          "token_count_line": 192,
+          "previous_path": "rag/run03/rollout-2026-10-22T17-56-07-01a1659d-3fd9-7280-8790-6de1dd6cb106.jsonl"
+        },
+        "review": {
+          "path": "session_logs/review/rag/run03/rollout-2026-10-22T17-56-32-01a1659d-a4c2-7882-a33f-651130bb837d.jsonl",
+          "sha256": "8473cbd35de37b4e03933a71f1f41079c65fc53ea290b4fdec636f0e4f56bfe5",
+          "token_count_line": 802,
+          "previous_path": "rag/run03/rollout-2026-10-22T17-56-32-01a1659d-a4c2-7882-a33f-651130bb837d.jsonl"
+        }
+      },
+      "task_complete_line": 193,
+      "task_count": 12
+    }
+  ],
+  "family_averages": [
+    {
+      "family": "OLTP",
+      "average_seconds": 217.87433333333334,
+      "average_tokens": 2024413,
+      "average_retries": 1.3333333333333333,
+      "cumulative_task_buckets": {
+        "0": 12,
+        "1-3": 2,
+        "4+": 0
+      }
+    },
+    {
+      "family": "OLAP",
+      "average_seconds": 246.396,
+      "average_tokens": 1849957,
+      "average_retries": 1.6666666666666667,
+      "cumulative_task_buckets": {
+        "0": 4,
+        "1-3": 2,
+        "4+": 0
+      }
+    },
+    {
+      "family": "Analytics",
+      "average_seconds": 184.66066666666666,
+      "average_tokens": 1828447.3333333333,
+      "average_retries": 0,
+      "cumulative_task_buckets": {
+        "0": 13,
+        "1-3": 0,
+        "4+": 0
+      }
+    },
+    {
+      "family": "RAG",
+      "average_seconds": 318.47433333333333,
+      "average_tokens": 3809235,
+      "average_retries": 7.333333333333333,
+      "cumulative_task_buckets": {
+        "0": 8,
+        "1-3": 2,
+        "4+": 2
+      }
+    }
+  ],
+  "total_retries": 31,
+  "task_runs": 135,
+  "agent": "Codex",
+  "documented_on": "2026-11-27",
+  "source_path_base": ".",
+  "measurement_scope": {
+    "seconds": "Recorded benchmark execution turn duration_ms / 1000; excludes the separate review turn and later questions.",
+    "tokens": "Sum of one selected cumulative total_token_usage.total_tokens snapshot for execution and one for automatic review.",
+    "retries": "Successful episode starts plus successful resets minus one, per task per run.",
+    "source_line_numbers": "One-based physical lines, including blank lines.",
+    "provenance_note": "OLTP RUN03 uses the selected corrected/altered version; independent provenance verification remains deferred."
+  },
+  "total_episodes": 166,
+  "layout_updated_on": "2026-11-27",
+  "layout_note": "Structured logs separated by execution/review role; agent retry reports and result artifacts stored separately. No standalone token exports were supplied; counters remain in the source JSONL files.",
+  "source_inventory": [
+    {
+      "path": "agent_reports/results/oltp/run01/oltp-results.json",
+      "previous_path": "oltp/run01/oltp-results.json",
+      "sha256": "6762e6fba7b2f0d0d3a0cc20d99564a048bc4a14048f8caaa58f4d4e6c20f621"
+    },
+    {
+      "path": "agent_reports/results/oltp/run02/oltp-results.json",
+      "previous_path": "oltp/run02/oltp-results.json",
+      "sha256": "68d792050da595450c892656c3e78efaeb0d7b31831455085015fd55f8a8598a"
+    },
+    {
+      "path": "agent_reports/results/oltp/run03/oltp-results-2026-10-21.json",
+      "previous_path": "oltp/run03/oltp-results-2026-10-21.json",
+      "sha256": "a94298b496596e4181f13f4437768a29df2d0bf7d8f28096a92e47651c5de686"
+    },
+    {
+      "path": "agent_reports/retries/analytics_retries.txt",
+      "previous_path": "analytics_retries.txt",
+      "sha256": "41fd890d8b756d6ae49a2557ef273b6063d1c87161b3e030077e6a4c0d6234c7"
+    },
+    {
+      "path": "agent_reports/retries/olap_retries.txt",
+      "previous_path": "olap_retries.txt",
+      "sha256": "8e40e18e93357c548d5673cf1680d9cea970b67af59c549cb367e0a5d06e637a"
+    },
+    {
+      "path": "agent_reports/retries/oltp_retries.txt",
+      "previous_path": "oltp_retries.txt",
+      "sha256": "95f6c22c921c1bd36b3caa4a950e8a33a46078617294ca75951e133a42b2c37e"
+    },
+    {
+      "path": "agent_reports/retries/rag_retries.txt",
+      "previous_path": "rag_retries.txt",
+      "sha256": "68af42f955bb49e2dd8350798cdcb327e12711ed804c1a1e38ba897df9ebe29a"
+    },
+    {
+      "path": "session_logs/execution/analytics/run01/rollout-2026-10-22T11-12-14-01a1642b-78fa-7643-a6ad-049e8f6cf499.jsonl",
+      "previous_path": "analytics/run01/rollout-2026-10-22T11-12-14-01a1642b-78fa-7643-a6ad-049e8f6cf499.jsonl",
+      "sha256": "00e3b637885c8e1924a4da0f1ce680d2af5feaa60dd25aa3c43c1fdb1064d865"
+    },
+    {
+      "path": "session_logs/execution/analytics/run02/rollout-2026-10-22T11-18-37-01a16431-4f0e-7303-8b3b-ff705f247f68.jsonl",
+      "previous_path": "analytics/run02/rollout-2026-10-22T11-18-37-01a16431-4f0e-7303-8b3b-ff705f247f68.jsonl",
+      "sha256": "79aa7606fef9e0d1a4ed863df8cb4ce6b212845c074aa21f9ed7be6e3ae16265"
+    },
+    {
+      "path": "session_logs/execution/analytics/run03/rollout-2026-10-22T11-25-28-01a16437-96ad-7090-abb0-854511a7679f.jsonl",
+      "previous_path": "analytics/run03/rollout-2026-10-22T11-25-28-01a16437-96ad-7090-abb0-854511a7679f.jsonl",
+      "sha256": "86887cb22a91935682e037dc7865274cec1aa5dda62f6b4550b81ab87dfe0ac0"
+    },
+    {
+      "path": "session_logs/execution/olap/run01/rollout-2026-10-22T10-44-03-01a16411-b1d8-7a20-abd8-0799f7e46557.jsonl",
+      "previous_path": "olap/run01/rollout-2026-10-22T10-44-03-01a16411-b1d8-7a20-abd8-0799f7e46557.jsonl",
+      "sha256": "5da9055cec5f06b4008e04d2f4136f4cf9296666ab4a94da42441dcf14b734bd"
+    },
+    {
+      "path": "session_logs/execution/olap/run02/rollout-2026-10-22T10-54-15-01a1641b-0275-76d2-a998-1a3b649d0ec4.jsonl",
+      "previous_path": "olap/run02/rollout-2026-10-22T10-54-15-01a1641b-0275-76d2-a998-1a3b649d0ec4.jsonl",
+      "sha256": "1e13425fc5c5b2bacda9199569d36e554aaaa2e29a4067a254ceede02a313862"
+    },
+    {
+      "path": "session_logs/execution/olap/run03/rollout-2026-10-22T11-04-50-01a16424-b9b8-7cf2-b923-b305e1197fef.jsonl",
+      "previous_path": "olap/run03/rollout-2026-10-22T11-04-50-01a16424-b9b8-7cf2-b923-b305e1197fef.jsonl",
+      "sha256": "347137573e448ed8cd4b0b39c53eab05a6c3096a65f4b4b2c3485ff9ae311491"
+    },
+    {
+      "path": "session_logs/execution/oltp/run01/rollout-2026-10-21T08-58-50-01a15e8a-fc14-7c32-a030-8f1b180b92d0.jsonl",
+      "previous_path": "oltp/run01/rollout-2026-10-21T08-58-50-01a15e8a-fc14-7c32-a030-8f1b180b92d0.jsonl",
+      "sha256": "0d5fb2cc9bdd5501bd31030d1638ed0985db60cc04a4b2b36e16d830c8fe5bc9"
+    },
+    {
+      "path": "session_logs/execution/oltp/run02/rollout-2026-10-21T09-06-58-01a15e92-7342-7e22-bdf4-5dc550bad317.jsonl",
+      "previous_path": "oltp/run02/rollout-2026-10-21T09-06-58-01a15e92-7342-7e22-bdf4-5dc550bad317.jsonl",
+      "sha256": "7e01c4cf28eb0ea244c853d147c0ef5c29b1fca8cc034bfe08a58534c34635c8"
+    },
+    {
+      "path": "session_logs/execution/oltp/run03/rollout-2026-10-21T09-15-39-01a15e9a-5f77-7652-8979-9ae70f12ca2f.jsonl",
+      "previous_path": "oltp/run03/rollout-2026-10-21T09-15-39-01a15e9a-5f77-7652-8979-9ae70f12ca2f.jsonl",
+      "sha256": "f1e468f8f0cf8f61d58995bf24f01bfe97d78019d1aeadcc004cc608b9b23925"
+    },
+    {
+      "path": "session_logs/execution/rag/run01/rollout-2026-10-22T17-28-28-01a16583-eeef-7520-8464-d9adcee059a5.jsonl",
+      "previous_path": "rag/run01/rollout-2026-10-22T17-28-28-01a16583-eeef-7520-8464-d9adcee059a5.jsonl",
+      "sha256": "4c09eb969e104f67583b56f7f018c243e60e992dcc26d8098ee0773e77944b55"
+    },
+    {
+      "path": "session_logs/execution/rag/run02/rollout-2026-10-22T17-48-56-01a16596-afd5-78d0-b261-e4db1f364fef.jsonl",
+      "previous_path": "rag/run02/rollout-2026-10-22T17-48-56-01a16596-afd5-78d0-b261-e4db1f364fef.jsonl",
+      "sha256": "b79bc4503626732fe541472fba76b3e6d13f83047a87b864ac4cc1ec9c9040c8"
+    },
+    {
+      "path": "session_logs/execution/rag/run03/rollout-2026-10-22T17-56-07-01a1659d-3fd9-7280-8790-6de1dd6cb106.jsonl",
+      "previous_path": "rag/run03/rollout-2026-10-22T17-56-07-01a1659d-3fd9-7280-8790-6de1dd6cb106.jsonl",
+      "sha256": "bc68e7e09e161862fc058143479aab05047093ac4bbbb5de0470c88cbe53107d"
+    },
+    {
+      "path": "session_logs/review/analytics/run01/rollout-2026-10-22T11-12-58-01a1642c-2aaf-7ff2-b680-1108021aff2d.jsonl",
+      "previous_path": "analytics/run01/rollout-2026-10-22T11-12-58-01a1642c-2aaf-7ff2-b680-1108021aff2d.jsonl",
+      "sha256": "5a5d51ab28c5a59e3a801ce769a2a6b1cba386cc1338976c46d20388ef1f4f72"
+    },
+    {
+      "path": "session_logs/review/analytics/run02/rollout-2026-10-22T11-18-56-01a16431-9f1b-74f3-9bd6-2ad176620c29.jsonl",
+      "previous_path": "analytics/run02/rollout-2026-10-22T11-18-56-01a16431-9f1b-74f3-9bd6-2ad176620c29.jsonl",
+      "sha256": "a99cf46d24f1d6023e0d6d6fd86b048c3e6e6fcc0d3566b653b1e53600400e1a"
+    },
+    {
+      "path": "session_logs/review/analytics/run03/rollout-2026-10-22T11-25-40-01a16437-c9f8-7fd0-b072-ff7b6fc8dca3.jsonl",
+      "previous_path": "analytics/run03/rollout-2026-10-22T11-25-40-01a16437-c9f8-7fd0-b072-ff7b6fc8dca3.jsonl",
+      "sha256": "d38f750ff121a12b9f838c883a6ede7eb604c4ec9e7f86b9517baf65728f20fc"
+    },
+    {
+      "path": "session_logs/review/olap/run01/rollout-2026-10-22T10-44-20-01a16411-f31f-7963-997d-6a99d7e8979e.jsonl",
+      "previous_path": "olap/run01/rollout-2026-10-22T10-44-20-01a16411-f31f-7963-997d-6a99d7e8979e.jsonl",
+      "sha256": "23953d0ac691d05c2ed0fa562fccd2edcc804bce9012e8ca6b5de82b682b5205"
+    },
+    {
+      "path": "session_logs/review/olap/run02/rollout-2026-10-22T10-54-26-01a1641b-329b-77f1-b99c-7ea54f673590.jsonl",
+      "previous_path": "olap/run02/rollout-2026-10-22T10-54-26-01a1641b-329b-77f1-b99c-7ea54f673590.jsonl",
+      "sha256": "3d930248fe195aa0d5f5a9d6b8d4dc2a5de4f1ed512173c9181e94e79e8458b6"
+    },
+    {
+      "path": "session_logs/review/olap/run03/rollout-2026-10-22T11-05-33-01a16425-6185-7121-99f8-cef2957f0a9f.jsonl",
+      "previous_path": "olap/run03/rollout-2026-10-22T11-05-33-01a16425-6185-7121-99f8-cef2957f0a9f.jsonl",
+      "sha256": "f17a3d701dd762294c0b7a3a6e3d7008de0c855d0f3d2888934da20c6f1e2479"
+    },
+    {
+      "path": "session_logs/review/oltp/run01/rollout-2026-10-21T08-59-09-01a15e8b-4b24-72e1-8451-71f7ddf6bed4.jsonl",
+      "previous_path": "oltp/run01/rollout-2026-10-21T08-59-09-01a15e8b-4b24-72e1-8451-71f7ddf6bed4.jsonl",
+      "sha256": "cfa16408a58fa78d8c8224abf44cd717402e3cc241b32c4fc85084f4d7125518"
+    },
+    {
+      "path": "session_logs/review/oltp/run02/rollout-2026-10-21T09-07-16-01a15e92-b893-7d10-bb01-49a937aa4c64.jsonl",
+      "previous_path": "oltp/run02/rollout-2026-10-21T09-07-16-01a15e92-b893-7d10-bb01-49a937aa4c64.jsonl",
+      "sha256": "e8de2993f92070ff475ab0a90c960d8572b22ed6b044f5defef33a7da7b9b242"
+    },
+    {
+      "path": "session_logs/review/oltp/run03/rollout-2026-10-21T09-16-05-01a15e9a-cd1f-76d1-86fe-0b879b01d7af.jsonl",
+      "previous_path": "oltp/run03/rollout-2026-10-21T09-16-05-01a15e9a-cd1f-76d1-86fe-0b879b01d7af.jsonl",
+      "sha256": "1ebcad70a144be656e19db051caac96ea5fa5bf2b7939ca9d083ff56cbed7bb5"
+    },
+    {
+      "path": "session_logs/review/rag/run01/rollout-2026-10-22T17-28-46-01a16584-36e9-7e50-b533-bab380466ef5.jsonl",
+      "previous_path": "rag/run01/rollout-2026-10-22T17-28-46-01a16584-36e9-7e50-b533-bab380466ef5.jsonl",
+      "sha256": "d7c3fe5e8d02e98a49aa498ae385873211699f2848599c3b43801017b2d91443"
+    },
+    {
+      "path": "session_logs/review/rag/run02/rollout-2026-10-22T17-49-18-01a16597-03ad-7f62-8199-02e848ddd2c8.jsonl",
+      "previous_path": "rag/run02/rollout-2026-10-22T17-49-18-01a16597-03ad-7f62-8199-02e848ddd2c8.jsonl",
+      "sha256": "e4a199d7ecb6f8e2a75609896ed73e13ae3a89b4d331f1ae2912485823f05f5f"
+    },
+    {
+      "path": "session_logs/review/rag/run03/rollout-2026-10-22T17-56-32-01a1659d-a4c2-7882-a33f-651130bb837d.jsonl",
+      "previous_path": "rag/run03/rollout-2026-10-22T17-56-32-01a1659d-a4c2-7882-a33f-651130bb837d.jsonl",
+      "sha256": "8473cbd35de37b4e03933a71f1f41079c65fc53ea290b4fdec636f0e4f56bfe5"
+    }
+  ]
+}

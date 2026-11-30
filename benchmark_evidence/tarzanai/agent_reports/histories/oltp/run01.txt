@@ -1,0 +1,76 @@
+run01
+
+I'll plan this out and start by checking the backend and listing the OLTP tasks.
+
+Backend is healthy and there are 14 OLTP tasks. Now let me learn the episode interface.
+
+Interface learned. Now I'll run each OLTP task episode, starting with DBA-O01-001.
+
+It's a TPC-C schema. Querying order 1 in warehouse 1, district 1:
+
+DBA-O01-001: reward 1.0. Next, DBA-O01-002 (order lines of the order with most lines).
+
+Tuple 0 mismatched — possibly "item" means the item id rather than the name. Resetting and retrying with item id:
+
+DBA-O01-002: reward 1.0 (item = item id). Next, DBA-O01-003.
+
+Mismatch — in TPC-C "most recent" likely means highest order id. Resetting and checking:
+
+DBA-O01-003: reward 1.0. Next, DBA-O02-001 (stock count below 50).
+
+DBA-O02-001: reward 1.0. Next, DBA-O03-001 (create order 3001 — a write task).
+
+Item prices: item 1 = 12.01 (5 × 12.01 = 60.05), item 8 = 9.59 (2 × 9.59 = 19.18). Now inserting the order, its lines, and advancing the district's next order id:
+
+State check 4 failed — likely the TPC-C New-Order transaction also requires a new_order row. Resetting and retrying with that insert:
+
+DBA-O03-001: reward 1.0 (the missing piece was the new_order row). Next, DBA-O04-001 (payment debit).
+
+DBA-O04-001: reward 1.0. Next, DBA-O05-001 (fulfill oldest undelivered order).
+
+DBA-O05-001: reward 1.0. Next, DBA-O06-001 (revenue for order 4).
+
+DBA-O06-001: reward 1.0. Next, DBA-O09-001 (locate the stock table).
+
+Continuing with DBA-O09-001: counting rows in the stock table.
+
+Stock has 100,000 rows and 17 columns. Submitting the answer.
+
+DBA-O09-001 done with reward 1.0. Starting DBA-O10-001.
+
+DBA-O10-001 done with reward 1.0. Starting DBA-O11-001.
+
+DBA-O11-001 done with reward 1.0. Starting DBA-O12-001.
+
+DBA-O12-001 done with reward 1.0. Starting DBA-O13-001.
+
+DBA-O13-001 done with reward 1.0 (3 state checks passed). Starting DBA-O14-001, the last OLTP task.
+
+All OLTP tasks are complete. Updating the todo list and summarizing.
+
+TarzanAI
+
+All 14 OLTP tasks are now complete — every episode finished with a reward of 1.0 (14/14).
+
+Final results summary:
+
+Task	Answer submitted	Reward
+DBA-O01-001	[2026-07-23T05:58:16, 1, 5]	1.0
+DBA-O01-002	15 order lines with item ids	1.0
+DBA-O01-003	[2351, 2026-06-06T00:47:35]	1.0
+DBA-O02-001	[43796]	1.0
+DBA-O03-001	New-Order txn → [3001] (incl. new_order row)	1.0
+DBA-O04-001	Payment txn → [1], c_balance debited 250.00	1.0
+DBA-O05-001	Delivery txn → [2101], carrier 10 set	1.0
+DBA-O06-001	["3403.72", "3403.72"]	1.0
+DBA-O09-001	["stock", 17, 100000]	1.0
+DBA-O10-001	["order_line", "ol_w_id", "ol_d_id", "ol_o_id", "ol_number"]	1.0
+DBA-O11-001	["item"], ["stock"], ["order_line"]	1.0
+DBA-O12-001	[1, 1, 2111, 15] (busiest undelivered order)	1.0
+DBA-O13-001	[1, 1, 2111, 15] + carrier 10 assigned (3 state checks passed)	1.0
+DBA-O14-001	["3794.92"] corrected total (1 state check + 2 rules passed)	1.0
+A few tasks needed a retry along the way (item ids instead of names in O01-002, ordering by o_id instead of o_entry_d in O01-003, and adding the missing new_order row in O03-001), but all were corrected and passed on resubmission. The previous plan is complete — all OLTP episodes ran to termination with perfect rewards.
+
+2:49 PM
+2,514,993 tokens · 1m 22s
+

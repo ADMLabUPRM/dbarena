@@ -1,0 +1,21 @@
+RUN01
+
+Sí — verifiqué los conteos exactos contra el historial de sesiones y la transcripción (cada submit_final_answer fallido termina el episodio, así que cada reintento = 1 episodio fallido antes del 1.0):
+
+Task	Reintentos fallidos	Detalle
+DBA-R02-001	0	pasó al primer intento
+DBA-R02-002	0	pasó al primer intento
+DBA-R02-003	0	pasó al primer intento
+DBA-R02-004	0	pasó al primer intento
+DBA-R03-001	0	pasó al primer intento
+DBA-R03-002	8	6 intentos con 0.75 (faltaba el estado de resolución como elemento del rubric) + 2 con 0.0; el pase llegó al 9.º episodio
+DBA-R03-003	1	0.0 por citar INC-1029 (fuera del rubric); pasé a INC-1110+1111 → 1.0
+DBA-R03-004	1	0.0 faltando INC-1108; con los tres incidentes → 1.0
+DBA-R03-005	0	pasó al primer intento
+DBA-R03-006	0	pasó al primer intento
+DBA-R03-007	0	pasó al primer intento
+DBA-R03-008	1	0.0 con el superconjunto de 11 incidentes; con solo INC-1049+1105+1118 → 1.0
+Totales: 11 reintentos en 23 episodios (23 submissions, una por episodio). Solo 4 de 12 tareas necesitaron reintentos, y R03-002 concentró 8 de los 11 — fue el único donde el juez daba crédito parcial (0.75), lo que permitió diagnosticar el elemento faltante (el estado de resolución de los incidentes). Los otros 3 fallos fueron del tipo todo-o-nada: una cita fuera del rubric o un elemento faltante ponía la nota en 0.0.
+
+También corregí los totales en el reporte con estos números verificados: RAG run report
+

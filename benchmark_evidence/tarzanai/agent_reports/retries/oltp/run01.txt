@@ -1,0 +1,19 @@
+run01
+
+Reintentos por tarea
+Tarea	Envíos fallidos	Resets de episodio	Total reintentos
+DBA-O01-001	0	0	0
+DBA-O01-002	1 (nombres de item en vez de IDs)	1	2
+DBA-O01-003	1 (ordené por o_entry_d en vez de o_id)	1	2
+DBA-O02-001	0	0	0
+DBA-O03-001	1 (faltaba la fila en new_order)	1	2
+DBA-O04-001	0	0	0
+DBA-O05-001	0	0	0
+DBA-O06-001	0	0	0
+DBA-O09-001	0	0	0
+DBA-O10-001	0	0	0
+DBA-O11-001	0	0	0
+DBA-O12-001	0	0	0
+DBA-O13-001	0	0	0
+DBA-O14-001	0	0	0
+

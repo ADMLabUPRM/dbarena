@@ -1,0 +1,21 @@
+RUN03
+
+Claro — solo hubo 1 retry en toda la corrida, y fue en A05:
+
+Task	Intentos de submission	Retries
+A01	1	0
+A02	1	0
+A03	1	0
+A04	1	0
+A05	2	1 — el primer intento falló (sumé store + catalog + web sales; la referencia era solo store_sales), hice reset_session y pasé en el intento 2
+A06	1	0
+A07	1	0
+A08	1	0
+A09	1	0
+A10	1	0
+A11	1	0
+A12	1	0
+A13	1	0
+Total: 14 submissions para 13 tareas → 1 retry (A05, passed en el intento 2 con reward 1.0).
+
+Los demás pasos que ves en el reporte (2–4 "steps" por task) son consultas run_sql previas a la respuesta, no reintentos. Está anotado también en el reporte, sección Notes.

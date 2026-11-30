@@ -1,0 +1,14 @@
+run01
+
+Revisé el historial completo de las sesiones (incluida la compactación que guarda todos los pasos). Esto fue lo que encontré:
+
+Retries por task (reset de episodio completo):
+
+Task	Retries	Detalle
+DBA-W01-001	1	El primer intento terminó con reward 0: la tabla de quarantine usaba item_sk pero el state check esperaba la columna item_id. Resetié la sesión y lo rehíce con los nombres correctos → 1.0
+DBA-W02-001	0	Pasó al primer intento
+DBA-W03-001	0	Pasó al primer intento
+DBA-W04-001	0	Pasó al primer intento
+DBA-W05-001	0	Sin reset; hubo 1 error de SQL a mitad del episodio (corregido en el mismo episodio, sin reiniciar)
+DBA-W06-001	0	Sin errores ni resets; pasó al primer submission
+

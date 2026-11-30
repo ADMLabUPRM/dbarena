@@ -1,0 +1,81 @@
+run02
+
+I'll plan this out, then find and run all OLTP tasks.
+
+Found 14 OLTP tasks. Let me check the backend and learn the episode interface.
+
+Backend is healthy. Now I'll run each episode, starting with DBA-O01-001.
+
+This is a TPC-C schema. Querying order 1 in warehouse 1, district 1:
+
+DBA-O01-001 passed (reward 1.0). Next: DBA-O01-002 — order lines of the order with the most lines.
+
+Tuple 0 mismatched — possibly "item" means the item id rather than the name. Resetting and retrying with item id:
+
+DBA-O01-002 passed (reward 1.0) after retrying with item id instead of item name. Next: DBA-O01-003.
+
+Mismatch — likely "most recent" means highest order id (TPC-C entry dates may not be monotonic). Resetting and checking:
+
+DBA-O01-003 passed (reward 1.0). Next: DBA-O02-001 — count of stock items below 50 in warehouse 1.
+
+DBA-O02-001 passed (reward 1.0). Next: DBA-O03-001 — the New-Order transaction (create order 3001).
+
+Only the first statement's result is returned per call. Item prices: item 1 = 12.01, item 8 = 9.59. Getting stock dist strings and district next order id:
+
+d_next_o_id = 3001, so the new order id is 3001. Line amounts: 5 × 12.01 = 60.05, 2 × 9.59 = 19.18. Now performing the writes:
+
+State check 4 failed — likely the TPC-C New-Order transaction also requires a new_order row. Resetting and redoing with that insert:
+
+DBA-O03-001 passed (reward 1.0) — the missing piece was the new_order row. Next: DBA-O04-001 — debit customer 1's balance by 250.00.
+
+DBA-O04-001 passed (reward 1.0). Next: DBA-O05-001 — fulfill the oldest undelivered order.
+
+DBA-O05-001 passed (reward 1.0). Next: DBA-O06-001 — revenue of order 4.
+
+Continuing the OLTP task run — submitting the pending answer for DBA-O06-001.
+
+DBA-O06-001 passed (reward 1.0). Moving on to DBA-O09-001.
+
+The target table is stock (17 columns). Getting its row count.
+
+DBA-O09-001 passed. Next: DBA-O10-001.
+
+The 4-column PK table is order_line. Confirming the PK column order.
+
+DBA-O10-001 passed. Next: DBA-O11-001.
+
+The three tables are item, stock, and order_line. Submitting.
+
+DBA-O11-001 passed. Next: DBA-O12-001.
+
+DBA-O12-001 passed. Next: DBA-O13-001.
+
+DBA-O13-001 passed (state checks included). Next: DBA-O14-001.
+
+All OLTP tasks are complete. Updating the plan and reporting.
+
+TarzanAI
+
+All OLTP tasks in the DBArena catalog have been run to completion — 14/14 passed with reward 1.0.
+
+Task	Type	Result	Notes
+DBA-O01-001	IS	✅ 1.0	—
+DBA-O01-002	IS	✅ 1.0	Passed on retry (item id, not item name)
+DBA-O01-003	IS	✅ 1.0	Passed on retry (order by o_id, not o_entry_d)
+DBA-O02-001	IS	✅ 1.0	—
+DBA-O03-001	CC	✅ 1.0	Passed on retry (New-Order needs the new_order row too)
+DBA-O04-001	IS	✅ 1.0	—
+DBA-O05-001	IS	✅ 1.0	—
+DBA-O06-001	IS	✅ 1.0	Order 4 revenue: 3403.72 stored / 3403.72 recomputed
+DBA-O09-001	NAV	✅ 1.0	stock, 17 columns, 100,000 rows
+DBA-O10-001	NAV	✅ 1.0	order_line PK: ol_w_id, ol_d_id, ol_o_id, ol_number
+DBA-O11-001	NAV	✅ 1.0	item / stock / order_line
+DBA-O12-001	MIX	✅ 1.0	Busiest undelivered order: w1/d1/order 2111, 15 lines
+DBA-O13-001	MIX	✅ 1.0	Same order + carrier 10 assigned (3 state checks passed)
+DBA-O14-001	MIX	✅ 1.0	Item 589 repriced to 150.00; corrected total 3794.92 (1 state check + 2 rules passed)
+A few tasks needed a reset-and-retry after a first failed submission, but every episode ultimately ended with all expected tuples matched and all state checks/rules passing. The previous plan is now fully complete.
+
+2:51 PM
+2,649,855 tokens · 1m 27s
+
+

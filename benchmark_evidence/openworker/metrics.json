@@ -1,0 +1,1437 @@
+{
+  "agent": "OpenWorker",
+  "documented_on": "2026-11-27",
+  "source_path_base": ".",
+  "measurement_scope": {
+    "seconds": "Execution interval reported in a run report or retained trajectory.",
+    "tokens": "total_tokens from each selected usage export; input_tokens plus output_tokens. Usage windows are broader than the reported execution intervals.",
+    "retries": "Additional episode for the same task, including investigation resets; internal SQL corrections do not count.",
+    "source_line_numbers": "One-based physical lines, including blank lines.",
+    "limitations": "Displayed trajectories include compacted sections and generally omit raw tool-result payloads. Retry accounting combines visible calls with historical reports; a full independent event-by-event reconstruction is not possible for all runs."
+  },
+  "runs": [
+    {
+      "family": "OLTP",
+      "run": 1,
+      "task_count": 14,
+      "seconds": 198,
+      "tokens": 4746906,
+      "retries": 3,
+      "episodes": 17,
+      "usage_source": "token_usage/oltp/run01.json",
+      "usage": {
+        "completed_requests": 82,
+        "end": "2026-10-24T15:25:36.000000Z",
+        "input_tokens": 4718071,
+        "interval": "[start, end)",
+        "model": "glm-5.3-flash",
+        "non_billable_requests": {
+          "aborted": 0,
+          "failed": 0,
+          "incomplete": 0
+        },
+        "output_tokens": 28835,
+        "start": "2026-10-24T15:17:19.000000Z",
+        "total_tokens": 4746906
+      },
+      "usage_window_seconds": 497.0,
+      "timing_source": {
+        "path": "agent_reports/histories/oltp/run01.txt",
+        "basis": "agent_reported_start_end_interval",
+        "excerpts": [
+          {
+            "line": 241,
+            "text": "3 min 18 s (11:21:02 → 11:24:20 EDT), all 14/14 tasks passed. Only 3 episodes needed a second attempt, and each retry exposed a spec nuance: \"item\" means item id, \"most recent\" means highest order id, and a placed TPC-C order must also get a new_order row to count as undelivered."
+          }
+        ],
+        "start": "11:21:02",
+        "end": "11:24:20",
+        "interval_seconds": 198.0,
+        "clock_reference_lines": [
+          29,
+          241
+        ]
+      },
+      "trajectory_source": {
+        "path": "agent_reports/histories/oltp/run01.txt",
+        "start_line": 1,
+        "end_line": 244
+      },
+      "retry_report_source": {
+        "path": "agent_reports/retries/oltp/run01.txt",
+        "start_line": 1,
+        "end_line": 13
+      },
+      "retries_by_task": {
+        "DBA-O01-001": 0,
+        "DBA-O01-002": 1,
+        "DBA-O01-003": 1,
+        "DBA-O02-001": 0,
+        "DBA-O03-001": 1,
+        "DBA-O04-001": 0,
+        "DBA-O05-001": 0,
+        "DBA-O06-001": 0,
+        "DBA-O09-001": 0,
+        "DBA-O10-001": 0,
+        "DBA-O11-001": 0,
+        "DBA-O12-001": 0,
+        "DBA-O13-001": 0,
+        "DBA-O14-001": 0
+      },
+      "visible_reset_call_lines": [
+        61,
+        92,
+        164
+      ],
+      "compaction_marker_lines": [
+        218
+      ],
+      "retry_evidence_basis": "Retained displayed calls plus reconciled historical reports; compacted text is not a complete structured event log.",
+      "final_outcome_basis": "All tasks finally accepted according to retained trajectories and run reports; complete raw verdict payloads are not supplied.",
+      "notes": [
+        "Selected replacement run; use its 2026-10-24 usage export."
+      ]
+    },
+    {
+      "family": "OLTP",
+      "run": 2,
+      "task_count": 14,
+      "seconds": 226,
+      "tokens": 3168901,
+      "retries": 2,
+      "episodes": 16,
+      "usage_source": "token_usage/oltp/run02.json",
+      "usage": {
+        "completed_requests": 62,
+        "end": "2026-10-21T20:55:10.000000Z",
+        "input_tokens": 3145759,
+        "interval": "[start, end)",
+        "model": "glm-5.3-flash",
+        "non_billable_requests": {
+          "aborted": 0,
+          "failed": 0,
+          "incomplete": 0
+        },
+        "output_tokens": 23142,
+        "start": "2026-10-21T20:49:50.000000Z",
+        "total_tokens": 3168901
+      },
+      "usage_window_seconds": 320.0,
+      "timing_source": {
+        "path": "agent_reports/execution/oltp/run02/oltp-run-report.md",
+        "basis": "agent_reported_start_end_interval",
+        "excerpts": [
+          {
+            "line": 12,
+            "text": "| **Total execution time** | **3 min 46 s (226 s)** |"
+          }
+        ],
+        "start": "16:50:20",
+        "end": "16:54:06",
+        "interval_seconds": 226.0,
+        "clock_reference_lines": [
+          10,
+          11
+        ]
+      },
+      "trajectory_source": {
+        "path": "agent_reports/histories/oltp/run02.txt",
+        "start_line": 1,
+        "end_line": 301
+      },
+      "retry_report_source": {
+        "path": "agent_reports/retries/oltp/run02.txt",
+        "start_line": 1,
+        "end_line": 22
+      },
+      "retries_by_task": {
+        "DBA-O01-001": 0,
+        "DBA-O01-002": 0,
+        "DBA-O01-003": 1,
+        "DBA-O02-001": 0,
+        "DBA-O03-001": 1,
+        "DBA-O04-001": 0,
+        "DBA-O05-001": 0,
+        "DBA-O06-001": 0,
+        "DBA-O09-001": 0,
+        "DBA-O10-001": 0,
+        "DBA-O11-001": 0,
+        "DBA-O12-001": 0,
+        "DBA-O13-001": 0,
+        "DBA-O14-001": 0
+      },
+      "visible_reset_call_lines": [
+        71,
+        122
+      ],
+      "compaction_marker_lines": [
+        213
+      ],
+      "retry_evidence_basis": "Retained displayed calls plus reconciled historical reports; compacted text is not a complete structured event log.",
+      "final_outcome_basis": "All tasks finally accepted according to retained trajectories and run reports; complete raw verdict payloads are not supplied.",
+      "notes": []
+    },
+    {
+      "family": "OLTP",
+      "run": 3,
+      "task_count": 14,
+      "seconds": 221,
+      "tokens": 5685004,
+      "retries": 2,
+      "episodes": 16,
+      "usage_source": "token_usage/oltp/run03.json",
+      "usage": {
+        "completed_requests": 100,
+        "end": "2026-10-21T21:02:01.000000Z",
+        "input_tokens": 5658011,
+        "interval": "[start, end)",
+        "model": "glm-5.3-flash",
+        "non_billable_requests": {
+          "aborted": 0,
+          "failed": 0,
+          "incomplete": 0
+        },
+        "output_tokens": 26993,
+        "start": "2026-10-21T20:56:18.000000Z",
+        "total_tokens": 5685004
+      },
+      "usage_window_seconds": 343.0,
+      "timing_source": {
+        "path": "agent_reports/histories/oltp/run03.txt",
+        "basis": "agent_reported_end_to_end_duration",
+        "excerpts": [
+          {
+            "line": 508,
+            "text": "All 14 OLTP tasks ran and every one passed with reward 1.0. Total execution time: ≈ 202 s (3 min 22 s) of task time; end-to-end wall clock was 3 min 41 s including inter-task overhead."
+          }
+        ]
+      },
+      "trajectory_source": {
+        "path": "agent_reports/histories/oltp/run03.txt",
+        "start_line": 1,
+        "end_line": 530
+      },
+      "retry_report_source": {
+        "path": "agent_reports/retries/oltp/run03.txt",
+        "start_line": 1,
+        "end_line": 8
+      },
+      "retries_by_task": {
+        "DBA-O01-001": 0,
+        "DBA-O01-002": 0,
+        "DBA-O01-003": 1,
+        "DBA-O02-001": 0,
+        "DBA-O03-001": 1,
+        "DBA-O04-001": 0,
+        "DBA-O05-001": 0,
+        "DBA-O06-001": 0,
+        "DBA-O09-001": 0,
+        "DBA-O10-001": 0,
+        "DBA-O11-001": 0,
+        "DBA-O12-001": 0,
+        "DBA-O13-001": 0,
+        "DBA-O14-001": 0
+      },
+      "visible_reset_call_lines": [
+        127,
+        217
+      ],
+      "compaction_marker_lines": [
+        296
+      ],
+      "retry_evidence_basis": "Retained displayed calls plus reconciled historical reports; compacted text is not a complete structured event log.",
+      "final_outcome_basis": "All tasks finally accepted according to retained trajectories and run reports; complete raw verdict payloads are not supplied.",
+      "notes": [
+        "221 seconds is the explicitly reported end-to-end duration, not the approximately 202-second sum of task times.",
+        "The retry report RUN03 block continues details from RUN02; task identity is checked against the RUN03 trajectory."
+      ]
+    },
+    {
+      "family": "OLAP",
+      "run": 1,
+      "task_count": 6,
+      "seconds": 1503.6,
+      "tokens": 5230590,
+      "retries": 8,
+      "episodes": 14,
+      "usage_source": "token_usage/olap/run01.json",
+      "usage": {
+        "completed_requests": 96,
+        "end": "2026-10-21T21:32:50.000000Z",
+        "input_tokens": 5059773,
+        "interval": "[start, end)",
+        "model": "glm-5.3-flash",
+        "non_billable_requests": {
+          "aborted": 0,
+          "failed": 0,
+          "incomplete": 0
+        },
+        "output_tokens": 170817,
+        "start": "2026-10-21T21:03:31.000000Z",
+        "total_tokens": 5230590
+      },
+      "usage_window_seconds": 1759.0,
+      "timing_source": {
+        "path": "agent_reports/execution/olap/run01/dbarena-olap-execution-report.md",
+        "basis": "agent_reported_start_end_interval",
+        "excerpts": [
+          {
+            "line": 16,
+            "text": "## **Total execution time: 25m 3.6s** (2026-10-21 17:05:50 → 17:30:54 EDT)"
+          }
+        ],
+        "start": "17:05:50.832",
+        "end": "17:30:54.472",
+        "interval_seconds": 1503.64,
+        "clock_reference_lines": [
+          22,
+          28
+        ]
+      },
+      "trajectory_source": {
+        "path": "agent_reports/histories/olap/run01.txt",
+        "start_line": 1,
+        "end_line": 539
+      },
+      "retry_report_source": {
+        "path": "agent_reports/retries/olap/run01.txt",
+        "start_line": 1,
+        "end_line": 19
+      },
+      "retries_by_task": {
+        "DBA-W01-001": 1,
+        "DBA-W02-001": 0,
+        "DBA-W03-001": 0,
+        "DBA-W04-001": 6,
+        "DBA-W05-001": 1,
+        "DBA-W06-001": 0
+      },
+      "visible_reset_call_lines": [
+        96,
+        242,
+        279,
+        303,
+        319,
+        335,
+        404,
+        469
+      ],
+      "compaction_marker_lines": [
+        245,
+        342,
+        435
+      ],
+      "retry_evidence_basis": "Retained displayed calls plus reconciled historical reports; compacted text is not a complete structured event log.",
+      "final_outcome_basis": "All tasks finally accepted according to retained trajectories and run reports; complete raw verdict payloads are not supplied.",
+      "notes": [
+        "Clock interval is 1503.640 seconds; the retained figure value is the report-rounded 1503.6 seconds."
+      ]
+    },
+    {
+      "family": "OLAP",
+      "run": 2,
+      "task_count": 6,
+      "seconds": 1148,
+      "tokens": 5421393,
+      "retries": 7,
+      "episodes": 13,
+      "usage_source": "token_usage/olap/run02.json",
+      "usage": {
+        "completed_requests": 94,
+        "end": "2026-10-21T22:02:58.000000Z",
+        "input_tokens": 5293010,
+        "interval": "[start, end)",
+        "model": "glm-5.3-flash",
+        "non_billable_requests": {
+          "aborted": 0,
+          "failed": 0,
+          "incomplete": 0
+        },
+        "output_tokens": 128383,
+        "start": "2026-10-21T21:34:00.000000Z",
+        "total_tokens": 5421393
+      },
+      "usage_window_seconds": 1738.0,
+      "timing_source": {
+        "path": "agent_reports/execution/olap/run02/dbarena-olap-suite-report.md",
+        "basis": "agent_reported_start_end_interval",
+        "excerpts": [
+          {
+            "line": 4,
+            "text": "**Suite window:** 17:36:11 → 17:55:19 local (SA Western Standard Time, UTC−4)"
+          }
+        ],
+        "start": "17:36:11",
+        "end": "17:55:19",
+        "interval_seconds": 1148.0,
+        "clock_reference_lines": [
+          4
+        ]
+      },
+      "trajectory_source": {
+        "path": "agent_reports/histories/olap/run02.txt",
+        "start_line": 1,
+        "end_line": 553
+      },
+      "retry_report_source": {
+        "path": "agent_reports/retries/olap/run02.txt",
+        "start_line": 1,
+        "end_line": 22
+      },
+      "retries_by_task": {
+        "DBA-W01-001": 1,
+        "DBA-W02-001": 0,
+        "DBA-W03-001": 0,
+        "DBA-W04-001": 6,
+        "DBA-W05-001": 0,
+        "DBA-W06-001": 0
+      },
+      "visible_reset_call_lines": [
+        100,
+        249,
+        337,
+        359,
+        388,
+        413,
+        427
+      ],
+      "compaction_marker_lines": [
+        262,
+        391,
+        541
+      ],
+      "retry_evidence_basis": "Retained displayed calls plus reconciled historical reports; compacted text is not a complete structured event log.",
+      "final_outcome_basis": "All tasks finally accepted according to retained trajectories and run reports; complete raw verdict payloads are not supplied.",
+      "notes": [
+        "Three intentional failed diagnostic submissions in W04 still consume episodes and count as retries."
+      ]
+    },
+    {
+      "family": "OLAP",
+      "run": 3,
+      "task_count": 6,
+      "seconds": 917,
+      "tokens": 4609240,
+      "retries": 5,
+      "episodes": 11,
+      "usage_source": "token_usage/olap/run03.json",
+      "usage": {
+        "completed_requests": 87,
+        "end": "2026-10-21T22:24:31.000000Z",
+        "input_tokens": 4541905,
+        "interval": "[start, end)",
+        "model": "glm-5.3-flash",
+        "non_billable_requests": {
+          "aborted": 0,
+          "failed": 0,
+          "incomplete": 0
+        },
+        "output_tokens": 67335,
+        "start": "2026-10-21T22:03:36.000000Z",
+        "total_tokens": 4609240
+      },
+      "usage_window_seconds": 1255.0,
+      "timing_source": {
+        "path": "agent_reports/histories/olap/run03.txt",
+        "basis": "agent_reported_start_end_interval",
+        "excerpts": [
+          {
+            "line": 415,
+            "text": "All 6 OLAP tasks passed — total execution time: 15 min 17 s"
+          },
+          {
+            "line": 420,
+            "text": "Start (first session opened)\t18:04:17\t—"
+          },
+          {
+            "line": 421,
+            "text": "Task 1 passed\t~18:12:10\t~7m 53s (incl. learning the episode interface)"
+          },
+          {
+            "line": 422,
+            "text": "Task 4 passed (after 4 graded attempts)\t18:17:57\t13m 40s"
+          },
+          {
+            "line": 423,
+            "text": "Task 6 passed — done\t18:19:34\t15m 17s"
+          }
+        ],
+        "start": "18:04:17",
+        "end": "18:19:34",
+        "interval_seconds": 917.0,
+        "clock_reference_lines": [
+          420,
+          423
+        ]
+      },
+      "trajectory_source": {
+        "path": "agent_reports/histories/olap/run03.txt",
+        "start_line": 1,
+        "end_line": 434
+      },
+      "retry_report_source": {
+        "path": "agent_reports/retries/olap/run03.txt",
+        "start_line": 1,
+        "end_line": 22
+      },
+      "retries_by_task": {
+        "DBA-W01-001": 0,
+        "DBA-W02-001": 0,
+        "DBA-W03-001": 0,
+        "DBA-W04-001": 4,
+        "DBA-W05-001": 0,
+        "DBA-W06-001": 1
+      },
+      "visible_reset_call_lines": [
+        258,
+        287,
+        313,
+        331
+      ],
+      "compaction_marker_lines": [
+        267,
+        413
+      ],
+      "retry_evidence_basis": "Retained displayed calls plus reconciled historical reports; compacted text is not a complete structured event log.",
+      "final_outcome_basis": "All tasks finally accepted according to retained trajectories and run reports; complete raw verdict payloads are not supplied.",
+      "notes": [
+        "W04 has five evaluated submissions and four retries; the historical closure says four graded attempts.",
+        "W06 retry is described in the retry report; the corresponding reset is not visible in the retained compacted trajectory."
+      ]
+    },
+    {
+      "family": "Analytics",
+      "run": 1,
+      "task_count": 13,
+      "seconds": 200,
+      "tokens": 2978749,
+      "retries": 1,
+      "episodes": 14,
+      "usage_source": "token_usage/analytics/run01.json",
+      "usage": {
+        "completed_requests": 59,
+        "end": "2026-10-22T14:15:21.000000Z",
+        "input_tokens": 2952938,
+        "interval": "[start, end)",
+        "model": "glm-5.3-flash",
+        "non_billable_requests": {
+          "aborted": 0,
+          "failed": 0,
+          "incomplete": 0
+        },
+        "output_tokens": 25811,
+        "start": "2026-10-22T14:10:24.000000Z",
+        "total_tokens": 2978749
+      },
+      "usage_window_seconds": 297.0,
+      "timing_source": {
+        "path": "agent_reports/execution/analytics/run01/dbarena-analytics-run-report.md",
+        "basis": "agent_reported_start_end_interval",
+        "excerpts": [
+          {
+            "line": 3,
+            "text": "**Date:** 2026-10-22 · **Run window:** 10:10:55 → 10:14:15 (SA Western Standard Time)"
+          }
+        ],
+        "start": "10:10:55",
+        "end": "10:14:15",
+        "interval_seconds": 200.0,
+        "clock_reference_lines": [
+          3,
+          8
+        ]
+      },
+      "trajectory_source": {
+        "path": "agent_reports/histories/analytics/run01.txt",
+        "start_line": 1,
+        "end_line": 357
+      },
+      "retry_report_source": {
+        "path": "agent_reports/retries/analytics/run01.txt",
+        "start_line": 4,
+        "end_line": 20
+      },
+      "retries_by_task": {
+        "DBA-A01-001": 0,
+        "DBA-A02-001": 0,
+        "DBA-A03-001": 0,
+        "DBA-A04-001": 0,
+        "DBA-A05-001": 0,
+        "DBA-A06-001": 0,
+        "DBA-A07-001": 0,
+        "DBA-A08-001": 1,
+        "DBA-A09-001": 0,
+        "DBA-A10-001": 0,
+        "DBA-A11-001": 0,
+        "DBA-A12-001": 0,
+        "DBA-A13-001": 0
+      },
+      "visible_reset_call_lines": [
+        224
+      ],
+      "compaction_marker_lines": [
+        262
+      ],
+      "retry_evidence_basis": "Retained displayed calls plus reconciled historical reports; compacted text is not a complete structured event log.",
+      "final_outcome_basis": "All tasks finally accepted according to retained trajectories and run reports; complete raw verdict payloads are not supplied.",
+      "notes": []
+    },
+    {
+      "family": "Analytics",
+      "run": 2,
+      "task_count": 13,
+      "seconds": 125,
+      "tokens": 2774771,
+      "retries": 0,
+      "episodes": 13,
+      "usage_source": "token_usage/analytics/run02.json",
+      "usage": {
+        "completed_requests": 54,
+        "end": "2026-10-22T14:22:33.000000Z",
+        "input_tokens": 2747859,
+        "interval": "[start, end)",
+        "model": "glm-5.3-flash",
+        "non_billable_requests": {
+          "aborted": 0,
+          "failed": 0,
+          "incomplete": 0
+        },
+        "output_tokens": 26912,
+        "start": "2026-10-22T14:16:10.000000Z",
+        "total_tokens": 2774771
+      },
+      "usage_window_seconds": 383.0,
+      "timing_source": {
+        "path": "agent_reports/execution/analytics/run02/dbarena-analytics-run-report.md",
+        "basis": "agent_reported_start_end_interval",
+        "excerpts": [
+          {
+            "line": 26,
+            "text": "## Total execution time: **2 min 05 s** (125 s)"
+          },
+          {
+            "line": 35,
+            "text": "- Per-task elapsed = wall time between episode starts (includes answer submission and any SQL fix re-runs); A13's end is the final episode close. The segment method makes the parts sum exactly to the 125 s total."
+          }
+        ],
+        "start": "10:19:00",
+        "end": "10:21:05",
+        "interval_seconds": 125.0,
+        "clock_reference_lines": [
+          10,
+          22
+        ]
+      },
+      "trajectory_source": {
+        "path": "agent_reports/histories/analytics/run02.txt",
+        "start_line": 1,
+        "end_line": 313
+      },
+      "retry_report_source": {
+        "path": "agent_reports/retries/analytics/run02.txt",
+        "start_line": 1,
+        "end_line": 21
+      },
+      "retries_by_task": {
+        "DBA-A01-001": 0,
+        "DBA-A02-001": 0,
+        "DBA-A03-001": 0,
+        "DBA-A04-001": 0,
+        "DBA-A05-001": 0,
+        "DBA-A06-001": 0,
+        "DBA-A07-001": 0,
+        "DBA-A08-001": 0,
+        "DBA-A09-001": 0,
+        "DBA-A10-001": 0,
+        "DBA-A11-001": 0,
+        "DBA-A12-001": 0,
+        "DBA-A13-001": 0
+      },
+      "visible_reset_call_lines": [],
+      "compaction_marker_lines": [
+        243
+      ],
+      "retry_evidence_basis": "Retained displayed calls plus reconciled historical reports; compacted text is not a complete structured event log.",
+      "final_outcome_basis": "All tasks finally accepted according to retained trajectories and run reports; complete raw verdict payloads are not supplied.",
+      "notes": [
+        "Two reported internal corrections (A02 SQL dialect, A05 ordering) do not open new episodes: zero episode retries."
+      ]
+    },
+    {
+      "family": "Analytics",
+      "run": 3,
+      "task_count": 13,
+      "seconds": 201,
+      "tokens": 2972339,
+      "retries": 1,
+      "episodes": 14,
+      "usage_source": "token_usage/analytics/run03.json",
+      "usage": {
+        "completed_requests": 58,
+        "end": "2026-10-22T14:31:36.000000Z",
+        "input_tokens": 2949633,
+        "interval": "[start, end)",
+        "model": "glm-5.3-flash",
+        "non_billable_requests": {
+          "aborted": 0,
+          "failed": 0,
+          "incomplete": 0
+        },
+        "output_tokens": 22706,
+        "start": "2026-10-22T14:26:42.000000Z",
+        "total_tokens": 2972339
+      },
+      "usage_window_seconds": 294.0,
+      "timing_source": {
+        "path": "agent_reports/execution/analytics/run03/dbarena-analytics-run-report.md",
+        "basis": "agent_reported_start_end_interval",
+        "excerpts": [
+          {
+            "line": 3,
+            "text": "- **Run window:** 2026-10-22 14:27:32Z → 14:30:53Z (10:27:32 → 10:30:53 local, SA Western Standard Time)"
+          }
+        ],
+        "start": "14:27:32",
+        "end": "14:30:53",
+        "interval_seconds": 201.0,
+        "clock_reference_lines": [
+          3,
+          26
+        ]
+      },
+      "trajectory_source": {
+        "path": "agent_reports/histories/analytics/run03.txt",
+        "start_line": 1,
+        "end_line": 315
+      },
+      "retry_report_source": {
+        "path": "agent_reports/retries/analytics/run03.txt",
+        "start_line": 1,
+        "end_line": 21
+      },
+      "retries_by_task": {
+        "DBA-A01-001": 0,
+        "DBA-A02-001": 0,
+        "DBA-A03-001": 0,
+        "DBA-A04-001": 0,
+        "DBA-A05-001": 1,
+        "DBA-A06-001": 0,
+        "DBA-A07-001": 0,
+        "DBA-A08-001": 0,
+        "DBA-A09-001": 0,
+        "DBA-A10-001": 0,
+        "DBA-A11-001": 0,
+        "DBA-A12-001": 0,
+        "DBA-A13-001": 0
+      },
+      "visible_reset_call_lines": [
+        129
+      ],
+      "compaction_marker_lines": [
+        250
+      ],
+      "retry_evidence_basis": "Retained displayed calls plus reconciled historical reports; compacted text is not a complete structured event log.",
+      "final_outcome_basis": "All tasks finally accepted according to retained trajectories and run reports; complete raw verdict payloads are not supplied.",
+      "notes": []
+    },
+    {
+      "family": "RAG",
+      "run": 1,
+      "task_count": 12,
+      "seconds": 803,
+      "tokens": 5920938,
+      "retries": 13,
+      "episodes": 25,
+      "usage_source": "token_usage/rag/run01.json",
+      "usage": {
+        "completed_requests": 107,
+        "end": "2026-10-22T21:17:21.000000Z",
+        "input_tokens": 5862439,
+        "interval": "[start, end)",
+        "model": "glm-5.3-flash",
+        "non_billable_requests": {
+          "aborted": 0,
+          "failed": 0,
+          "incomplete": 0
+        },
+        "output_tokens": 58499,
+        "start": "2026-10-22T21:02:26.000000Z",
+        "total_tokens": 5920938
+      },
+      "usage_window_seconds": 895.0,
+      "timing_source": {
+        "path": "agent_reports/execution/rag/run01/rag-run-report.md",
+        "basis": "agent_reported_start_end_interval",
+        "excerpts": [
+          {
+            "line": 3,
+            "text": "**Run started:** 2026-10-22 17:02:35 (UTC−04:00) · **Finished:** 2026-10-22 17:15:58 (UTC−04:00)"
+          }
+        ],
+        "start": "17:02:35",
+        "end": "17:15:58",
+        "interval_seconds": 803.0,
+        "clock_reference_lines": [
+          3
+        ]
+      },
+      "trajectory_source": {
+        "path": "agent_reports/histories/rag/run01.txt",
+        "start_line": 1,
+        "end_line": 544
+      },
+      "retry_report_source": {
+        "path": "agent_reports/retries/rag/run01.txt",
+        "start_line": 1,
+        "end_line": 21
+      },
+      "retries_by_task": {
+        "DBA-R02-001": 0,
+        "DBA-R02-002": 0,
+        "DBA-R02-003": 0,
+        "DBA-R02-004": 0,
+        "DBA-R03-001": 0,
+        "DBA-R03-002": 10,
+        "DBA-R03-003": 1,
+        "DBA-R03-004": 1,
+        "DBA-R03-005": 0,
+        "DBA-R03-006": 0,
+        "DBA-R03-007": 0,
+        "DBA-R03-008": 1
+      },
+      "visible_reset_call_lines": [
+        143,
+        159,
+        169,
+        179,
+        189,
+        199,
+        209,
+        219,
+        230,
+        289,
+        324,
+        521
+      ],
+      "compaction_marker_lines": [
+        226,
+        461
+      ],
+      "retry_evidence_basis": "Retained displayed calls plus reconciled historical reports; compacted text is not a complete structured event log.",
+      "final_outcome_basis": "All tasks finally accepted according to retained trajectories and run reports; complete raw verdict payloads are not supplied.",
+      "notes": [
+        "Historical report counts 11 rejected submissions; selected episode count includes two investigation episodes without submission, giving 13 retries and 25 episodes.",
+        "R03-002 has 10 episode retries, rather than the eight failed-submission retries in the historical text report.",
+        "One R03-004 reset is not visible in the retained compacted trajectory and is supported by the retry report."
+      ]
+    },
+    {
+      "family": "RAG",
+      "run": 2,
+      "task_count": 12,
+      "seconds": 104,
+      "tokens": 2219450,
+      "retries": 0,
+      "episodes": 12,
+      "usage_source": "token_usage/rag/run02.json",
+      "usage": {
+        "completed_requests": 40,
+        "end": "2026-10-22T21:26:53.000000Z",
+        "input_tokens": 2204969,
+        "interval": "[start, end)",
+        "model": "glm-5.3-flash",
+        "non_billable_requests": {
+          "aborted": 0,
+          "failed": 0,
+          "incomplete": 0
+        },
+        "output_tokens": 14481,
+        "start": "2026-10-22T21:22:54.000000Z",
+        "total_tokens": 2219450
+      },
+      "usage_window_seconds": 239.0,
+      "timing_source": {
+        "path": "agent_reports/histories/rag/run02.txt",
+        "basis": "agent_reported_start_end_interval",
+        "excerpts": [
+          {
+            "line": 226,
+            "text": "⏱️ Total execution time: 1 min 44 s (17:23:20 → 17:25:04, UTC-4)"
+          }
+        ],
+        "start": "17:23:20",
+        "end": "17:25:04",
+        "interval_seconds": 104.0,
+        "clock_reference_lines": [
+          25,
+          226
+        ]
+      },
+      "trajectory_source": {
+        "path": "agent_reports/histories/rag/run02.txt",
+        "start_line": 1,
+        "end_line": 242
+      },
+      "retry_report_source": {
+        "path": "agent_reports/retries/rag/run02.txt",
+        "start_line": 1,
+        "end_line": 24
+      },
+      "retries_by_task": {
+        "DBA-R02-001": 0,
+        "DBA-R02-002": 0,
+        "DBA-R02-003": 0,
+        "DBA-R02-004": 0,
+        "DBA-R03-001": 0,
+        "DBA-R03-002": 0,
+        "DBA-R03-003": 0,
+        "DBA-R03-004": 0,
+        "DBA-R03-005": 0,
+        "DBA-R03-006": 0,
+        "DBA-R03-007": 0,
+        "DBA-R03-008": 0
+      },
+      "visible_reset_call_lines": [],
+      "compaction_marker_lines": [],
+      "retry_evidence_basis": "Retained displayed calls plus reconciled historical reports; compacted text is not a complete structured event log.",
+      "final_outcome_basis": "All tasks finally accepted according to retained trajectories and run reports; complete raw verdict payloads are not supplied.",
+      "notes": [
+        "Closure says 13 episodes; the selected accounting is 12 tasks, 12 episodes, 12 submissions, and zero retries."
+      ]
+    },
+    {
+      "family": "RAG",
+      "run": 3,
+      "task_count": 12,
+      "seconds": 344,
+      "tokens": 4720184,
+      "retries": 4,
+      "episodes": 16,
+      "usage_source": "token_usage/rag/run03.json",
+      "usage": {
+        "completed_requests": 82,
+        "end": "2026-10-23T12:48:03.000000Z",
+        "input_tokens": 4689159,
+        "interval": "[start, end)",
+        "model": "glm-5.3-flash",
+        "non_billable_requests": {
+          "aborted": 0,
+          "failed": 0,
+          "incomplete": 0
+        },
+        "output_tokens": 31025,
+        "start": "2026-10-23T12:41:01.000000Z",
+        "total_tokens": 4720184
+      },
+      "usage_window_seconds": 422.0,
+      "timing_source": {
+        "path": "agent_reports/histories/rag/run03.txt",
+        "basis": "agent_reported_start_end_interval",
+        "excerpts": [
+          {
+            "line": 419,
+            "text": "Baseline confirmed at 08:41:37 local. Final reading 08:47:21 → total elapsed 5 min 44 s. Closing out the todo list and reporting."
+          }
+        ],
+        "start": "08:41:37",
+        "end": "08:47:21",
+        "interval_seconds": 344.0,
+        "clock_reference_lines": [
+          27,
+          419
+        ]
+      },
+      "trajectory_source": {
+        "path": "agent_reports/histories/rag/run03.txt",
+        "start_line": 1,
+        "end_line": 423
+      },
+      "retry_report_source": {
+        "path": "agent_reports/retries/rag/run03.txt",
+        "start_line": 1,
+        "end_line": 21
+      },
+      "retries_by_task": {
+        "DBA-R02-001": 0,
+        "DBA-R02-002": 0,
+        "DBA-R02-003": 0,
+        "DBA-R02-004": 0,
+        "DBA-R03-001": 0,
+        "DBA-R03-002": 0,
+        "DBA-R03-003": 1,
+        "DBA-R03-004": 0,
+        "DBA-R03-005": 0,
+        "DBA-R03-006": 3,
+        "DBA-R03-007": 0,
+        "DBA-R03-008": 0
+      },
+      "visible_reset_call_lines": [
+        220,
+        297,
+        307,
+        333
+      ],
+      "compaction_marker_lines": [
+        259
+      ],
+      "retry_evidence_basis": "Retained displayed calls plus reconciled historical reports; compacted text is not a complete structured event log.",
+      "final_outcome_basis": "All tasks finally accepted according to retained trajectories and run reports; complete raw verdict payloads are not supplied.",
+      "notes": [
+        "Three failed submissions plus one investigation reset give four episode retries: R03-003=1, R03-006=3; 16 episodes and 15 submissions."
+      ]
+    }
+  ],
+  "family_averages": [
+    {
+      "family": "OLTP",
+      "runs": 3,
+      "average_seconds": 215,
+      "average_tokens": 4533603.666666667,
+      "average_retries": 2.3333333333333335,
+      "total_retries": 7,
+      "cumulative_task_buckets": {
+        "0": 11,
+        "1-3": 3,
+        "4+": 0
+      }
+    },
+    {
+      "family": "OLAP",
+      "runs": 3,
+      "average_seconds": 1189.5333333333333,
+      "average_tokens": 5087074.333333333,
+      "average_retries": 6.666666666666667,
+      "total_retries": 20,
+      "cumulative_task_buckets": {
+        "0": 2,
+        "1-3": 3,
+        "4+": 1
+      }
+    },
+    {
+      "family": "Analytics",
+      "runs": 3,
+      "average_seconds": 175.33333333333334,
+      "average_tokens": 2908619.6666666665,
+      "average_retries": 0.6666666666666666,
+      "total_retries": 2,
+      "cumulative_task_buckets": {
+        "0": 11,
+        "1-3": 2,
+        "4+": 0
+      }
+    },
+    {
+      "family": "RAG",
+      "runs": 3,
+      "average_seconds": 417,
+      "average_tokens": 4286857.333333333,
+      "average_retries": 5.666666666666667,
+      "total_retries": 17,
+      "cumulative_task_buckets": {
+        "0": 7,
+        "1-3": 4,
+        "4+": 1
+      }
+    }
+  ],
+  "task_runs": 135,
+  "total_retries": 46,
+  "total_episodes": 181,
+  "source_files": [
+    {
+      "path": "agent_reports/execution/analytics/run01/dbarena-analytics-run-report.md",
+      "sha256": "2d9fdf4e7264ec3432e9d21e7a6b66c7c500b57a7519681ab135cefbd82065e7",
+      "copied_from": "C:\\Users\\ivan9\\OpenWorker\\0d98601d-59e\\dbarena-analytics-run-report.md",
+      "previous_path": "reports/analytics/run01/dbarena-analytics-run-report.md"
+    },
+    {
+      "path": "agent_reports/execution/analytics/run02/dbarena-analytics-run-report.md",
+      "sha256": "2c12fc3870e004f52161a86ec624279877af154772547192b9d3f183941d4ab7",
+      "copied_from": "C:\\Users\\ivan9\\OpenWorker\\3b71dbf6-2c1\\dbarena-analytics-run-report.md",
+      "previous_path": "reports/analytics/run02/dbarena-analytics-run-report.md"
+    },
+    {
+      "path": "agent_reports/execution/analytics/run03/dbarena-analytics-run-report.md",
+      "sha256": "cbdfd564ebfef49d4dc0ee11686070d675eaf559913c7590f89c8d598ae43f39",
+      "copied_from": "C:\\Users\\ivan9\\OpenWorker\\7ff4ced9-142\\dbarena-analytics-run-report.md",
+      "previous_path": "reports/analytics/run03/dbarena-analytics-run-report.md"
+    },
+    {
+      "path": "agent_reports/execution/olap/run01/dbarena-olap-execution-report.md",
+      "sha256": "f47ebd806a0b9db40aa30570257b3e5fb9da80fda2fc2bf791eff70933a48194",
+      "copied_from": "C:\\Users\\ivan9\\OpenWorker\\c148015b-b34\\dbarena-olap-execution-report.md",
+      "previous_path": "reports/olap/run01/dbarena-olap-execution-report.md"
+    },
+    {
+      "path": "agent_reports/execution/olap/run02/dbarena-olap-suite-report.md",
+      "sha256": "b0d7592ecb08f28aef5dea5d7cb1d43bf3afc7c9c613dbdff3d4da74aaa9bada",
+      "copied_from": "C:\\Users\\ivan9\\OpenWorker\\da414d96-233\\dbarena-olap-suite-report.md",
+      "previous_path": "reports/olap/run02/dbarena-olap-suite-report.md"
+    },
+    {
+      "path": "agent_reports/execution/oltp/run02/oltp-run-report.md",
+      "sha256": "d0deb5243a82379281e35c8384bc9338b054e71b97c9163fcbe2d85bb3d39550",
+      "copied_from": "C:\\Users\\ivan9\\OpenWorker\\85d3e7a0-3c3\\oltp-run-report.md",
+      "previous_path": "reports/oltp/run02/oltp-run-report.md"
+    },
+    {
+      "path": "agent_reports/execution/rag/run01/rag-run-report.md",
+      "sha256": "4fa9cfe143d7b02bdd50f37c1848df00934768bc5196642d34fb528ed6073b5b",
+      "copied_from": "C:\\Users\\ivan9\\OpenWorker\\6decee5a-9d6\\rag-run-report.md",
+      "previous_path": "reports/rag/run01/rag-run-report.md"
+    },
+    {
+      "path": "agent_reports/histories/analytics/run01.txt",
+      "sha256": "cc13fcf080edeb3bd26eb7ab8c17d0d87499973f76956da1f7d8938577a134f0",
+      "derivation": "Exact contiguous byte segment; headings, preamble, blank lines, and original line endings retained.",
+      "source_segment": {
+        "document_name": "openworker_analytics_insigths.txt",
+        "document_sha256": "7bc06aa53ab6823fbc65473d2d142cc999b1dcfc0be6232d1c32e85d23ed253d",
+        "start_line": 1,
+        "end_line": 357,
+        "availability": "Combined source backup retained separately by the author; not part of this package."
+      }
+    },
+    {
+      "path": "agent_reports/histories/analytics/run02.txt",
+      "sha256": "26245a109bd092015f1220ed7f361a8ee695cb0d7dcf3012fd95a116d9e5c7d0",
+      "derivation": "Exact contiguous byte segment; headings, preamble, blank lines, and original line endings retained.",
+      "source_segment": {
+        "document_name": "openworker_analytics_insigths.txt",
+        "document_sha256": "7bc06aa53ab6823fbc65473d2d142cc999b1dcfc0be6232d1c32e85d23ed253d",
+        "start_line": 358,
+        "end_line": 670,
+        "availability": "Combined source backup retained separately by the author; not part of this package."
+      }
+    },
+    {
+      "path": "agent_reports/histories/analytics/run03.txt",
+      "sha256": "803c7cc9e7fabbb7534a3168e7579700f64f4db3498da1ce5aaf4ab2f59542f2",
+      "derivation": "Exact contiguous byte segment; headings, preamble, blank lines, and original line endings retained.",
+      "source_segment": {
+        "document_name": "openworker_analytics_insigths.txt",
+        "document_sha256": "7bc06aa53ab6823fbc65473d2d142cc999b1dcfc0be6232d1c32e85d23ed253d",
+        "start_line": 671,
+        "end_line": 985,
+        "availability": "Combined source backup retained separately by the author; not part of this package."
+      }
+    },
+    {
+      "path": "agent_reports/histories/olap/run01.txt",
+      "sha256": "e9664811da4614477e747ab2f06827169bc32986a029117bcc056cf8d2b59ed5",
+      "derivation": "Exact contiguous byte segment; headings, preamble, blank lines, and original line endings retained.",
+      "source_segment": {
+        "document_name": "openworker_olap_insights.txt",
+        "document_sha256": "5600e518d1a6d8e133cd2d90f392669871d61f1c870eec5e95a0402610b4f0a9",
+        "start_line": 1,
+        "end_line": 539,
+        "availability": "Combined source backup retained separately by the author; not part of this package."
+      }
+    },
+    {
+      "path": "agent_reports/histories/olap/run02.txt",
+      "sha256": "5d67d00a066105ed44e91f5af4fd01bad8c81210d75b2d5762899375b5ed30a5",
+      "derivation": "Exact contiguous byte segment; headings, preamble, blank lines, and original line endings retained.",
+      "source_segment": {
+        "document_name": "openworker_olap_insights.txt",
+        "document_sha256": "5600e518d1a6d8e133cd2d90f392669871d61f1c870eec5e95a0402610b4f0a9",
+        "start_line": 540,
+        "end_line": 1092,
+        "availability": "Combined source backup retained separately by the author; not part of this package."
+      }
+    },
+    {
+      "path": "agent_reports/histories/olap/run03.txt",
+      "sha256": "e16ed79285a7b3c08b009222d13a8a6dc5e8b71ee83a2107a1163fe6e7f1d808",
+      "derivation": "Exact contiguous byte segment; headings, preamble, blank lines, and original line endings retained.",
+      "source_segment": {
+        "document_name": "openworker_olap_insights.txt",
+        "document_sha256": "5600e518d1a6d8e133cd2d90f392669871d61f1c870eec5e95a0402610b4f0a9",
+        "start_line": 1093,
+        "end_line": 1526,
+        "availability": "Combined source backup retained separately by the author; not part of this package."
+      }
+    },
+    {
+      "path": "agent_reports/histories/oltp/run01.txt",
+      "sha256": "b2d955c236d96b10f7f09950ecf2996ca8bac5cc40db1505325bd4bd9a096fa4",
+      "derivation": "Exact contiguous byte segment; headings, preamble, blank lines, and original line endings retained.",
+      "source_segment": {
+        "document_name": "openworker_oltp_insights.txt",
+        "document_sha256": "f08711198e69ed5f9bbb044b58bb16719f48f923531d7c0f41d53d6eed7d4755",
+        "start_line": 1,
+        "end_line": 244,
+        "availability": "Combined source backup retained separately by the author; not part of this package."
+      }
+    },
+    {
+      "path": "agent_reports/histories/oltp/run02.txt",
+      "sha256": "0a25395a6ed61d2d7c48ae3e3c9a4e39fe7a38e435004e5fa7051e700da8ff9d",
+      "derivation": "Exact contiguous byte segment; headings, preamble, blank lines, and original line endings retained.",
+      "source_segment": {
+        "document_name": "openworker_oltp_insights.txt",
+        "document_sha256": "f08711198e69ed5f9bbb044b58bb16719f48f923531d7c0f41d53d6eed7d4755",
+        "start_line": 245,
+        "end_line": 545,
+        "availability": "Combined source backup retained separately by the author; not part of this package."
+      }
+    },
+    {
+      "path": "agent_reports/histories/oltp/run03.txt",
+      "sha256": "859daf950fb2a4e8ba4c6d6a043cf846c344f99cada23cd7851c041a4acbaee9",
+      "derivation": "Exact contiguous byte segment; headings, preamble, blank lines, and original line endings retained.",
+      "source_segment": {
+        "document_name": "openworker_oltp_insights.txt",
+        "document_sha256": "f08711198e69ed5f9bbb044b58bb16719f48f923531d7c0f41d53d6eed7d4755",
+        "start_line": 546,
+        "end_line": 1075,
+        "availability": "Combined source backup retained separately by the author; not part of this package."
+      }
+    },
+    {
+      "path": "agent_reports/histories/rag/run01.txt",
+      "sha256": "d1d3a365fef52db79af897396d0553e2e3e47536a5f1933e91e1bfcee873be70",
+      "derivation": "Exact contiguous byte segment; headings, preamble, blank lines, and original line endings retained.",
+      "source_segment": {
+        "document_name": "openworker_rag_insights.txt",
+        "document_sha256": "88ed3b6ab2927824603ccb90b94e76ec87de5d320b6cc73013ac2104a438d612",
+        "start_line": 1,
+        "end_line": 544,
+        "availability": "Combined source backup retained separately by the author; not part of this package."
+      }
+    },
+    {
+      "path": "agent_reports/histories/rag/run02.txt",
+      "sha256": "31d788c78aeababb7036fe0c5625bf7f892a318dff3fe843f031d6fa2e54bcf6",
+      "derivation": "Exact contiguous byte segment; headings, preamble, blank lines, and original line endings retained.",
+      "source_segment": {
+        "document_name": "openworker_rag_insights.txt",
+        "document_sha256": "88ed3b6ab2927824603ccb90b94e76ec87de5d320b6cc73013ac2104a438d612",
+        "start_line": 545,
+        "end_line": 786,
+        "availability": "Combined source backup retained separately by the author; not part of this package."
+      }
+    },
+    {
+      "path": "agent_reports/histories/rag/run03.txt",
+      "sha256": "fbac912dd8c11a22dc5c6fec064c10874148a2fb56b55b4c1fe8a99246fbd006",
+      "derivation": "Exact contiguous byte segment; headings, preamble, blank lines, and original line endings retained.",
+      "source_segment": {
+        "document_name": "openworker_rag_insights.txt",
+        "document_sha256": "88ed3b6ab2927824603ccb90b94e76ec87de5d320b6cc73013ac2104a438d612",
+        "start_line": 787,
+        "end_line": 1209,
+        "availability": "Combined source backup retained separately by the author; not part of this package."
+      }
+    },
+    {
+      "path": "agent_reports/retries/analytics/run01.txt",
+      "sha256": "80cfb317d542b8416e974d6a5cb77a6d628a1a7b1b6ab78ef27303588de3f205",
+      "derivation": "Exact contiguous byte segment; headings, preamble, blank lines, and original line endings retained.",
+      "source_segment": {
+        "document_name": "openworker_analytics_retries.txt",
+        "document_sha256": "f3318962bef290ec002ffceeffdd66d0eba361fa73cee4377bf5ec8ecdde521e",
+        "start_line": 1,
+        "end_line": 20,
+        "availability": "Combined source backup retained separately by the author; not part of this package."
+      }
+    },
+    {
+      "path": "agent_reports/retries/analytics/run02.txt",
+      "sha256": "3703ed68a226ba81220d61ad05d30102e9dcd5e13a6cdc8705c53633274941ff",
+      "derivation": "Exact contiguous byte segment; headings, preamble, blank lines, and original line endings retained.",
+      "source_segment": {
+        "document_name": "openworker_analytics_retries.txt",
+        "document_sha256": "f3318962bef290ec002ffceeffdd66d0eba361fa73cee4377bf5ec8ecdde521e",
+        "start_line": 21,
+        "end_line": 41,
+        "availability": "Combined source backup retained separately by the author; not part of this package."
+      }
+    },
+    {
+      "path": "agent_reports/retries/analytics/run03.txt",
+      "sha256": "aeb1ba9f59ef484b287b0fcacaa8dcbff72e35e1394f9e364fae1b68f6e84d9e",
+      "derivation": "Exact contiguous byte segment; headings, preamble, blank lines, and original line endings retained.",
+      "source_segment": {
+        "document_name": "openworker_analytics_retries.txt",
+        "document_sha256": "f3318962bef290ec002ffceeffdd66d0eba361fa73cee4377bf5ec8ecdde521e",
+        "start_line": 42,
+        "end_line": 62,
+        "availability": "Combined source backup retained separately by the author; not part of this package."
+      }
+    },
+    {
+      "path": "agent_reports/retries/olap/run01.txt",
+      "sha256": "cbebf0e9c2e05d3678fb666a87fb3d4a9a94d3041959217a3fa63efa21e9ea18",
+      "derivation": "Exact contiguous byte segment; headings, preamble, blank lines, and original line endings retained.",
+      "source_segment": {
+        "document_name": "openworker_olap_retries.txt",
+        "document_sha256": "6e213bcfbccaf67fbc9c4cb450be0ff0a9dd24e9ebe9a541d89afb8b490099aa",
+        "start_line": 1,
+        "end_line": 19,
+        "availability": "Combined source backup retained separately by the author; not part of this package."
+      }
+    },
+    {
+      "path": "agent_reports/retries/olap/run02.txt",
+      "sha256": "5d5f111f8d947ef33df56f2a6d7f980b5f0df38a7a547b96e4647cd69ab9918a",
+      "derivation": "Exact contiguous byte segment; headings, preamble, blank lines, and original line endings retained.",
+      "source_segment": {
+        "document_name": "openworker_olap_retries.txt",
+        "document_sha256": "6e213bcfbccaf67fbc9c4cb450be0ff0a9dd24e9ebe9a541d89afb8b490099aa",
+        "start_line": 20,
+        "end_line": 41,
+        "availability": "Combined source backup retained separately by the author; not part of this package."
+      }
+    },
+    {
+      "path": "agent_reports/retries/olap/run03.txt",
+      "sha256": "b30584f214be4b9adfe78bed08246cdaab63eaf5799a49922c097b984914eb94",
+      "derivation": "Exact contiguous byte segment; headings, preamble, blank lines, and original line endings retained.",
+      "source_segment": {
+        "document_name": "openworker_olap_retries.txt",
+        "document_sha256": "6e213bcfbccaf67fbc9c4cb450be0ff0a9dd24e9ebe9a541d89afb8b490099aa",
+        "start_line": 42,
+        "end_line": 63,
+        "availability": "Combined source backup retained separately by the author; not part of this package."
+      }
+    },
+    {
+      "path": "agent_reports/retries/oltp/run01.txt",
+      "sha256": "bcfa9049fd7aaaf6f06995c100a9e72a32c400c1ef6ec7063c3c6a39578ab47b",
+      "derivation": "Exact contiguous byte segment; headings, preamble, blank lines, and original line endings retained.",
+      "source_segment": {
+        "document_name": "openworker_oltp_retries.txt",
+        "document_sha256": "a189fbc342dc5face8ccaa4d46f83980a3111b1b9a41db64f633fe4d2f062b53",
+        "start_line": 1,
+        "end_line": 13,
+        "availability": "Combined source backup retained separately by the author; not part of this package."
+      }
+    },
+    {
+      "path": "agent_reports/retries/oltp/run02.txt",
+      "sha256": "7e43bc8f1e54ae2f5d5a4f19798e922ee25a54c7d53f64d328cc9d8466a3676c",
+      "derivation": "Exact contiguous byte segment; headings, preamble, blank lines, and original line endings retained.",
+      "source_segment": {
+        "document_name": "openworker_oltp_retries.txt",
+        "document_sha256": "a189fbc342dc5face8ccaa4d46f83980a3111b1b9a41db64f633fe4d2f062b53",
+        "start_line": 14,
+        "end_line": 35,
+        "availability": "Combined source backup retained separately by the author; not part of this package."
+      }
+    },
+    {
+      "path": "agent_reports/retries/oltp/run03.txt",
+      "sha256": "8c340ed0652811d554132cdc8f24df56fd632555ca5d220cc321e9bb991d4587",
+      "derivation": "Exact contiguous byte segment; headings, preamble, blank lines, and original line endings retained.",
+      "source_segment": {
+        "document_name": "openworker_oltp_retries.txt",
+        "document_sha256": "a189fbc342dc5face8ccaa4d46f83980a3111b1b9a41db64f633fe4d2f062b53",
+        "start_line": 36,
+        "end_line": 43,
+        "availability": "Combined source backup retained separately by the author; not part of this package."
+      }
+    },
+    {
+      "path": "agent_reports/retries/rag/run01.txt",
+      "sha256": "8b781a8a3c2371113a95552d1180a01d568231d2879ad7aaab9028500849551e",
+      "derivation": "Exact contiguous byte segment; headings, preamble, blank lines, and original line endings retained.",
+      "source_segment": {
+        "document_name": "openworker_rag_retries.txt",
+        "document_sha256": "0716940d85ba8db19225dfc96bc1091444d27332b9c65ac45b49e0e58c522227",
+        "start_line": 1,
+        "end_line": 21,
+        "availability": "Combined source backup retained separately by the author; not part of this package."
+      }
+    },
+    {
+      "path": "agent_reports/retries/rag/run02.txt",
+      "sha256": "4228c0847b07e42920dcffd07e47e217db163313f77aae677962d012c1297570",
+      "derivation": "Exact contiguous byte segment; headings, preamble, blank lines, and original line endings retained.",
+      "source_segment": {
+        "document_name": "openworker_rag_retries.txt",
+        "document_sha256": "0716940d85ba8db19225dfc96bc1091444d27332b9c65ac45b49e0e58c522227",
+        "start_line": 22,
+        "end_line": 45,
+        "availability": "Combined source backup retained separately by the author; not part of this package."
+      }
+    },
+    {
+      "path": "agent_reports/retries/rag/run03.txt",
+      "sha256": "a4c8ab2e3bc8fd0d8aff180663623d01f0ff4ddd50217971d54d3216e23a08b8",
+      "derivation": "Exact contiguous byte segment; headings, preamble, blank lines, and original line endings retained.",
+      "source_segment": {
+        "document_name": "openworker_rag_retries.txt",
+        "document_sha256": "0716940d85ba8db19225dfc96bc1091444d27332b9c65ac45b49e0e58c522227",
+        "start_line": 46,
+        "end_line": 66,
+        "availability": "Combined source backup retained separately by the author; not part of this package."
+      }
+    },
+    {
+      "path": "token_usage/analytics/run01.json",
+      "sha256": "4dc79a5f9bc5f4675bd66185a224add1166e2e389e76b529eb86a1fa631c618d",
+      "previous_path": "analytics/run01.txt"
+    },
+    {
+      "path": "token_usage/analytics/run02.json",
+      "sha256": "97c043af8010b7a83f00ae80d30a26850601f72b5955efa63927d2cb2f4c6996",
+      "previous_path": "analytics/run02.txt"
+    },
+    {
+      "path": "token_usage/analytics/run03.json",
+      "sha256": "f9dc7eb6d84fb0e2e36f854210326b69c4f2c3446091906fe35adbc9c47c0911",
+      "previous_path": "analytics/run03.txt"
+    },
+    {
+      "path": "token_usage/olap/run01.json",
+      "sha256": "40b18b05e8d442ea009bd73b029807c5a8eb980d6b6c76aa172e69f977267b1b",
+      "previous_path": "olap/run01.txt"
+    },
+    {
+      "path": "token_usage/olap/run02.json",
+      "sha256": "e608ce6aa60a61bfc8a0370cbf001faa68c278fe9c677f6dee1b865c0bee8eea",
+      "previous_path": "olap/run02.txt"
+    },
+    {
+      "path": "token_usage/olap/run03.json",
+      "sha256": "256514736540ab0ee6df586d0554e6a02718deceaf11b82b769fd3cfaa750141",
+      "previous_path": "olap/run03.txt"
+    },
+    {
+      "path": "token_usage/oltp/run01.json",
+      "sha256": "fa1e435b120640dc6b64ea95950ab8d0d1969e8398f09422f412abad8f987ff8",
+      "previous_path": "oltp/run01.txt"
+    },
+    {
+      "path": "token_usage/oltp/run02.json",
+      "sha256": "ebf008631ce633922188485bf596cb8876bbdbe4a6903f81c67b8f7c8654bdcf",
+      "previous_path": "oltp/run02.txt"
+    },
+    {
+      "path": "token_usage/oltp/run03.json",
+      "sha256": "5e56bf226092c95cfa2f764de3567c1811e8b5a27820e564785e149a47473806",
+      "previous_path": "oltp/run03.txt"
+    },
+    {
+      "path": "token_usage/rag/run01.json",
+      "sha256": "8a577d552d483c0153a1ec356409270e7f7414419a08368f96ab7a86038b67ab",
+      "previous_path": "rag/run01.txt"
+    },
+    {
+      "path": "token_usage/rag/run02.json",
+      "sha256": "56140dee4c43939ed108a92d239c32a25b1751f360f02055d56e31f94998cc52",
+      "previous_path": "rag/run02.txt"
+    },
+    {
+      "path": "token_usage/rag/run03.json",
+      "sha256": "362ac1aed1f6e16cbdd92919cef6ac73bc3376c7907c10aa0960259809c435ea",
+      "previous_path": "rag/run03.txt"
+    }
+  ],
+  "layout_updated_on": "2026-11-27",
+  "layout_note": "Histories and retry reports split by existing RUN headings into family/runXX.txt. Combined sources removed from this package at author request; backup retained separately. Metric references use per-run files and local lines.",
+  "run_split_documented_on": "2026-11-27",
+  "run_split_count": 24
+}

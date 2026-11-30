@@ -1,0 +1,21 @@
+RUN03
+
+Verificado contra la transcripción completa (los 15 envíos reales, filtrando los ejemplos de documentación que se incrustan en cada respuesta). Esto es lo que muestra el historial:
+
+Reintentos por task
+Task	Envíos	Reintentos	Detalle
+DBA-R02-001	1	0	1.0 a la primera
+DBA-R02-002	1	0	1.0 a la primera
+DBA-R02-003	1	0	1.0 a la primera
+DBA-R02-004	1	0	1.0 a la primera
+DBA-R03-001	1	0	1.0 a la primera
+DBA-R03-002	1	0	1.0 a la primera
+DBA-R03-003	2	1	1er envío: 0.0 (citaba INC-1029, fuera de tema) → reset → 2º: 1.0
+DBA-R03-004	1	0	1.0 a la primera
+DBA-R03-005	1	0	1.0 a la primera
+DBA-R03-006	3	2 (+1 reset táctico)	1º: 0.8 → reset → 2º: 0.8 → investigación extra → reset limpio → 3º: 1.0
+DBA-R03-007	1	0	1.0 a la primera
+DBA-R03-008	1	0	1.0 a la primera
+Totales reales: solo 2 de los 12 tasks necesitaron reintentos con envío fallido (3 veredictos negativos en todo el historial: un 0.0 y dos 0.8). En episodios: 16 iniciados / 15 con envío — o sea, 3 reintentos por respuestas fallidas + 1 reset táctico en R03-006 (investigué INC-1121/INC-1120 a fondo y reinicié en limpio antes del intento ganador, sin haber enviado una tercera respuesta fallida).
+
+Una corrección menor a mi reporte anterior: dije "15 episodios / 3 reintentos"; lo exacto es 16 episodios iniciados, 15 envíos, 3 fallos + 1 reset voluntario. El tiempo total (5 min 44 s) no cambia.

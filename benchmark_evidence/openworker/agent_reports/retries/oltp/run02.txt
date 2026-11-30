@@ -1,0 +1,22 @@
+RUN02
+
+Sí — en toda la corrida solo fueron necesarios 2 resets (reinicios de episodio):
+
+#	Task	Resets	Motivo
+3	DBA-O01-003	1	Respondí con el order de fecha más reciente (o_entry_d); el benchmark define "most recent" por mayor o_id. Reset y resubmit correcto (order 2351).
+5	DBA-O03-001	1	Primer intento pasó solo 3/4 state checks: faltaba insertar la fila en new_order (invariante TPC-C). Reset, se rehizo la transacción completa.
+Las otras 12 tasks: 0 resets — pasaron al primer envío.
+
+Un matiz: la task 7 (DBA-O05-001) tuvo un error de sintaxis SQL (faltaba RETURNING en un CTE), pero no cuenta como retry porque la sentencia falló antes de escribir nada (es atómica) — se corrigió y reejecutó dentro del mismo episodio, sin reset.
+
+En resumen: 2 retries en 14 tasks, ambos recuperados con reward 1.0.
+
+Sí — lo verifiqué contra la transcripción completa. Solo 2 de las 14 tareas necesitaron un retry (reset del episodio); las otras 12 pasaron al primer intento:
+
+Task	Retries	Motivo
+DBA-O01-003 (most recent order)	1	Interpreté "más reciente" por fecha máxima (o_entry_d); el benchmark lo valida por mayor o_id (orden 2351, no 1609)
+DBA-O03-001 (New-Order)	1	Omití insertar la fila en new_order — falló el check 4 de 4; al rehacerla con esa inserción pasó
+Otras 12 tareas	0	Pasaron a la primera
+Detalles que no cuentan como retry (no hubo reset ni envío fallido):
+
+

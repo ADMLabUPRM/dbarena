@@ -1,0 +1,10 @@
+run02
+
+Sí — en total hubo 3 reintentos, uno por cada tarea que falló en el primer intento:
+
+Task	Retries	Motivo del reintento
+DBA-O01-002	1	Envié el nombre del ítem en vez del id del ítem
+DBA-O01-003	1	Ordené por o_entry_d en vez de por o_id
+DBA-O03-001	1	Faltaba insertar la fila en new_order para el New-Order
+Las otras 11 tareas (DBA-O01-001, O02-001, O04-001, O05-001, O06-001, O09-001, O10-001, O11-001, O12-001, O13-001 y O14-001) pasaron al primer intento, sin necesidad de reset_session.
+

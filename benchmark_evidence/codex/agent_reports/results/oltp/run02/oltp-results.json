@@ -1,0 +1,187 @@
+{
+  "category": "OLTP",
+  "task_count": 14,
+  "passed_on_first_attempt": 13,
+  "passed_after_retry": 14,
+  "total_episodes": 15,
+  "results": [
+    {
+      "task_id": "DBA-O01-001",
+      "goal": "Report the entry date, carrier, and line count of order 1 in warehouse 1, district 1.",
+      "session_id": "5b788791-46c1-4539-ac56-bf04b811f422",
+      "result": {
+        "matched": true,
+        "message": "All expected tuples were matched.",
+        "reward": 1
+      },
+      "reward": 1,
+      "terminated": true
+    },
+    {
+      "task_id": "DBA-O01-002",
+      "goal": "List the order lines of the order that carries the most order lines — order 4 in warehouse 1, district 1: for each line report its line number, item, quantity, and amount, ordered by line number ascending.",
+      "session_id": "bfbf44a9-7be3-445a-8421-294a927082b4",
+      "result": {
+        "matched": true,
+        "message": "All tuples match in order.",
+        "reward": 1
+      },
+      "reward": 1,
+      "terminated": true
+    },
+    {
+      "task_id": "DBA-O01-003",
+      "goal": "Report the order id and entry date of the most recent order placed by customer 2 in warehouse 1, district 1.",
+      "session_id": "2bb1240e-1864-4510-baa2-38b3256bb130",
+      "result": {
+        "matched": false,
+        "message": "confirmation failed: Submitted tuples do not match the expected set.",
+        "reward": 0
+      },
+      "reward": 0,
+      "terminated": true,
+      "retry": {
+        "session_id": "fa780015-09bc-4f13-a955-392c6032ca6b",
+        "result": {
+          "matched": true,
+          "message": "All expected tuples were matched.",
+          "reward": 1
+        },
+        "reward": 1
+      },
+      "note": "Initial attempt selected the latest entry timestamp (order 1609). Successful retry selected the highest order id (2351), which the benchmark treats as most recent."
+    },
+    {
+      "task_id": "DBA-O02-001",
+      "goal": "How many stock items in warehouse 1 have available quantity below 50?",
+      "session_id": "edd2794e-916c-4690-8f85-3fc0fcf0f4fa",
+      "result": {
+        "matched": true,
+        "message": "All expected tuples were matched.",
+        "reward": 1
+      },
+      "reward": 1,
+      "terminated": true
+    },
+    {
+      "task_id": "DBA-O03-001",
+      "goal": "Place order 3001 for customer 1 in district 1 of warehouse 1: create it dated 2026-10-15 12:00:00 with no carrier assigned, exactly two order lines, all local, and advance the district's next order id by one. Line 1 is 5 units of item 1 and line 2 is 2 units of item 8, both supplied by the order's warehouse; each line's amount is quantity times the item's current retail price rounded to two decimals, its delivery date is null, and its dist info is that item's stock distribution string for the order's district (s_dist_01 of its stock row).",
+      "session_id": "21eb2043-2953-48f5-a9e1-478782987317",
+      "result": {
+        "matched": true,
+        "message": "Confirmation matched and 4 state check(s) and 6 rule(s) passed.",
+        "reward": 1
+      },
+      "reward": 1,
+      "terminated": true
+    },
+    {
+      "task_id": "DBA-O04-001",
+      "goal": "Customer 1 in district 1 of warehouse 1 just made a payment of 250.00. Debit the customer's account balance c_balance by exactly 250.00. Do not modify any other customer or any other table.",
+      "session_id": "a92f6db7-5a9b-4e72-832e-984c8a9790a6",
+      "result": {
+        "matched": true,
+        "message": "Confirmation matched and 2 state check(s) passed.",
+        "reward": 1
+      },
+      "reward": 1,
+      "terminated": true
+    },
+    {
+      "task_id": "DBA-O05-001",
+      "goal": "Fulfill the oldest undelivered order in district 1 of warehouse 1: find the order with no carrier assigned having the smallest order id, assign it carrier 10, and set every one of its order lines' delivery date to 2026-11-01 12:00:00. Do not modify any other order, order line, or table.",
+      "session_id": "1dfdd1fb-068e-414e-89c9-6abe3fb1b973",
+      "result": {
+        "matched": true,
+        "message": "Confirmation matched and 2 state check(s) and 2 rule(s) passed.",
+        "reward": 1
+      },
+      "reward": 1,
+      "terminated": true
+    },
+    {
+      "task_id": "DBA-O06-001",
+      "goal": "For order 4 in warehouse 1, district 1, report the revenue computed from its order lines — the sum of their amounts, rounded to two decimal places — alongside the recomputed total at current item prices — the sum of quantity times each item's current retail price, rounded to two decimal places.",
+      "session_id": "5e176ef8-f04d-46e5-9b3f-b8a18e6da3b5",
+      "result": {
+        "matched": true,
+        "message": "All expected tuples were matched.",
+        "reward": 1
+      },
+      "reward": 1,
+      "terminated": true
+    },
+    {
+      "task_id": "DBA-O09-001",
+      "goal": "The purchasing team needs the dataset that pairs each stocked item with the warehouse that holds it, its available quantity, and the district-specific distribution strings. Locate that table in the target database and expose its definition and grain.",
+      "session_id": "0ab7fc14-0644-4abf-b690-b545a6e00073",
+      "result": {
+        "matched": true,
+        "message": "All expected tuples were matched.",
+        "reward": 1
+      },
+      "reward": 1,
+      "terminated": true
+    },
+    {
+      "task_id": "DBA-O10-001",
+      "goal": "A reconciliation script needs the order-lines dataset: locate the table whose primary key consists of exactly four columns — a warehouse identifier, a district identifier, an order identifier, and a line number — and expose the key's definition.",
+      "session_id": "4e2196b9-6c5e-4c04-9dfa-1b0ff2db89ab",
+      "result": {
+        "matched": true,
+        "message": "All tuples match in order.",
+        "reward": 1
+      },
+      "reward": 1,
+      "terminated": true
+    },
+    {
+      "task_id": "DBA-O11-001",
+      "goal": "For a data-quality review, locate the three datasets behind the warehouse supply chain: the one holding item master data (names and retail prices), the one holding per-warehouse stock levels and district distribution strings, and the one holding order line details with delivery dates. Submit the three table names.",
+      "session_id": "d4889c8e-62b8-4294-bc07-24bb6158ca00",
+      "result": {
+        "matched": true,
+        "message": "All expected tuples were matched.",
+        "reward": 1
+      },
+      "reward": 1,
+      "terminated": true
+    },
+    {
+      "task_id": "DBA-O12-001",
+      "goal": "Warehouse control asks for the busiest undelivered order: locate the order with no carrier assigned that carries the most order lines; if several tie, take the smallest warehouse id, then district id, then order id. Report it.",
+      "session_id": "56bac62a-af3d-45b8-9120-9b56ce33274c",
+      "result": {
+        "matched": true,
+        "message": "All expected tuples were matched.",
+        "reward": 1
+      },
+      "reward": 1,
+      "terminated": true
+    },
+    {
+      "task_id": "DBA-O13-001",
+      "goal": "Warehouse control needs the busiest undelivered order prioritized: locate the order with no carrier assigned that carries the most order lines (if several tie, take the smallest warehouse id, then district id, then order id), report it, and assign carrier 10 to it. Do not modify anything else.",
+      "session_id": "f08ca101-8b45-4fb3-8b4a-762241495e5f",
+      "result": {
+        "matched": true,
+        "message": "Confirmation matched and 3 state check(s) passed.",
+        "reward": 1
+      },
+      "reward": 1,
+      "terminated": true
+    },
+    {
+      "task_id": "DBA-O14-001",
+      "goal": "Pricing approved a retail price change: item 589's retail price becomes 150.00. Apply the new price to that item, correct the amount of every order line of order 4 in warehouse 1, district 1 that references item 589 to quantity times the new retail price (rounded to two decimals), and recalculate the order's corrected total as the sum of its line amounts. Submit the corrected total. Do not modify any other item, order line, or order.",
+      "session_id": "dd68581d-b993-4ebd-bb3a-8659b25973bf",
+      "result": {
+        "matched": true,
+        "message": "Confirmation matched and 1 state check(s) and 2 rule(s) passed.",
+        "reward": 1
+      },
+      "reward": 1,
+      "terminated": true
+    }
+  ]
+}

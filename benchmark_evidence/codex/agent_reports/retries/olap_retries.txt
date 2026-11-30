@@ -1,0 +1,58 @@
+RUN01
+
+Sí. Solo una tarea necesitó un retry:
+Task	Retries
+DBA-W01-001	0
+DBA-W02-001	0
+DBA-W03-001	0
+DBA-W04-001	0
+DBA-W05-001	0
+DBA-W06-001	1
+Total	1
+
+
+En DBA-W06-001, el primer intento falló porque el validador esperaba sale_date y usé sales_date. El segundo intento pasó después de corregir el nombre.
+
+RUN02
+
+puedes decirme cuantos retries fueron necesarios por task?
+
+
+
+
+
+
+
+9:38 AM
+
+
+
+
+
+
+Sí. Contando un retry como reiniciar la tarea después de fallar la validación final:
+Task	Retries	Intentos totales
+DBA-W01-001	0	1
+DBA-W02-001	0	1
+DBA-W03-001	0	1
+DBA-W04-001	1	2
+DBA-W05-001	0	1
+DBA-W06-001	1	2
+Total	2	8
+
+
+W04 necesitó corregir el orden de las filas del historial de precios; W06, cambiar el nombre de columna de sales_date a sale_date. Las seis tareas terminaron aprobadas.
+
+RUN-3
+
+Sí, fueron 2 retries en total:
+Task	Retries	Motivo
+DBA-W01-001	0	Pasó al primer intento
+DBA-W02-001	0	Pasó al primer intento
+DBA-W03-001	0	Pasó al primer intento
+DBA-W04-001	1	Ajustar el orden de versiones para ventas del mismo día
+DBA-W05-001	0	Pasó al primer intento
+DBA-W06-001	1	Cambiar el nombre de columna de sales_date a sale_date
+
+
+Las seis tasks terminaron pasando todas las validaciones.

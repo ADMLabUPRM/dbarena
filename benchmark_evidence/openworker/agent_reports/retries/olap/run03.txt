@@ -1,0 +1,22 @@
+RUN03
+
+Verificado contra el transcript. Contando submission fallidas (las que terminan el episodio y obligan a resetear):
+
+Task	Submissions	Fallidas (retries)	Resultado
+DBA-W01-001	1	0	pasó al primer intento
+DBA-W02-001	1	0	pasó al primer intento
+DBA-W03-001	1	0	pasó al primer intento
+DBA-W04-001	5	4	pasó al 5.º intento
+DBA-W05-001	1	0	pasó al primer intento
+DBA-W06-001	2	1	pasó al 2.º intento
+Total	11	5	6/6 con reward 1.0
+Task 4 (4 retries) — cada fallo revelaba una regla nueva del grader, y cada retry exigió reset_session + reconstruir la tabla completa:
+
+Orden de inserción arbitrario → "Tuple 4 does not match (order-sensitive)"
+Mismo contenido con ORDER BY explícito → mismo fallo
+Colapso a 22 filas por día + submit [6,22] → "confirmation failed"
+Tabla de 22 filas pero submit [6,23] → "Expected 23 tuple(s), submitted 22" (esto probó que la referencia era la versión de 23 filas)
+✅ 23 filas line-level, par del ítem 67 del 01-20 ordenado por precio descendente → 1.0
+Task 6 (1 retry) — la primera submission falló porque el state check esperaba la columna sale_date y yo la había llamado sales_date; reconstruí con el nombre correcto y pasó.
+
+Aclaración: además hubo un par de errores SQL durante la construcción (p. ej. sr_return_amt en task 2, un alias no resoluble en task 4), pero esos no consumen episodio ni cuentan como retry — solo las submissions fallidas de arriba.

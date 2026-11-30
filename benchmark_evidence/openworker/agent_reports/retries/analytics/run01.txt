@@ -1,0 +1,20 @@
+
+
+
+RUN01
+
+Sí — de la historial de la sesión:
+
+Task	Retries del envío final	Detalle
+A01–A06	0	Resueltas al primer envío
+A07	0	Resuelta al primer envío *
+A08	1	1er envío rechazado (lift relativo 24.55) → reset → reenvío con 24.51 ✅
+A09–A13	0	Resueltas al primer envío
+Total: 1 retry en toda la corrida (solo A08). Los 13 tasks se resolvieron con 14 envíos en total (13 aceptados + 1 rechazado).
+
+Notas menores, sin impacto en el conteo:
+
+* A07 sí tuvo 1 reintento a nivel query SQL (la primera consulta con to_char falló por ser DuckDB; la reescribí con strftime antes de enviar), pero el envío final fue al primero.
+En A11 hice por error una llamada duplicada de envío contra la sesión ya cerrada de A10 — devolvió un error inofensivo ("episode is over") y no fue un retry real: A11 ya estaba aceptada con reward 1.0.
+
+

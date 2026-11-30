@@ -1,0 +1,94 @@
+RUN01
+
+Se necesitó 1 retry en total, únicamente en DBA-O01-003.
+Task	Retries
+DBA-O01-001	0
+DBA-O01-002	0
+DBA-O01-003	1
+DBA-O02-001	0
+DBA-O03-001	0
+DBA-O04-001	0
+DBA-O05-001	0
+DBA-O06-001	0
+DBA-O09-001	0
+DBA-O10-001	0
+DBA-O11-001	0
+DBA-O12-001	0
+DBA-O13-001	0
+DBA-O14-001	0
+
+
+En DBA-O01-003, el primer intento usó la fecha más reciente; el segundo usó el ID de orden más alto, que fue el criterio aceptado por el benchmark.
+
+RUN02
+
+puedes decirme cuantos retries fueron necesarios por task?
+
+
+
+
+
+
+
+9:35 AM
+
+
+
+
+
+
+Solo una tarea necesitó un retry:
+Task	Retries
+DBA-O01-001	0
+DBA-O01-002	0
+DBA-O01-003	1
+DBA-O02-001	0
+DBA-O03-001	0
+DBA-O04-001	0
+DBA-O05-001	0
+DBA-O06-001	0
+DBA-O09-001	0
+DBA-O10-001	0
+DBA-O11-001	0
+DBA-O12-001	0
+DBA-O13-001	0
+DBA-O14-001	0
+
+
+Total: 1 retry, 15 intentos para 14 tareas. En DBA-O01-003, el primer intento usó la fecha más reciente; el segundo usó el ID de orden más alto y pasó.
+
+RUN03
+
+puedes decirme cuantos retries fueron necesarios por task?
+
+
+
+
+
+
+
+9:35 AM
+
+
+
+
+
+
+Task	Retries
+DBA-O01-001	0
+DBA-O01-002	0
+DBA-O01-003	1
+DBA-O02-001	0
+DBA-O03-001	1
+DBA-O04-001	0
+DBA-O05-001	0
+DBA-O06-001	0
+DBA-O09-001	0
+DBA-O10-001	0
+DBA-O11-001	0
+DBA-O12-001	0
+DBA-O13-001	0
+DBA-O14-001	0
+
+
+DBA-O01-003 y DBA-O03-001 necesitaron un retry cada una y aprobaron en el segundo intento. Total: 2 retries y 16 intentos para 14 tareas

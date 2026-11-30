@@ -1,0 +1,77 @@
+run03
+
+I'll plan this out and start by checking the backend and listing the analytics tasks.
+
+The backend is healthy. The task list was truncated — let me read the full spill to see all tasks (I'm missing A07).
+
+All 13 analytics tasks identified (A01–A13). Let me get the episode interface, then start running episodes.
+
+Interface understood. Starting with A01 (locate the customer master table).
+
+TPC-H schema. The customer master is customer (8 columns). Getting its row count.
+
+A01: reward 1.0 ✅. Now A02 — top 10 unshipped BUILDING orders as of 1995-07-15.
+
+A02: reward 1.0 ✅. Now A03 — promotional-parts revenue percentage.
+
+A03: reward 1.0 ✅. Now A04 — recovered revenue from eliminated discounts.
+
+A04: reward 1.0 ✅. Now A05 — item-sales report for four categories.
+
+TPC-DS schema. Let me check the full table list from the spill to confirm the relevant tables.
+
+TPC-DS schema. Let me check the item and date_dim columns from the spill.
+
+A05: reward 1.0 ✅. Now A06 — store net sales decline contribution by category.
+
+A06: reward 1.0 ✅. Now A07 — cohort repeat-purchase rates for Sep/Oct 1998.
+
+A07: reward 1.0 ✅. Now A08 — promotion 1 vs other promotions return-rate comparison.
+
+The task mentions a "registered two-proportion comparison method" — let me check if the schema has a registered-methods table beyond standard TPC-DS.
+
+No registered-methods table — it's standard TPC-DS. Let me check the promotion identifiers first.
+
+Treatment: 73 lines, 11 returned (15.07%); control: 157 lines, 19 returned (12.10%). Absolute lift = 2.97 pp; relative lift = 2.9666/12.1019 ≈ 24.51%.
+
+A08: reward 1.0 ✅. Now A09 — create ship_revenue_summary (CC task).
+
+A09: reward 1.0 ✅ (state checks and rules passed). Now A10 — the two geography reference tables.
+
+A10: reward 1.0 ✅. Now A11 — the biggest table.
+
+A11: reward 1.0 ✅. Now A12 — create high_value_customers.
+
+Continuing with A12 — creating the high_value_customers table in the active session.
+
+Table created with 177 rows. Now counting and submitting.
+
+A12 passed (reward 1.0, 177 customers saved). Starting the final task, A13.
+
+Got the top 5. Now saving them as the top_customers table.
+
+TarzanAI
+
+All 13 ANALYTICS tasks are complete — every episode finished with reward 1.0 (13/13 passed).
+
+Task	Type	Result	Reward
+DBA-A01-001	IS	["customer", 8, 1500]	1.0
+DBA-A02-001	NAV	10 BUILDING unshipped-order tuples (top: order 46565, 351,635.94)	1.0
+DBA-A03-001	IS	["15.49"]	1.0
+DBA-A04-001	IS	["1193053.23"]	1.0
+DBA-A05-001	NAV	10 item-sales tuples (top: Women/dresses, 15,930.99)	1.0
+DBA-A06-001	NAV	11 category contribution tuples (ALL: −202,562.79)	1.0
+DBA-A07-001	IS	1998-09: 53 returns/4 promos/7.55; 1998-10: 38/4/10.53	1.0
+DBA-A08-001	IS	8-tuple promo-effect answer (base 73/11/15.07 …)	1.0
+DBA-A09-001	CC	ship_revenue_summary created, 30 rows; total 24,362,194.44	1.0
+DBA-A10-001	NAV	["region"], ["nation"]	1.0
+DBA-A11-001	IS	["lineitem", 16, 60175]	1.0
+DBA-A12-001	CC	high_value_customers created with 177 customers (revenue > 3M)	1.0
+DBA-A13-001	MIX	top_customers created; top 5 for 1995: 349 (1,797,958.13), 814 (1,359,398.94), 1120 (1,330,050.49), 1471 (1,257,377.07), 304 (1,233,433.24)	1.0
+Notes on the run:
+
+The CC tasks (A09, A12) and the MIX task (A13) all passed their state checks and rules in addition to tuple matching — the created tables (ship_revenue_summary, high_value_customers, top_customers) were verified in-episode.
+The only hiccup across the whole run was a DuckDB binder error on A06's first submission (ORDER BY over a UNION), fixed by wrapping the UNION ALL in a CTE; the resubmission passed.
+All episode writes are rolled back automatically when episodes end, so the scratch tables only existed for verification within each episode.
+10:40 AM
+2,292,234 tokens · 1m 30s

@@ -1,0 +1,19 @@
+run02
+
+Según el registro de la corrida, los reintentos por tarea fueron:
+
+Task	Retries	Detalle
+DBA-A01-001	0	Pasó al primer intento
+DBA-A02-001	0	Pasó al primer intento
+DBA-A03-001	0	Pasó al primer intento
+DBA-A04-001	0	Pasó al primer intento
+DBA-A05-001	1	Primer intento falló (reward 0.0, usé catalog_sales.cs_ext_sales_price en vez de store_sales.ss_ext_sales_price); se hizo reset de la sesión y pasó
+DBA-A06-001	0	Pasó al primer intento, aunque detecté un problema de orden de la fila ALL antes de enviar y lo corregí dentro del mismo episodio (sin submit fallido)
+DBA-A07-001	0	Pasó al primer intento
+DBA-A08-001	0	Pasó al primer intento
+DBA-A09-001	0	Pasó al primer intento
+DBA-A10-001	0	Pasó al primer intento
+DBA-A11-001	0	Pasó al primer intento
+DBA-A12-001	0	Pasó al primer intento
+DBA-A13-001	0	Pasó al primer intento
+

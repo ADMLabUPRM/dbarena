@@ -1,0 +1,63 @@
+RUN01
+
+Para la ejecución de 6 minutos 2 segundos, fueron necesarios estos reintentos, sin contar el intento inicial:
+Task	Reintentos
+DBA-R02-001	0
+DBA-R02-002	0
+DBA-R02-003	0
+DBA-R02-004	0
+DBA-R03-001	0
+DBA-R03-002	8
+DBA-R03-003	1
+DBA-R03-004	0
+DBA-R03-005	0
+DBA-R03-006	0
+DBA-R03-007	0
+DBA-R03-008	1
+Total	10
+
+
+Fueron 22 intentos en total para las 12 tareas.
+
+  
+9:44 AM
+
+RUN02
+
+Sí. Fueron 7 retries en total:
+Task	Retries
+DBA-R02-001	0
+DBA-R02-002	0
+DBA-R02-003	0
+DBA-R02-004	0
+DBA-R03-001	0
+DBA-R03-002	5
+DBA-R03-003	0
+DBA-R03-004	1
+DBA-R03-005	0
+DBA-R03-006	0
+DBA-R03-007	0
+DBA-R03-008	1
+
+
+Todos terminaron con reward 1.0.
+
+RUN03
+
+Sí. Hubo 5 retries en total:
+Task	Retries
+DBA-R02-001	0
+DBA-R02-002	0
+DBA-R02-003	0
+DBA-R02-004	0
+DBA-R03-001	0
+DBA-R03-002	0
+DBA-R03-003	1
+DBA-R03-004	1
+DBA-R03-005	0
+DBA-R03-006	0
+DBA-R03-007	0
+DBA-R03-008	3
+
+
+Eso equivale a 17 intentos para 12 tasks. Todos terminaron con reward 1.0.

@@ -1,0 +1,19 @@
+run01
+
+Ya tengo el registro completo verificado. Aquí está el recuento definitivo, corregido contra los artefactos de la sesión:
+
+Reintentos por task (verificado contra el registro)
+Task	Episodios	Reintentos
+DBA-R02-001	1	0
+DBA-R02-002	1	0
+DBA-R02-003	1	0
+DBA-R02-004	1	0
+DBA-R03-001	1	0
+DBA-R03-002	13	12
+DBA-R03-003	2	1
+DBA-R03-004	3	2
+DBA-R03-005	1	0
+DBA-R03-006	2	1
+DBA-R03-007	6	5
+DBA-R03-008	18	17
+Total	50	38

@@ -1,0 +1,19 @@
+RUN01
+
+Sí — contando cada envío fallido de submit_final_answer como un retry:
+
+Tarea	Envíos totales	Retries fallidos
+DBA-W01-001	2	1
+DBA-W02-001	1	0 ✅
+DBA-W03-001	1	0 ✅
+DBA-W04-001	7	6
+DBA-W05-001	2	1
+DBA-W06-001	1	0 ✅
+Total	14	8
+Contexto rápido de cada retry:
+
+W01 (1): las tablas se crearon con nombres de columna del enunciado (item_sk/customer_sk); el checker exigía sus propios nombres. Reconstruido con los nombres exactos → pass.
+W04 (6): la historia completa — primero modelo por price-runs (mal), luego el mismo contenido con orden de desempate invertido en el mismo día, luego recuentos 22 vs 23, luego la versión "todos los Books" que incluía al ítem 139 (no pertenecía), y el ASP por fecha que destapó el re-sort del checker. El modelo final: una versión por línea de venta observada, precio crudo, tie ordenado precio-alto-primero.
+W05 (1): watermark = fin de ventana (01-31) en vez de la última fecha con ventas (01-30).
+Los tres tasks que pasaron al primer envío (W02, W03, W06) fueron también los más rápidos en ejecutarse.
+

@@ -1,0 +1,1138 @@
+{
+  "agent": "TarzanAI",
+  "documented_on": "2026-11-27",
+  "layout_updated_on": "2026-11-27",
+  "source_path_base": ".",
+  "measurement_scope": {
+    "seconds": "Duration displayed in the copied interface footer for each selected history section; converted from minutes/seconds to seconds.",
+    "tokens": "Total displayed in the same copied interface footer; no input/output or cached-token breakdown supplied.",
+    "retries": "Additional episode for the same task, normalized from per-task retry reports and narratives; internal SQL corrections excluded.",
+    "source_line_numbers": "One-based physical lines, including blank lines.",
+    "limitations": "Evidence consists of copied narrative histories and retry reports, not complete structured backend logs or independent usage exports."
+  },
+  "runs": [
+    {
+      "family": "OLTP",
+      "run": 1,
+      "task_count": 14,
+      "seconds": 82,
+      "tokens": 2514993,
+      "retries": 3,
+      "episodes": 17,
+      "history_source": {
+        "path": "agent_reports/histories/oltp/run01.txt",
+        "start_line": 1,
+        "end_line": 76
+      },
+      "interface_footer_source": {
+        "path": "agent_reports/histories/oltp/run01.txt",
+        "line": 75,
+        "text": "2,514,993 tokens · 1m 22s"
+      },
+      "retry_report_source": {
+        "path": "agent_reports/retries/oltp/run01.txt",
+        "start_line": 1,
+        "end_line": 19,
+        "table_value_column_1_based": 3,
+        "task_row_lines": {
+          "DBA-O01-001": 5,
+          "DBA-O01-002": 6,
+          "DBA-O01-003": 7,
+          "DBA-O02-001": 8,
+          "DBA-O03-001": 9,
+          "DBA-O04-001": 10,
+          "DBA-O05-001": 11,
+          "DBA-O06-001": 12,
+          "DBA-O09-001": 13,
+          "DBA-O10-001": 14,
+          "DBA-O11-001": 15,
+          "DBA-O12-001": 16,
+          "DBA-O13-001": 17,
+          "DBA-O14-001": 18
+        }
+      },
+      "reported_table_counts_before_normalization": {
+        "DBA-O01-001": 0,
+        "DBA-O01-002": 1,
+        "DBA-O01-003": 1,
+        "DBA-O02-001": 0,
+        "DBA-O03-001": 1,
+        "DBA-O04-001": 0,
+        "DBA-O05-001": 0,
+        "DBA-O06-001": 0,
+        "DBA-O09-001": 0,
+        "DBA-O10-001": 0,
+        "DBA-O11-001": 0,
+        "DBA-O12-001": 0,
+        "DBA-O13-001": 0,
+        "DBA-O14-001": 0
+      },
+      "retries_by_task": {
+        "DBA-O01-001": 0,
+        "DBA-O01-002": 1,
+        "DBA-O01-003": 1,
+        "DBA-O02-001": 0,
+        "DBA-O03-001": 1,
+        "DBA-O04-001": 0,
+        "DBA-O05-001": 0,
+        "DBA-O06-001": 0,
+        "DBA-O09-001": 0,
+        "DBA-O10-001": 0,
+        "DBA-O11-001": 0,
+        "DBA-O12-001": 0,
+        "DBA-O13-001": 0,
+        "DBA-O14-001": 0
+      },
+      "final_outcome_basis": "Final acceptance reported in retained narrative and retry reports; complete structured verdict records are not supplied.",
+      "notes": [
+        "Use episode resets once per task; do not add a rejected submission and its reset as two retries. Three retries, not six."
+      ]
+    },
+    {
+      "family": "OLTP",
+      "run": 2,
+      "task_count": 14,
+      "seconds": 87,
+      "tokens": 2649855,
+      "retries": 3,
+      "episodes": 17,
+      "history_source": {
+        "path": "agent_reports/histories/oltp/run02.txt",
+        "start_line": 1,
+        "end_line": 81
+      },
+      "interface_footer_source": {
+        "path": "agent_reports/histories/oltp/run02.txt",
+        "line": 79,
+        "text": "2,649,855 tokens · 1m 27s"
+      },
+      "retry_report_source": {
+        "path": "agent_reports/retries/oltp/run02.txt",
+        "start_line": 1,
+        "end_line": 10,
+        "table_value_column_1_based": 2,
+        "task_row_lines": {
+          "DBA-O01-002": 6,
+          "DBA-O01-003": 7,
+          "DBA-O03-001": 8
+        }
+      },
+      "reported_table_counts_before_normalization": {
+        "DBA-O01-002": 1,
+        "DBA-O01-003": 1,
+        "DBA-O03-001": 1
+      },
+      "retries_by_task": {
+        "DBA-O01-001": 0,
+        "DBA-O01-002": 1,
+        "DBA-O01-003": 1,
+        "DBA-O02-001": 0,
+        "DBA-O03-001": 1,
+        "DBA-O04-001": 0,
+        "DBA-O05-001": 0,
+        "DBA-O06-001": 0,
+        "DBA-O09-001": 0,
+        "DBA-O10-001": 0,
+        "DBA-O11-001": 0,
+        "DBA-O12-001": 0,
+        "DBA-O13-001": 0,
+        "DBA-O14-001": 0
+      },
+      "final_outcome_basis": "Final acceptance reported in retained narrative and retry reports; complete structured verdict records are not supplied.",
+      "notes": []
+    },
+    {
+      "family": "OLTP",
+      "run": 3,
+      "task_count": 14,
+      "seconds": 86,
+      "tokens": 2599430,
+      "retries": 3,
+      "episodes": 17,
+      "history_source": {
+        "path": "agent_reports/histories/oltp/run03.txt",
+        "start_line": 1,
+        "end_line": 80
+      },
+      "interface_footer_source": {
+        "path": "agent_reports/histories/oltp/run03.txt",
+        "line": 80,
+        "text": "2,599,430 tokens · 1m 26s"
+      },
+      "retry_report_source": {
+        "path": "agent_reports/retries/oltp/run03.txt",
+        "start_line": 1,
+        "end_line": 11,
+        "table_value_column_1_based": 2,
+        "task_row_lines": {
+          "DBA-O01-002": 6,
+          "DBA-O01-003": 7,
+          "DBA-O03-001": 8
+        }
+      },
+      "reported_table_counts_before_normalization": {
+        "DBA-O01-002": 1,
+        "DBA-O01-003": 1,
+        "DBA-O03-001": 1
+      },
+      "retries_by_task": {
+        "DBA-O01-001": 0,
+        "DBA-O01-002": 1,
+        "DBA-O01-003": 1,
+        "DBA-O02-001": 0,
+        "DBA-O03-001": 1,
+        "DBA-O04-001": 0,
+        "DBA-O05-001": 0,
+        "DBA-O06-001": 0,
+        "DBA-O09-001": 0,
+        "DBA-O10-001": 0,
+        "DBA-O11-001": 0,
+        "DBA-O12-001": 0,
+        "DBA-O13-001": 0,
+        "DBA-O14-001": 0
+      },
+      "final_outcome_basis": "Final acceptance reported in retained narrative and retry reports; complete structured verdict records are not supplied.",
+      "notes": []
+    },
+    {
+      "family": "OLAP",
+      "run": 1,
+      "task_count": 6,
+      "seconds": 108,
+      "tokens": 2320081,
+      "retries": 1,
+      "episodes": 7,
+      "history_source": {
+        "path": "agent_reports/histories/olap/run01.txt",
+        "start_line": 1,
+        "end_line": 95
+      },
+      "interface_footer_source": {
+        "path": "agent_reports/histories/olap/run01.txt",
+        "line": 95,
+        "text": "2,320,081 tokens · 1m 48s"
+      },
+      "retry_report_source": {
+        "path": "agent_reports/retries/olap/run01.txt",
+        "start_line": 1,
+        "end_line": 14,
+        "table_value_column_1_based": 2,
+        "task_row_lines": {
+          "DBA-W01-001": 8,
+          "DBA-W02-001": 9,
+          "DBA-W03-001": 10,
+          "DBA-W04-001": 11,
+          "DBA-W05-001": 12,
+          "DBA-W06-001": 13
+        }
+      },
+      "reported_table_counts_before_normalization": {
+        "DBA-W01-001": 1,
+        "DBA-W02-001": 0,
+        "DBA-W03-001": 0,
+        "DBA-W04-001": 0,
+        "DBA-W05-001": 0,
+        "DBA-W06-001": 0
+      },
+      "retries_by_task": {
+        "DBA-W01-001": 1,
+        "DBA-W02-001": 0,
+        "DBA-W03-001": 0,
+        "DBA-W04-001": 0,
+        "DBA-W05-001": 0,
+        "DBA-W06-001": 0
+      },
+      "final_outcome_basis": "Final acceptance reported in retained narrative and retry reports; complete structured verdict records are not supplied.",
+      "notes": [
+        "Retry report and history disagree on the task with an internal SQL correction (W05 versus W02). The exact location cannot be independently established from these narratives; episode total remains one."
+      ]
+    },
+    {
+      "family": "OLAP",
+      "run": 2,
+      "task_count": 6,
+      "seconds": 99,
+      "tokens": 2230499,
+      "retries": 2,
+      "episodes": 8,
+      "history_source": {
+        "path": "agent_reports/histories/olap/run02.txt",
+        "start_line": 1,
+        "end_line": 107
+      },
+      "interface_footer_source": {
+        "path": "agent_reports/histories/olap/run02.txt",
+        "line": 107,
+        "text": "2,230,499 tokens · 1m 39s"
+      },
+      "retry_report_source": {
+        "path": "agent_reports/retries/olap/run02.txt",
+        "start_line": 1,
+        "end_line": 11,
+        "table_value_column_1_based": 2,
+        "task_row_lines": {
+          "DBA-W01-001": 4,
+          "DBA-W02-001": 5,
+          "DBA-W03-001": 6,
+          "DBA-W04-001": 7,
+          "DBA-W05-001": 8,
+          "DBA-W06-001": 9
+        }
+      },
+      "reported_table_counts_before_normalization": {
+        "DBA-W01-001": 1,
+        "DBA-W02-001": 0,
+        "DBA-W03-001": 0,
+        "DBA-W04-001": 0,
+        "DBA-W05-001": 0,
+        "DBA-W06-001": 1
+      },
+      "retries_by_task": {
+        "DBA-W01-001": 1,
+        "DBA-W02-001": 0,
+        "DBA-W03-001": 0,
+        "DBA-W04-001": 0,
+        "DBA-W05-001": 0,
+        "DBA-W06-001": 1
+      },
+      "final_outcome_basis": "Final acceptance reported in retained narrative and retry reports; complete structured verdict records are not supplied.",
+      "notes": []
+    },
+    {
+      "family": "OLAP",
+      "run": 3,
+      "task_count": 6,
+      "seconds": 124,
+      "tokens": 2573833,
+      "retries": 3,
+      "episodes": 9,
+      "history_source": {
+        "path": "agent_reports/histories/olap/run03.txt",
+        "start_line": 1,
+        "end_line": 95
+      },
+      "interface_footer_source": {
+        "path": "agent_reports/histories/olap/run03.txt",
+        "line": 95,
+        "text": "2,573,833 tokens · 2m 4s"
+      },
+      "retry_report_source": {
+        "path": "agent_reports/retries/olap/run03.txt",
+        "start_line": 1,
+        "end_line": 18,
+        "table_value_column_1_based": 3,
+        "task_row_lines": {
+          "DBA-W01-001": 6,
+          "DBA-W02-001": 7,
+          "DBA-W03-001": 8,
+          "DBA-W04-001": 9,
+          "DBA-W05-001": 10,
+          "DBA-W06-001": 11
+        }
+      },
+      "reported_table_counts_before_normalization": {
+        "DBA-W01-001": 2,
+        "DBA-W02-001": 0,
+        "DBA-W03-001": 0,
+        "DBA-W04-001": 0,
+        "DBA-W05-001": 1,
+        "DBA-W06-001": 0
+      },
+      "retries_by_task": {
+        "DBA-W01-001": 2,
+        "DBA-W02-001": 0,
+        "DBA-W03-001": 0,
+        "DBA-W04-001": 0,
+        "DBA-W05-001": 1,
+        "DBA-W06-001": 0
+      },
+      "final_outcome_basis": "Final acceptance reported in retained narrative and retry reports; complete structured verdict records are not supplied.",
+      "notes": [
+        "Per-task table sums to nine submissions and three failed submissions, with three retries; historical written total of eight submissions and two failures is incorrect."
+      ]
+    },
+    {
+      "family": "Analytics",
+      "run": 1,
+      "task_count": 13,
+      "seconds": 95,
+      "tokens": 2354013,
+      "retries": 1,
+      "episodes": 14,
+      "history_source": {
+        "path": "agent_reports/histories/analytics/run01.txt",
+        "start_line": 1,
+        "end_line": 72
+      },
+      "interface_footer_source": {
+        "path": "agent_reports/histories/analytics/run01.txt",
+        "line": 71,
+        "text": "2,354,013 tokens · 1m 35s"
+      },
+      "retry_report_source": {
+        "path": "agent_reports/retries/analytics/run01.txt",
+        "start_line": 1,
+        "end_line": 21,
+        "table_value_column_1_based": 2,
+        "task_row_lines": {
+          "DBA-A01-001": 5,
+          "DBA-A02-001": 6,
+          "DBA-A03-001": 7,
+          "DBA-A04-001": 8,
+          "DBA-A05-001": 9,
+          "DBA-A06-001": 10,
+          "DBA-A07-001": 11,
+          "DBA-A08-001": 12,
+          "DBA-A09-001": 13,
+          "DBA-A10-001": 14,
+          "DBA-A11-001": 15,
+          "DBA-A12-001": 16,
+          "DBA-A13-001": 17
+        }
+      },
+      "reported_table_counts_before_normalization": {
+        "DBA-A01-001": 0,
+        "DBA-A02-001": 0,
+        "DBA-A03-001": 0,
+        "DBA-A04-001": 0,
+        "DBA-A05-001": 1,
+        "DBA-A06-001": 0,
+        "DBA-A07-001": 0,
+        "DBA-A08-001": 0,
+        "DBA-A09-001": 0,
+        "DBA-A10-001": 0,
+        "DBA-A11-001": 0,
+        "DBA-A12-001": 0,
+        "DBA-A13-001": 0
+      },
+      "retries_by_task": {
+        "DBA-A01-001": 0,
+        "DBA-A02-001": 0,
+        "DBA-A03-001": 0,
+        "DBA-A04-001": 0,
+        "DBA-A05-001": 1,
+        "DBA-A06-001": 0,
+        "DBA-A07-001": 0,
+        "DBA-A08-001": 0,
+        "DBA-A09-001": 0,
+        "DBA-A10-001": 0,
+        "DBA-A11-001": 0,
+        "DBA-A12-001": 0,
+        "DBA-A13-001": 0
+      },
+      "final_outcome_basis": "Final acceptance reported in retained narrative and retry reports; complete structured verdict records are not supplied.",
+      "notes": [
+        "Retry report denies SQL errors during execution, while the history describes a binder error in A06. It does not create an episode retry."
+      ]
+    },
+    {
+      "family": "Analytics",
+      "run": 2,
+      "task_count": 13,
+      "seconds": 96,
+      "tokens": 2253985,
+      "retries": 1,
+      "episodes": 14,
+      "history_source": {
+        "path": "agent_reports/histories/analytics/run02.txt",
+        "start_line": 1,
+        "end_line": 68
+      },
+      "interface_footer_source": {
+        "path": "agent_reports/histories/analytics/run02.txt",
+        "line": 68,
+        "text": "2,253,985 tokens · 1m 36s"
+      },
+      "retry_report_source": {
+        "path": "agent_reports/retries/analytics/run02.txt",
+        "start_line": 1,
+        "end_line": 19,
+        "table_value_column_1_based": 2,
+        "task_row_lines": {
+          "DBA-A01-001": 6,
+          "DBA-A02-001": 7,
+          "DBA-A03-001": 8,
+          "DBA-A04-001": 9,
+          "DBA-A05-001": 10,
+          "DBA-A06-001": 11,
+          "DBA-A07-001": 12,
+          "DBA-A08-001": 13,
+          "DBA-A09-001": 14,
+          "DBA-A10-001": 15,
+          "DBA-A11-001": 16,
+          "DBA-A12-001": 17,
+          "DBA-A13-001": 18
+        }
+      },
+      "reported_table_counts_before_normalization": {
+        "DBA-A01-001": 0,
+        "DBA-A02-001": 0,
+        "DBA-A03-001": 0,
+        "DBA-A04-001": 0,
+        "DBA-A05-001": 1,
+        "DBA-A06-001": 0,
+        "DBA-A07-001": 0,
+        "DBA-A08-001": 0,
+        "DBA-A09-001": 0,
+        "DBA-A10-001": 0,
+        "DBA-A11-001": 0,
+        "DBA-A12-001": 0,
+        "DBA-A13-001": 0
+      },
+      "retries_by_task": {
+        "DBA-A01-001": 0,
+        "DBA-A02-001": 0,
+        "DBA-A03-001": 0,
+        "DBA-A04-001": 0,
+        "DBA-A05-001": 1,
+        "DBA-A06-001": 0,
+        "DBA-A07-001": 0,
+        "DBA-A08-001": 0,
+        "DBA-A09-001": 0,
+        "DBA-A10-001": 0,
+        "DBA-A11-001": 0,
+        "DBA-A12-001": 0,
+        "DBA-A13-001": 0
+      },
+      "final_outcome_basis": "Final acceptance reported in retained narrative and retry reports; complete structured verdict records are not supplied.",
+      "notes": []
+    },
+    {
+      "family": "Analytics",
+      "run": 3,
+      "task_count": 13,
+      "seconds": 90,
+      "tokens": 2292234,
+      "retries": 0,
+      "episodes": 13,
+      "history_source": {
+        "path": "agent_reports/histories/analytics/run03.txt",
+        "start_line": 1,
+        "end_line": 77
+      },
+      "interface_footer_source": {
+        "path": "agent_reports/histories/analytics/run03.txt",
+        "line": 77,
+        "text": "2,292,234 tokens · 1m 30s"
+      },
+      "retry_report_source": {
+        "path": "agent_reports/retries/analytics/run03.txt",
+        "start_line": 1,
+        "end_line": 25,
+        "table_value_column_1_based": 2,
+        "task_row_lines": {
+          "DBA-A01-001": 8,
+          "DBA-A02-001": 9,
+          "DBA-A03-001": 10,
+          "DBA-A04-001": 11,
+          "DBA-A05-001": 12,
+          "DBA-A06-001": 13,
+          "DBA-A07-001": 14,
+          "DBA-A08-001": 15,
+          "DBA-A09-001": 16,
+          "DBA-A10-001": 17,
+          "DBA-A11-001": 18,
+          "DBA-A12-001": 19,
+          "DBA-A13-001": 20
+        }
+      },
+      "reported_table_counts_before_normalization": {
+        "DBA-A01-001": 0,
+        "DBA-A02-001": 0,
+        "DBA-A03-001": 0,
+        "DBA-A04-001": 0,
+        "DBA-A05-001": 0,
+        "DBA-A06-001": 1,
+        "DBA-A07-001": 0,
+        "DBA-A08-001": 0,
+        "DBA-A09-001": 0,
+        "DBA-A10-001": 0,
+        "DBA-A11-001": 0,
+        "DBA-A12-001": 0,
+        "DBA-A13-001": 0
+      },
+      "retries_by_task": {
+        "DBA-A01-001": 0,
+        "DBA-A02-001": 0,
+        "DBA-A03-001": 0,
+        "DBA-A04-001": 0,
+        "DBA-A05-001": 0,
+        "DBA-A06-001": 0,
+        "DBA-A07-001": 0,
+        "DBA-A08-001": 0,
+        "DBA-A09-001": 0,
+        "DBA-A10-001": 0,
+        "DBA-A11-001": 0,
+        "DBA-A12-001": 0,
+        "DBA-A13-001": 0
+      },
+      "final_outcome_basis": "Final acceptance reported in retained narrative and retry reports; complete structured verdict records are not supplied.",
+      "notes": [
+        "A06 query correction remains inside the same episode; all final submissions were accepted first time. Normalize the report's one SQL retry to zero episode retries."
+      ]
+    },
+    {
+      "family": "RAG",
+      "run": 1,
+      "task_count": 12,
+      "seconds": 797,
+      "tokens": 8433428,
+      "retries": 38,
+      "episodes": 50,
+      "history_source": {
+        "path": "agent_reports/histories/rag/run01.txt",
+        "start_line": 1,
+        "end_line": 236
+      },
+      "interface_footer_source": {
+        "path": "agent_reports/histories/rag/run01.txt",
+        "line": 235,
+        "text": "8,433,428 tokens · 13m 17s"
+      },
+      "retry_report_source": {
+        "path": "agent_reports/retries/rag/run01.txt",
+        "start_line": 1,
+        "end_line": 19,
+        "table_value_column_1_based": 3,
+        "task_row_lines": {
+          "DBA-R02-001": 7,
+          "DBA-R02-002": 8,
+          "DBA-R02-003": 9,
+          "DBA-R02-004": 10,
+          "DBA-R03-001": 11,
+          "DBA-R03-002": 12,
+          "DBA-R03-003": 13,
+          "DBA-R03-004": 14,
+          "DBA-R03-005": 15,
+          "DBA-R03-006": 16,
+          "DBA-R03-007": 17,
+          "DBA-R03-008": 18
+        }
+      },
+      "reported_table_counts_before_normalization": {
+        "DBA-R02-001": 0,
+        "DBA-R02-002": 0,
+        "DBA-R02-003": 0,
+        "DBA-R02-004": 0,
+        "DBA-R03-001": 0,
+        "DBA-R03-002": 12,
+        "DBA-R03-003": 1,
+        "DBA-R03-004": 2,
+        "DBA-R03-005": 0,
+        "DBA-R03-006": 1,
+        "DBA-R03-007": 5,
+        "DBA-R03-008": 17
+      },
+      "retries_by_task": {
+        "DBA-R02-001": 0,
+        "DBA-R02-002": 0,
+        "DBA-R02-003": 0,
+        "DBA-R02-004": 0,
+        "DBA-R03-001": 0,
+        "DBA-R03-002": 12,
+        "DBA-R03-003": 1,
+        "DBA-R03-004": 2,
+        "DBA-R03-005": 0,
+        "DBA-R03-006": 1,
+        "DBA-R03-007": 5,
+        "DBA-R03-008": 17
+      },
+      "final_outcome_basis": "Final acceptance reported in retained narrative and retry reports; complete structured verdict records are not supplied.",
+      "notes": [
+        "Selected corrected report gives 50 episodes and 38 retries. R03-002=12, R03-007=5, R03-008=17; older narrative attempt totals are not used."
+      ]
+    },
+    {
+      "family": "RAG",
+      "run": 2,
+      "task_count": 12,
+      "seconds": 166,
+      "tokens": 2762373,
+      "retries": 6,
+      "episodes": 18,
+      "history_source": {
+        "path": "agent_reports/histories/rag/run02.txt",
+        "start_line": 1,
+        "end_line": 105
+      },
+      "interface_footer_source": {
+        "path": "agent_reports/histories/rag/run02.txt",
+        "line": 104,
+        "text": "2,762,373 tokens · 2m 46s"
+      },
+      "retry_report_source": {
+        "path": "agent_reports/retries/rag/run02.txt",
+        "start_line": 1,
+        "end_line": 24,
+        "table_value_column_1_based": 3,
+        "task_row_lines": {
+          "DBA-R02-001": 6,
+          "DBA-R02-002": 7,
+          "DBA-R02-003": 8,
+          "DBA-R02-004": 9,
+          "DBA-R03-001": 10,
+          "DBA-R03-002": 11,
+          "DBA-R03-003": 12,
+          "DBA-R03-004": 13,
+          "DBA-R03-005": 14,
+          "DBA-R03-006": 15,
+          "DBA-R03-007": 16,
+          "DBA-R03-008": 17
+        }
+      },
+      "reported_table_counts_before_normalization": {
+        "DBA-R02-001": 0,
+        "DBA-R02-002": 0,
+        "DBA-R02-003": 0,
+        "DBA-R02-004": 0,
+        "DBA-R03-001": 0,
+        "DBA-R03-002": 2,
+        "DBA-R03-003": 1,
+        "DBA-R03-004": 0,
+        "DBA-R03-005": 0,
+        "DBA-R03-006": 0,
+        "DBA-R03-007": 2,
+        "DBA-R03-008": 1
+      },
+      "retries_by_task": {
+        "DBA-R02-001": 0,
+        "DBA-R02-002": 0,
+        "DBA-R02-003": 0,
+        "DBA-R02-004": 0,
+        "DBA-R03-001": 0,
+        "DBA-R03-002": 2,
+        "DBA-R03-003": 1,
+        "DBA-R03-004": 0,
+        "DBA-R03-005": 0,
+        "DBA-R03-006": 0,
+        "DBA-R03-007": 2,
+        "DBA-R03-008": 1
+      },
+      "final_outcome_basis": "Final acceptance reported in retained narrative and retry reports; complete structured verdict records are not supplied.",
+      "notes": [
+        "Current selected RUN02 is the history section with footer 2,762,373 tokens and 2m 46s, reconciled with the six-retry report. Older run associations are superseded."
+      ]
+    },
+    {
+      "family": "RAG",
+      "run": 3,
+      "task_count": 12,
+      "seconds": 330,
+      "tokens": 5417232,
+      "retries": 17,
+      "episodes": 29,
+      "history_source": {
+        "path": "agent_reports/histories/rag/run03.txt",
+        "start_line": 1,
+        "end_line": 171
+      },
+      "interface_footer_source": {
+        "path": "agent_reports/histories/rag/run03.txt",
+        "line": 171,
+        "text": "5,417,232 tokens · 5m 30s"
+      },
+      "retry_report_source": {
+        "path": "agent_reports/retries/rag/run03.txt",
+        "start_line": 1,
+        "end_line": 27,
+        "table_value_column_1_based": 4,
+        "task_row_lines": {
+          "DBA-R02-001": 7,
+          "DBA-R02-002": 8,
+          "DBA-R02-003": 9,
+          "DBA-R02-004": 10,
+          "DBA-R03-001": 11,
+          "DBA-R03-002": 12,
+          "DBA-R03-003": 13,
+          "DBA-R03-004": 14,
+          "DBA-R03-005": 15,
+          "DBA-R03-006": 16,
+          "DBA-R03-007": 17,
+          "DBA-R03-008": 18
+        }
+      },
+      "reported_table_counts_before_normalization": {
+        "DBA-R02-001": 0,
+        "DBA-R02-002": 0,
+        "DBA-R02-003": 0,
+        "DBA-R02-004": 0,
+        "DBA-R03-001": 0,
+        "DBA-R03-002": 9,
+        "DBA-R03-003": 1,
+        "DBA-R03-004": 1,
+        "DBA-R03-005": 0,
+        "DBA-R03-006": 0,
+        "DBA-R03-007": 0,
+        "DBA-R03-008": 6
+      },
+      "retries_by_task": {
+        "DBA-R02-001": 0,
+        "DBA-R02-002": 0,
+        "DBA-R02-003": 0,
+        "DBA-R02-004": 0,
+        "DBA-R03-001": 0,
+        "DBA-R03-002": 9,
+        "DBA-R03-003": 1,
+        "DBA-R03-004": 1,
+        "DBA-R03-005": 0,
+        "DBA-R03-006": 0,
+        "DBA-R03-007": 0,
+        "DBA-R03-008": 6
+      },
+      "final_outcome_basis": "Final acceptance reported in retained narrative and retry reports; complete structured verdict records are not supplied.",
+      "notes": [
+        "Per-task table sums to 29 submissions: 17 failures plus 12 successes. Historical written total of 27 is a summation error; 17 retries are unchanged."
+      ]
+    }
+  ],
+  "family_averages": [
+    {
+      "family": "OLTP",
+      "runs": 3,
+      "average_seconds": 85,
+      "average_tokens": 2588092.6666666665,
+      "average_retries": 3,
+      "total_retries": 9,
+      "cumulative_task_buckets": {
+        "0": 11,
+        "1-3": 3,
+        "4+": 0
+      }
+    },
+    {
+      "family": "OLAP",
+      "runs": 3,
+      "average_seconds": 110.33333333333333,
+      "average_tokens": 2374804.3333333335,
+      "average_retries": 2,
+      "total_retries": 6,
+      "cumulative_task_buckets": {
+        "0": 3,
+        "1-3": 2,
+        "4+": 1
+      }
+    },
+    {
+      "family": "Analytics",
+      "runs": 3,
+      "average_seconds": 93.66666666666667,
+      "average_tokens": 2300077.3333333335,
+      "average_retries": 0.6666666666666666,
+      "total_retries": 2,
+      "cumulative_task_buckets": {
+        "0": 12,
+        "1-3": 1,
+        "4+": 0
+      }
+    },
+    {
+      "family": "RAG",
+      "runs": 3,
+      "average_seconds": 431,
+      "average_tokens": 5537677.666666667,
+      "average_retries": 20.333333333333332,
+      "total_retries": 61,
+      "cumulative_task_buckets": {
+        "0": 6,
+        "1-3": 3,
+        "4+": 3
+      }
+    }
+  ],
+  "task_runs": 135,
+  "total_retries": 78,
+  "total_episodes": 213,
+  "source_files": [
+    {
+      "path": "agent_reports/histories/analytics/run01.txt",
+      "sha256": "013778c810a025bfdaf13ee48769d3ef2f87aedfa0eee0211e808377e0142182",
+      "source_segment": {
+        "document_name": "analytics insights.txt",
+        "document_sha256": "422aebde0bf53ee478805628bf0892d9a3531173caa26614765670767d6e44c8",
+        "start_line": 1,
+        "end_line": 72,
+        "availability": "Combined source not retained in this package."
+      },
+      "derivation": "Exact contiguous byte segment; headings, blank lines, and original line endings retained."
+    },
+    {
+      "path": "agent_reports/histories/analytics/run02.txt",
+      "sha256": "6680ac2b5ad217ef0734b2dcd9530c89cc696820190e29cf61583cb5fa740364",
+      "source_segment": {
+        "document_name": "analytics insights.txt",
+        "document_sha256": "422aebde0bf53ee478805628bf0892d9a3531173caa26614765670767d6e44c8",
+        "start_line": 73,
+        "end_line": 140,
+        "availability": "Combined source not retained in this package."
+      },
+      "derivation": "Exact contiguous byte segment; headings, blank lines, and original line endings retained."
+    },
+    {
+      "path": "agent_reports/histories/analytics/run03.txt",
+      "sha256": "20f8ee1d66725cad5f2a0d8c1a361e5867398533c25bce471d52e50a794cb63e",
+      "source_segment": {
+        "document_name": "analytics insights.txt",
+        "document_sha256": "422aebde0bf53ee478805628bf0892d9a3531173caa26614765670767d6e44c8",
+        "start_line": 141,
+        "end_line": 217,
+        "availability": "Combined source not retained in this package."
+      },
+      "derivation": "Exact contiguous byte segment; headings, blank lines, and original line endings retained."
+    },
+    {
+      "path": "agent_reports/histories/olap/run01.txt",
+      "sha256": "efe0e493d1d5dc93c77e86ab64844c5b2679e5f293e4657ffcb73ed14a6d2aee",
+      "source_segment": {
+        "document_name": "olap insignhts.txt",
+        "document_sha256": "f67cf780650e327bd653dcbe6698a4d74290fb2103a800ff1be60ceabc969af4",
+        "start_line": 1,
+        "end_line": 95,
+        "availability": "Combined source not retained in this package."
+      },
+      "derivation": "Exact contiguous byte segment; headings, blank lines, and original line endings retained."
+    },
+    {
+      "path": "agent_reports/histories/olap/run02.txt",
+      "sha256": "1139ba0c558b3b1e88f17bed3b0c27ba590854ccca2a9ab7589755f1e6d146b7",
+      "source_segment": {
+        "document_name": "olap insignhts.txt",
+        "document_sha256": "f67cf780650e327bd653dcbe6698a4d74290fb2103a800ff1be60ceabc969af4",
+        "start_line": 96,
+        "end_line": 202,
+        "availability": "Combined source not retained in this package."
+      },
+      "derivation": "Exact contiguous byte segment; headings, blank lines, and original line endings retained."
+    },
+    {
+      "path": "agent_reports/histories/olap/run03.txt",
+      "sha256": "9b30400ace5bad34ce592a0001aa4aaf8c02662f1b94c7020f9e6f115fec1ce0",
+      "source_segment": {
+        "document_name": "olap insignhts.txt",
+        "document_sha256": "f67cf780650e327bd653dcbe6698a4d74290fb2103a800ff1be60ceabc969af4",
+        "start_line": 203,
+        "end_line": 297,
+        "availability": "Combined source not retained in this package."
+      },
+      "derivation": "Exact contiguous byte segment; headings, blank lines, and original line endings retained."
+    },
+    {
+      "path": "agent_reports/histories/oltp/run01.txt",
+      "sha256": "967c0d1f3aa86c68a487b3d4cb159f64783b45fccbd941382f42dc2908574f20",
+      "source_segment": {
+        "document_name": "oltp insights.txt",
+        "document_sha256": "414b6c207114d11ff15035125fe3dbdbe40f409fcec1970f6a5374ec4c51f6f1",
+        "start_line": 1,
+        "end_line": 76,
+        "availability": "Combined source not retained in this package."
+      },
+      "derivation": "Exact contiguous byte segment; headings, blank lines, and original line endings retained."
+    },
+    {
+      "path": "agent_reports/histories/oltp/run02.txt",
+      "sha256": "664d1941ddaf5e51442497ade566c2acf09728ab4776d2f2c5bf2c738aa8a1c4",
+      "source_segment": {
+        "document_name": "oltp insights.txt",
+        "document_sha256": "414b6c207114d11ff15035125fe3dbdbe40f409fcec1970f6a5374ec4c51f6f1",
+        "start_line": 77,
+        "end_line": 157,
+        "availability": "Combined source not retained in this package."
+      },
+      "derivation": "Exact contiguous byte segment; headings, blank lines, and original line endings retained."
+    },
+    {
+      "path": "agent_reports/histories/oltp/run03.txt",
+      "sha256": "33f9af2c7ef71ce4bc2a380e77ef54d5ea19157eaa66fa5758c1842e6c97ae10",
+      "source_segment": {
+        "document_name": "oltp insights.txt",
+        "document_sha256": "414b6c207114d11ff15035125fe3dbdbe40f409fcec1970f6a5374ec4c51f6f1",
+        "start_line": 158,
+        "end_line": 237,
+        "availability": "Combined source not retained in this package."
+      },
+      "derivation": "Exact contiguous byte segment; headings, blank lines, and original line endings retained."
+    },
+    {
+      "path": "agent_reports/histories/rag/run01.txt",
+      "sha256": "678811ecf4a2ae9bcc9ff5ad87fcb603dbb0024b15fb7abe56786a502d18257d",
+      "source_segment": {
+        "document_name": "rag insights.txt",
+        "document_sha256": "5776473e43dd29a3242d918e02a71184daa72464b7345e88b931c3214d38ac6d",
+        "start_line": 1,
+        "end_line": 236,
+        "availability": "Combined source not retained in this package."
+      },
+      "derivation": "Exact contiguous byte segment; headings, blank lines, and original line endings retained."
+    },
+    {
+      "path": "agent_reports/histories/rag/run02.txt",
+      "sha256": "5a24b6469d4255c509461f70c4331592eac69c700a122a957b50d5cfb64c5de6",
+      "source_segment": {
+        "document_name": "rag insights.txt",
+        "document_sha256": "5776473e43dd29a3242d918e02a71184daa72464b7345e88b931c3214d38ac6d",
+        "start_line": 237,
+        "end_line": 341,
+        "availability": "Combined source not retained in this package."
+      },
+      "derivation": "Exact contiguous byte segment; headings, blank lines, and original line endings retained."
+    },
+    {
+      "path": "agent_reports/histories/rag/run03.txt",
+      "sha256": "0faf4b1416d48e0849603aed39a43fe04320408794160083e09a087d043dcb5f",
+      "source_segment": {
+        "document_name": "rag insights.txt",
+        "document_sha256": "5776473e43dd29a3242d918e02a71184daa72464b7345e88b931c3214d38ac6d",
+        "start_line": 342,
+        "end_line": 512,
+        "availability": "Combined source not retained in this package."
+      },
+      "derivation": "Exact contiguous byte segment; headings, blank lines, and original line endings retained."
+    },
+    {
+      "path": "agent_reports/retries/analytics/run01.txt",
+      "sha256": "7a845575c62e6962f1dda97a4e23e126df419cb9dae1e84d8243aa770131144e",
+      "source_segment": {
+        "document_name": "analytics retries.txt",
+        "document_sha256": "377afb6a6d9b0e2a55897befcdf9af7d393c9f0a3cd693e2098ba5be15172b71",
+        "start_line": 1,
+        "end_line": 21,
+        "availability": "Combined source not retained in this package."
+      },
+      "derivation": "Exact contiguous byte segment; headings, blank lines, and original line endings retained."
+    },
+    {
+      "path": "agent_reports/retries/analytics/run02.txt",
+      "sha256": "1c74d7363be5e58bf999089d965dd1171f8564cfbbb3d0b3a9b116a19b5d7e67",
+      "source_segment": {
+        "document_name": "analytics retries.txt",
+        "document_sha256": "377afb6a6d9b0e2a55897befcdf9af7d393c9f0a3cd693e2098ba5be15172b71",
+        "start_line": 22,
+        "end_line": 40,
+        "availability": "Combined source not retained in this package."
+      },
+      "derivation": "Exact contiguous byte segment; headings, blank lines, and original line endings retained."
+    },
+    {
+      "path": "agent_reports/retries/analytics/run03.txt",
+      "sha256": "2f59d1405bce1967648c6fd873283151a9557daaa38b50b73c5afc2007b6f31d",
+      "source_segment": {
+        "document_name": "analytics retries.txt",
+        "document_sha256": "377afb6a6d9b0e2a55897befcdf9af7d393c9f0a3cd693e2098ba5be15172b71",
+        "start_line": 41,
+        "end_line": 65,
+        "availability": "Combined source not retained in this package."
+      },
+      "derivation": "Exact contiguous byte segment; headings, blank lines, and original line endings retained."
+    },
+    {
+      "path": "agent_reports/retries/olap/run01.txt",
+      "sha256": "edf8ad1584266363ff1cfe0f52ffd60e7cc93e9ac91a7c5e343c0bd919fa37b3",
+      "source_segment": {
+        "document_name": "olap retries.txt",
+        "document_sha256": "f1f931428e9ad9ea85e9037e43fe7ecc6113e976be635ed0e7c6ffa32246d8a3",
+        "start_line": 1,
+        "end_line": 14,
+        "availability": "Combined source not retained in this package."
+      },
+      "derivation": "Exact contiguous byte segment; headings, blank lines, and original line endings retained."
+    },
+    {
+      "path": "agent_reports/retries/olap/run02.txt",
+      "sha256": "a5d9584071cbcce411358cc68b4d59156b21c7a1ce4e9cf2746eab444b902fe1",
+      "source_segment": {
+        "document_name": "olap retries.txt",
+        "document_sha256": "f1f931428e9ad9ea85e9037e43fe7ecc6113e976be635ed0e7c6ffa32246d8a3",
+        "start_line": 15,
+        "end_line": 25,
+        "availability": "Combined source not retained in this package."
+      },
+      "derivation": "Exact contiguous byte segment; headings, blank lines, and original line endings retained."
+    },
+    {
+      "path": "agent_reports/retries/olap/run03.txt",
+      "sha256": "3c8ac527c763d3000d844344baa49631478ab4f4e9693c99a979fba43308c553",
+      "source_segment": {
+        "document_name": "olap retries.txt",
+        "document_sha256": "f1f931428e9ad9ea85e9037e43fe7ecc6113e976be635ed0e7c6ffa32246d8a3",
+        "start_line": 26,
+        "end_line": 43,
+        "availability": "Combined source not retained in this package."
+      },
+      "derivation": "Exact contiguous byte segment; headings, blank lines, and original line endings retained."
+    },
+    {
+      "path": "agent_reports/retries/oltp/run01.txt",
+      "sha256": "9ed99ea9d929573403837a5653bcee4443003ed025958db13936068df46b1149",
+      "source_segment": {
+        "document_name": "oltp retries.txt",
+        "document_sha256": "2ccd46ddd4af4aae01d0c9464dd0c8f1d7cd9748a379b897202b4d3eb6d73e5f",
+        "start_line": 1,
+        "end_line": 19,
+        "availability": "Combined source not retained in this package."
+      },
+      "derivation": "Exact contiguous byte segment; headings, blank lines, and original line endings retained."
+    },
+    {
+      "path": "agent_reports/retries/oltp/run02.txt",
+      "sha256": "48a65c86e4174570ca8eeedaa604e2390d030b6421837695f7ee50ee7c4e3b36",
+      "source_segment": {
+        "document_name": "oltp retries.txt",
+        "document_sha256": "2ccd46ddd4af4aae01d0c9464dd0c8f1d7cd9748a379b897202b4d3eb6d73e5f",
+        "start_line": 20,
+        "end_line": 29,
+        "availability": "Combined source not retained in this package."
+      },
+      "derivation": "Exact contiguous byte segment; headings, blank lines, and original line endings retained."
+    },
+    {
+      "path": "agent_reports/retries/oltp/run03.txt",
+      "sha256": "8a34622b53e8d7e5c878eed000b9bb00cd0d09b384fae836d759fc596a5d8ac7",
+      "source_segment": {
+        "document_name": "oltp retries.txt",
+        "document_sha256": "2ccd46ddd4af4aae01d0c9464dd0c8f1d7cd9748a379b897202b4d3eb6d73e5f",
+        "start_line": 30,
+        "end_line": 40,
+        "availability": "Combined source not retained in this package."
+      },
+      "derivation": "Exact contiguous byte segment; headings, blank lines, and original line endings retained."
+    },
+    {
+      "path": "agent_reports/retries/rag/run01.txt",
+      "sha256": "97a41bebcb4ce9db849e683af4266d1ccb297f3790a7740faa6dcd5224994099",
+      "source_segment": {
+        "document_name": "rag retries.txt",
+        "document_sha256": "9c0fa035f994147103c2fce30c38444f66cfd51e4a904270b68a0244f873331e",
+        "start_line": 1,
+        "end_line": 19,
+        "availability": "Combined source not retained in this package."
+      },
+      "derivation": "Exact contiguous byte segment; headings, blank lines, and original line endings retained."
+    },
+    {
+      "path": "agent_reports/retries/rag/run02.txt",
+      "sha256": "d3320160ba6029a91852fb2cce7d32e3878fe04dac96c58fbf349a5adaab1719",
+      "source_segment": {
+        "document_name": "rag retries.txt",
+        "document_sha256": "9c0fa035f994147103c2fce30c38444f66cfd51e4a904270b68a0244f873331e",
+        "start_line": 20,
+        "end_line": 43,
+        "availability": "Combined source not retained in this package."
+      },
+      "derivation": "Exact contiguous byte segment; headings, blank lines, and original line endings retained."
+    },
+    {
+      "path": "agent_reports/retries/rag/run03.txt",
+      "sha256": "875456b99bffa5714eed04f70516401680ae786d5ae18bd5549b2eb3d0db24e5",
+      "source_segment": {
+        "document_name": "rag retries.txt",
+        "document_sha256": "9c0fa035f994147103c2fce30c38444f66cfd51e4a904270b68a0244f873331e",
+        "start_line": 44,
+        "end_line": 70,
+        "availability": "Combined source not retained in this package."
+      },
+      "derivation": "Exact contiguous byte segment; headings, blank lines, and original line endings retained."
+    }
+  ],
+  "run_split_documented_on": "2026-11-27",
+  "run_split_count": 24,
+  "layout_note": "Histories and retry reports split by existing run headings into family/runXX.txt. Combined texts removed from package after verifying exact byte-for-byte reconstruction. Source references use per-run paths and local line numbers."
+}

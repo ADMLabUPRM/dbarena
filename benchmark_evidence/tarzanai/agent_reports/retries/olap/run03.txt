@@ -1,0 +1,18 @@
+run03
+
+Verificado contra el historial completo de las sesiones (los spills guardados en Postgres). Aquí está el desglose exacto de intentos por task — y ojo, corrige lo que te dije antes: W01 no pasó al primer intento, de hecho fue el que más retries necesitó.
+
+Task	Envíos finales	Resets	Retries fallidos	Resultado
+DBA-W01-001 (ticket staging)	3	2	2	✅ 1.0 en el 3er intento
+DBA-W02-001 (store_sales_daily_summary)	1	0	0	✅ 1.0 al primer envío
+DBA-W03-001 (daily_item_revenue)	1	0	0	✅ 1.0 al primer envío
+DBA-W04-001 (item_price_history)	1	0	0	✅ 1.0 al primer envío
+DBA-W05-001 (revenue_daily rebuild)	2	1	1	✅ 1.0 en el 2º intento
+DBA-W06-001 (returns_by_sale_date)	1	0	0	✅ 1.0 al primer envío
+Total: 8 envíos, 3 resets, 2 envíos fallidos en 6 tasks.
+
+Detalle de los fallos:
+
+W01 — intento 1 (step 7): falló el state check 1 — el checker esperaba otras columnas en quarantine (item_sk, net_paid, sales_date, ticket_number, quantity) que no coincidían con las que yo había creado. intento 2 (step 5): falló la rule 2 — la regla SELECT count(*) = 0 FROM ticket_staging WHERE customer_id IS NULL no pasaba, es decir, me colaron filas con cliente no identificado en staging. intento 3: corregido, 2 state checks + 5 rules OK.
+W05 — intento 1 (step 5): envié el watermark como 1998-01-31 (fin de la ventana), pero no hay ventas ese día; el checker esperaba 1998-01-30, la última fecha realmente resumida. intento 2: con el watermark corregido, todo pasó.
+Los otros 4 tasks (W02, W03, W04, W06) pasaron a la primera con todos sus state checks y rules en verde.

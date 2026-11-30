@@ -1,0 +1,11 @@
+run03
+
+Confirmado con el historial de sesiones. Hubo 3 retries en total, uno por cada task que falló en su primer intento:
+
+Task	Retries	Motivo del primer fallo
+DBA-O01-002	1	Usé nombres de items en lugar de los ids (ol_i_id)
+DBA-O01-003	1	Ordené mal; el más reciente requería ORDER BY o_id DESC (order 2351)
+DBA-O03-001	1	Faltó el insert en new_order (el task exige 4 state checks + 6 rules)
+Las demás 11 tasks (DBA-O01-001, O02-001, O04-001, O05-001, O06-001, O09-001, O10-001, O11-001, O12-001, O13-001, O14-001) pasaron al primer intento, sin retries.
+
+En resumen: 14 tasks, 3 con 1 retry cada una, 11 sin retries — y las 14 terminaron con reward 1.0.

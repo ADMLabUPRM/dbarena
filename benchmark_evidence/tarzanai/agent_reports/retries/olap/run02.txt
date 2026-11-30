@@ -1,0 +1,11 @@
+run02
+
+Task	Reintentos	Detalle
+DBA-W01-001 (staging/quarantine)	1	El primer intento terminó en el paso 5 con reward 0.0: falló una regla que exigía COUNT(*) = 0 FROM ticket_staging WHERE customer_id IS NULL. Tras el reset, el segundo intento pasó con 1.0.
+DBA-W02-001 (daily sales summary)	0	Resuelto al primer intento (reward 1.0, 2 state checks + 6 rules).
+DBA-W03-001 (daily item revenue)	0	Resuelto al primer intento (reward 1.0).
+DBA-W04-001 (price history)	0	Resuelto al primer intento (reward 1.0).
+DBA-W05-001 (watermark load)	0	Resuelto al primer intento (reward 1.0).
+DBA-W06-001 (returns por sale date)	1	El primer envío falló con error de SQL: la columna se llamaba sale_date en lugar de sale_date esperado (column "sale_date" does not exist en returns_by_sale_date). Tras el reset, el segundo intento pasó con 1.0.
+En resumen: 4 de 6 tasks se resolvieron a la primera; W01 y W06 necesitaron 1 reintento cada una, y en ambos casos el problema se corrigió en el segundo episodio.
+

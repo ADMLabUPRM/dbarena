@@ -1,0 +1,25 @@
+run03
+
+Revisé el historial completo de las 13 sesiones (los spills de start_session y step_session) buscando errores reales. Resultado:
+
+Solo se necesitó 1 retry en total, y fue en DBA-A06-001.
+
+Task	Retries	Detalle
+DBA-A01-001	0	Pasó al primer intento
+DBA-A02-001	0	Pasó al primer intento
+DBA-A03-001	0	Pasó al primer intento
+DBA-A04-001	0	Pasó al primer intento
+DBA-A05-001	0	Pasó al primer intento
+DBA-A06-001	1	Primer run_sql falló con Binder Error: Could not ORDER BY column "(cat.i_category = 'ALL')" (DuckDB no permite ORDER BY sobre una expresión de un UNION). Se reescribió envolviendo el UNION ALL en un CTE y el segundo intento pasó.
+DBA-A07-001	0	Pasó al primer intento
+DBA-A08-001	0	Pasó al primer intento
+DBA-A09-001	0	Pasó al primer intento
+DBA-A10-001	0	Pasó al primer intento
+DBA-A11-001	0	Pasó al primer intento
+DBA-A12-001	0	Pasó al primer intento
+DBA-A13-001	0	Pasó al primer intento
+Notas sobre la verificación:
+
+En todos los demás spills, los únicos matches de "error" eran del catálogo de observaciones del entorno (el ejemplo documentado SELECT nope FROM region), no errores reales de ejecución.
+Ninguna sesión registró un submit_final_answer con reward 0: las 13 respuestas finales fueron aceptadas al primer envío. El único reintento fue corregir el SQL antes de enviar, en A06.
+Total: 13 tasks, 1 retry (7.7% de las tasks), 12 resueltas sin ningún reintento.
